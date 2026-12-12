@@ -28,7 +28,7 @@ focus:
   - dart-flutter-and-web # aplikasi mobile & web
 building_in_public:
   - opencode-toolkit     # toolkit + installer berizin untuk agent
-  - KopiVision_ID · EcoFeedPlanner · RacikQuest · cortex-pst
+  - KopiVision_ID
 contact: buka issue / pull request di repo terkait
 ```
 
@@ -44,10 +44,6 @@ contact: buka issue / pull request di repo terkait
 |---|---|
 | [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | Skills, agents, commands, MCP & plugins OpenCode + installer berizin untuk agent |
 | [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Klasifikasi kematangan buah kopi dari foto: segmentasi YOLO26n-seg + analisis warna RGB/HSV/CIELAB |
-| [**EcoFeedPlanner**](https://github.com/Candra261105/EcoFeedPlanner) | Perencana pakan akuakultur — API Laravel (formula, simulasi, log pertumbuhan) + aplikasi Flutter |
-| [**RacikQuest**](https://github.com/Candra261105/RacikQuest) | Game edukasi peracikan obat untuk farmasi dasar — Laravel/MySQL + Flutter (data dummy edukasi) |
-| [**cortex-pst**](https://github.com/Candra261105/cortex-pst) | Cortex WhatsApp PST BPS Kepulauan Bangka Belitung — sistem chat/FAQ AI berbasis Laravel 11 |
-| [**mbkm-proyek**](https://github.com/Candra261105/mbkm-proyek) | Sistem kunjungan perpustakaan web PHP/MySQL dengan dashboard admin dan ekspor laporan |
 
 ## Toolkit OpenCode
 

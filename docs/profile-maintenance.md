@@ -102,8 +102,11 @@ GraphQL publik GitHub **tidak** menyediakan mutation pin/unpin
    gh api graphql -f query='{user(login:"Candra261105"){pinnedItems(first:10){nodes{... on Repository{nameWithOwner}}}}}'
    ```
 
-Pin saat ini: opencode-toolkit, KopiVision_ID, EcoFeedPlanner,
-RacikQuest, cortex-pst, mbkm-proyek.
+Pin yang direkomendasikan: opencode-toolkit, KopiVision_ID (maksimal 6,
+hanya repo milik sendiri). Empat repo berikut dihapus pemilik dari
+tabel proyek unggulan biodata profil pada 12 Des 2026 — **repo-nya
+sendiri tidak dihapus/diubah**, hanya tidak ditampilkan di profil:
+EcoFeedPlanner, RacikQuest, cortex-pst, mbkm-proyek.
 
 ## Kapan memperbarui
 
