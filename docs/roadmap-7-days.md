@@ -17,6 +17,15 @@ bila gagal, batch berhenti dan dilaporkan.
   bio, deskripsi/topics 7 repo lama, pinned.
 - [ ] **H7 (18 Des)** Validasi akhir, showcase README, tag `v1.0.0`.
 
+## Jadwal automation (dibuat 12 Des 2026, 09:00 Asia/Jakarta)
+
+- H2 13 Des — `aut_26913eb2f001etqP4RoMklS2If`
+- H3 14 Des — `aut_26913eb3f001NxzoAYXCNX6N9U`
+- H4 15 Des — `aut_26913eb47001tr2mY2pXh2ijB8`
+- H5 16 Des — `aut_26913eb4e001AWV8VC2Llab8xy`
+- H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v`
+- H7 18 Des — `aut_26913eb5d001Uaki1OpSWRvF9l`
+
 ## Audit origin (12 Des 2026, bukti hash SHA-256 vs clone upstream lokal)
 
 - `custom` (10, dideklarasikan pemilik): clean-code, craft-studio,
