@@ -13,8 +13,13 @@ bila gagal, batch berhenti dan dilaporkan.
   + `commands/` (6).
 - [ ] **H5 (16 Des)** `mcp/opencode.mcp.example.json` (18 MCP disanitasi)
   + `plugins/README.md` (7 plugin).
-- [ ] **H6 (17 Des)** Profil final: repo `Candra261105/Candra261105`,
-  bio, deskripsi/topics 7 repo lama, pinned.
+- [x] **H6 Profil final — dipercepat ke 12 Des** (atas permintaan
+  pemilik; dapat diperbarui berkelanjutan, lihat
+  `docs/profile-maintenance.md`): repo `Candra261105/Candra261105`
+  terbit, deskripsi + topics 7 repo lama terpasang. Tersisa manual:
+  bio (butuh scope `user` pada token `gh`: `gh auth refresh -h
+  github.com -s user`, lalu bio diterapkan) dan pinned (GraphQL publik
+  tidak menyediakan mutasi pin — lewat UI web profil).
 - [ ] **H7 (18 Des)** Validasi akhir, showcase README, tag `v1.0.0`.
 
 ## Jadwal automation (dibuat 12 Des 2026, 09:00 Asia/Jakarta)
@@ -23,7 +28,9 @@ bila gagal, batch berhenti dan dilaporkan.
 - H3 14 Des — `aut_26913eb3f001NxzoAYXCNX6N9U`
 - H4 15 Des — `aut_26913eb47001tr2mY2pXh2ijB8`
 - H5 16 Des — `aut_26913eb4e001AWV8VC2Llab8xy`
-- H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v`
+- H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v` **dibatalkan 12 Des**
+  karena profil final dipercepat selesai hari ini (sisa bio/pinned
+  manual mengikuti `docs/profile-maintenance.md`).
 - H7 18 Des — `aut_26913eb5d001Uaki1OpSWRvF9l`
 
 ## Audit origin (12 Des 2026, bukti hash SHA-256 vs clone upstream lokal)

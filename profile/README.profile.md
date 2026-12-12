@@ -1,7 +1,8 @@
 <!--
-  DRAFT (H1) — final version is published to the Candra261105/Candra261105
-  profile repo on H6 (17 Dec 2026). No personal data beyond the GitHub
-  username is asserted here (owner decision, 12 Dec 2026).
+  Final profile README — published to Candra261105/Candra261105.
+  This copy in opencode-toolkit/profile/ is the maintained source draft:
+  keep the two in sync when updating (see docs/profile-maintenance.md).
+  No personal data beyond the GitHub username is asserted (owner decision).
 -->
 
 <div align="center">
@@ -16,8 +17,8 @@ _AI-assisted development on Linux — local agent tooling, desktop automation, a
 
 ## Fokus saya saat ini
 
-- **OpenCode & AI agents** — skills, sub-agents, slash commands, dan MCP servers untuk alur kerja coding lokal; saya menerbitkannya sebagai toolkit yang bisa dipakai ulang orang lain.
-- **Rust** — otomasi desktop Linux (X11), worker Stockfish UCI, dan tooling lokal yang aman & terukur.
+- **OpenCode & AI agents** — skills, sub-agents, slash commands, dan MCP servers untuk alur kerja coding lokal; saya menerbitkannya sebagai toolkit yang dapat dipakai ulang orang lain.
+- **Rust** — otomasi desktop Linux (X11), worker Stockfish UCI, dan tooling lokal yang aman dan terukur.
 - **Dart/Flutter & Web** — aplikasi mobile dan web untuk kebutuhan nyata dengan UI yang rapi.
 
 ## Proyek unggulan
@@ -25,25 +26,23 @@ _AI-assisted development on Linux — local agent tooling, desktop automation, a
 | Repo | Ringkasan |
 |---|---|
 | [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | Skills, agents, commands, MCP & plugins OpenCode + installer berizin untuk agent |
-| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Proyek web (HTML) |
-| [**EcoFeedPlanner**](https://github.com/Candra261105/EcoFeedPlanner) | Aplikasi Dart/Flutter |
-| [**RacikQuest**](https://github.com/Candra261105/RacikQuest) | Aplikasi Dart/Flutter |
-| [**cortex-pst**](https://github.com/Candra261105/cortex-pst) | Proyek web (HTML) |
+| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Klasifikasi kematangan buah kopi dari foto: segmentasi YOLO26n-seg + analisis warna RGB/HSV/CIELAB |
+| [**EcoFeedPlanner**](https://github.com/Candra261105/EcoFeedPlanner) | Perencana pakan akuakultur — API Laravel (formula, simulasi, log pertumbuhan) + aplikasi Flutter |
+| [**RacikQuest**](https://github.com/Candra261105/RacikQuest) | Game edukasi peracikan obat untuk farmasi dasar — Laravel/MySQL + Flutter (data dummy edukasi) |
+| [**cortex-pst**](https://github.com/Candra261105/cortex-pst) | Cortex WhatsApp PST BPS Kepulauan Bangka Belitung — sistem chat/FAQ AI berbasis Laravel 11 |
+| [**mbkm-proyek**](https://github.com/Candra261105/mbkm-proyek) | Sistem kunjungan perpustakaan web PHP/MySQL dengan dashboard admin dan ekspor laporan |
 
 ## Toolkit OpenCode saya
 
 Kunjungi [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit):
-35 skills terkurasi (karya sendiri + pihak ketiga berlisensi dengan
-atribusi penuh), 12 agents, 6 commands, 18 MCP servers, dan dokumentasi
-plugins — dirancang agar agent AI memasangnya hanya dengan izin Anda,
-didahului backup, tanpa menimpa konfigurasi Anda sembarangan.
+skills terkurasi (karya sendiri + pihak ketiga berlisensi dengan atribusi
+penuh), agents, commands, MCP servers, dan dokumentasi plugins — dirancang
+agar agent AI memasangnya hanya dengan izin Anda, didahului backup, tanpa
+menimpa konfigurasi Anda sembarangan.
 
 ## Untuk rekrutmen / kolaborasi / kontribusi
 
-Profil ini sekaligus portofolio, ruang kontribusi komunitas, dan arsip
-terbuka pekerjaan saya. Cara terbaik menghubungi saya adalah melalui
-GitHub: buka issue atau pull request di repo terkait.
-
----
-
-<sub>Terakhir diperbarui sebagai bagian dari perapihan profil 7 hari (Des 2026).</sub>
+Profil ini sekaligus portofolio kerja, ruang kontribusi komunitas, dan
+arsip terbuka pekerjaan saya, dan diperbarui berkelanjutan seiring proyek
+baru terbit. Cara terbaik menghubungi saya adalah melalui GitHub: buka
+issue atau pull request di repo terkait.
