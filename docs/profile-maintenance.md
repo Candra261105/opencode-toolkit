@@ -16,6 +16,27 @@ tanpa mengulang pekerjaan awal.
 - **Katalog proyek & toolkit** ada di repo `opencode-toolkit`
   (`manifest.yaml`, `docs/roadmap-7-days.md`).
 
+## Aset gambar profil (layanan eksternal + snake)
+
+Layout mengikuti pola kurasi komunitas
+([maxrohowsky/best-github-profile-readme](https://github.com/maxrohowsky/best-github-profile-readme)):
+header animasi, badges skill, blok “about”, kartu statistik, dan animasi
+ular kontribusi. Tidak ada isi/aset personal yang disalin dari profil
+referensi; semua gambar berasal dari layanan generator publik berikut
+(verifikasi satu per satu dengan `curl -sSI <url>` bila profil terlihat rusak):
+
+| Aset | Layanan | Catatan |
+|---|---|---|
+| Header mengetik | `readme-typing-svg.demolab.com` | param `lines` dipisah `;`, spasi `+` |
+| Ikon tech stack | `skillicons.dev/icons?i=...` | id= rust,dart,flutter,laravel,php,python,mysql,linux,git,github |
+| Kartu statistik & bahasa | `github-readme-stats.vercel.app` | **tanpa** `count_private` — hanya aktivitas publik |
+| Snake kontribusi | workflow `Platane/snk@v3` di repo profil (`.github/workflows/snake.yml`, sumber terpelihara: `profile/snake.yml`) | hasil di branch `output`, diperbarui harian via cron; mode gelap/terang via `<picture>` |
+| Badge stars/lisensi | `img.shields.io/github/...` | dinamis dari repo toolkit |
+
+Bila sebuah layanan mati, ganti URL-nya di `profile/README.profile.md`
+atau hapus baris gambar terkait — jangan menempelkan gambar dari profil
+orang lain.
+
 ## Memperbarui README profil
 
 1. Edit `profile/README.profile.md` di toolkit (atau langsung `README.md`
@@ -27,7 +48,9 @@ tanpa mengulang pekerjaan awal.
    ```bash
    gh repo clone Candra261105/Candra261105 /tmp/opencode/gh-profile
    cp profile/README.profile.md /tmp/opencode/gh-profile/README.md
-   cd /tmp/opencode/gh-profile && git add README.md
+   mkdir -p /tmp/opencode/gh-profile/.github/workflows
+   cp profile/snake.yml /tmp/opencode/gh-profile/.github/workflows/snake.yml
+   cd /tmp/opencode/gh-profile && git add -A
    git commit -m "docs: update profile" && git push
    ```
 
