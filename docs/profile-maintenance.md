@@ -32,15 +32,6 @@ referensi; semua gambar berasal dari layanan generator publik berikut
 | Kartu statistik & bahasa | `github-readme-stats.vercel.app` | **tanpa** `count_private` — hanya aktivitas publik |
 | Snake kontribusi | workflow `Platane/snk@v3` di repo profil (`.github/workflows/snake.yml`, sumber terpelihara: `profile/snake.yml`) | hasil di branch `output`, diperbarui harian via cron; mode gelap/terang via `<picture>` |
 | Badge stars/lisensi | `img.shields.io/github/...` | dinamis dari repo toolkit |
-| Banner header/footer | `capsule-render.vercel.app` | gelombang gradien biru–ungu, teks nama di header |
-| Kartu pin repo | `github-readme-stats.vercel.app/api/pin/` | untuk 2 proyek unggulan teratas |
-| Streak kontribusi | `streak-stats.demolab.com` | rangkaian harian kontribusi publik |
-| Penghitung kunjungan | `komarev.com/ghpvc/` | badge kecil di bawah header |
-
-Tidak dipakai: `github-readme-activity-graph.vercel.app` — terverifikasi
-balas HTTP 402 (berbayar) pada 12 Des 2026, jadi grafik aktivitas tidak
-dipasang. Layanan gratis lain yang mati/berbayar diperlakukan sama:
-verifikasi dulu, baru pasang.
 
 Bila sebuah layanan mati, ganti URL-nya di `profile/README.profile.md`
 atau hapus baris gambar terkait — jangan menempelkan gambar dari profil
