@@ -1,0 +1,45 @@
+# Roadmap 7 hari — publikasi bertahap (12–18 Des 2026)
+
+Satu batch per hari via automation. Setiap batch wajib lulus
+`scripts/check-secrets.sh` + `scripts/validate.sh` sebelum push;
+bila gagal, batch berhenti dan dilaporkan.
+
+- [x] **H1 (12 Des)** Scaffold repo, `manifest.yaml`, kontrak installer
+  (`AGENTS.md`), scripts validasi, audit origin, draf profil.
+- [ ] **H2 (13 Des)** `skills/custom/` — 10 skills karya pemilik.
+- [ ] **H3 (14 Des)** `skills/third-party/` batch A (9) + dokumentasi
+  link-only Vercel (6) di attribution.
+- [ ] **H4 (15 Des)** `skills/third-party/` batch B (9) + `agents/` (12)
+  + `commands/` (6).
+- [ ] **H5 (16 Des)** `mcp/opencode.mcp.example.json` (18 MCP disanitasi)
+  + `plugins/README.md` (7 plugin).
+- [ ] **H6 (17 Des)** Profil final: repo `Candra261105/Candra261105`,
+  bio, deskripsi/topics 7 repo lama, pinned.
+- [ ] **H7 (18 Des)** Validasi akhir, showcase README, tag `v1.0.0`.
+
+## Audit origin (12 Des 2026, bukti hash SHA-256 vs clone upstream lokal)
+
+- `custom` (10, dideklarasikan pemilik): clean-code, craft-studio,
+  create-migration, impeccable, media-toolkit, nothing-design,
+  playwright-cli, playwright-trace, threejs-3d, web-search.
+- `third-party` copy (18): 17 exact-match ke osmontero/opencode-skills
+  (MIT) + humanize-writing exact-match ke jpeggdev/humanize-writing (MIT).
+- `link-only` (6): exact-match ke vercel-labs/agent-skills yang tanpa
+  LICENSE — hanya tautan + metadata, isi skill tidak disalin.
+- `held` (1): frontend-design — file LICENSE lokal hanya berisi
+  `404: Not Found`, sumber upstream tidak terkonfirmasi; dikecualikan
+  sampai bukti valid ada.
+- Agents (12) & commands (6): diklaim pemilik sebagai karya sendiri
+  (custom) per keputusan 12 Des 2026.
+
+## Rulings
+
+- R1: `frontend-design` ditahan — LICENSE lokal rusak (“404: Not Found”)
+  dan tanpa sumber terkonfirmasi. Biaya bila salah: satu skill populer
+  absen dari repo sampai verifikasi berikut.
+- R2: Link-only Vercel diperluas ke 6 skill (termasuk
+  web-design-guidelines & writing-guidelines) — upstream sama, sama-sama
+  tanpa lisensi. Biaya bila salah: dua skill kurang yang ikut disalin.
+- R3: Task H2–H7 tidak dikerjakan sekaligus hari ini; dijadwalkan
+  automation harian sesuai permintaan ritme 7 hari. Biaya bila salah:
+  selesai lebih lambat, sesuai desain yang disetujui.

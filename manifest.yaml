@@ -1,0 +1,705 @@
+# Source of truth for every item in this repo. See AGENTS.md for the
+# permissioned installer contract agents must follow when installing.
+items:
+- name: clean-code
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/clean-code
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: craft-studio
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/craft-studio
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: create-migration
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/create-migration
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: impeccable
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/impeccable
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: media-toolkit
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/media-toolkit
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: nothing-design
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/nothing-design
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: playwright-cli
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/playwright-cli
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: playwright-trace
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/playwright-trace
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: threejs-3d
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/threejs-3d
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: web-search
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/web-search
+  publish_mode: copy
+  batch: H2
+  status: planned
+- name: applying-themes
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/applying-themes
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: building-accessible-interfaces
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/building-accessible-interfaces
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: building-finetuning-datasets
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/building-finetuning-datasets
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: building-mcp-servers
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/building-mcp-servers
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: building-web-artifacts
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/building-web-artifacts
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: coauthoring-docs
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/coauthoring-docs
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: creating-algorithmic-art
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/creating-algorithmic-art
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: designing-canvas-art
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/designing-canvas-art
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: designing-frontend-interfaces
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/designing-frontend-interfaces
+  publish_mode: copy
+  batch: H3
+  status: planned
+- name: designing-user-experience
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/designing-user-experience
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: evolving-apis-and-schemas
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/evolving-apis-and-schemas
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: humanize-writing
+  kind: skill
+  origin: third-party
+  license: MIT (jpeggdev)
+  source: github.com/jpeggdev/humanize-writing
+  dest: ~/.config/opencode/skills/humanize-writing
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: investigating-performance
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/investigating-performance
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: processing-pdf
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/processing-pdf
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: reviewing-interface-quality
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/reviewing-interface-quality
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: reviewing-security
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/reviewing-security
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: testing-webapps
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/testing-webapps
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: writing-release-notes
+  kind: skill
+  origin: third-party
+  license: MIT (Osmany Montero)
+  source: github.com/osmontero/opencode-skills
+  dest: ~/.config/opencode/skills/writing-release-notes
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: composition-patterns
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: react-best-practices
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: react-native-skills
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: react-view-transitions
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: web-design-guidelines
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: writing-guidelines
+  kind: skill
+  origin: third-party
+  license: none-upstream-link-only
+  source: https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines
+  dest: null
+  publish_mode: link-only
+  batch: H3
+  status: planned
+- name: frontend-design
+  kind: skill
+  origin: unknown
+  license: invalid-local-license-file
+  source: unknown
+  dest: null
+  publish_mode: held
+  batch: held
+  status: held
+- name: ai-researcher
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/ai-researcher.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: code-reviewer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/code-reviewer.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: code-simplifier
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/code-simplifier.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: deep-research
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/deep-research.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: frontend-designer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/frontend-designer.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: media-producer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/media-producer.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: powershell-5.1-expert
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/powershell-5.1-expert.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: small-model-build
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/small-model-build.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: source-checker
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/source-checker.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: technical-writer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/technical-writer.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: threejs-3d
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/threejs-3d.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: trading-analyst
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/trading-analyst.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: check-sources
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/check-sources.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: craft
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/craft.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: deep-search
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/deep-search.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: small-code
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/small-code.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: task-brief
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/task-brief.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: web-search
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/web-search.md
+  publish_mode: copy
+  batch: H4
+  status: planned
+- name: exa
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: context7
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: sequential-thinking
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: markitdown
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: playwright
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: tradingview
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: fetch
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: huggingface
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: arxiv
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: scholar
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: serena
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: yahoo-finance
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: ccxt
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: pdf
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: video-analyzer
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: edge-tts
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: audio
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: sqlite
+  kind: mcp
+  origin: external
+  license: see upstream MCP docs
+  source: 'template: mcp/opencode.mcp.example.json'
+  dest: ~/.config/opencode/opencode.json (merge mcp.servers)
+  publish_mode: template
+  batch: H5
+  status: planned
+- name: superpowers
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-agent-memory
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-snip
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-dir-tree-tui
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-gemini-auth
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-models-discovery
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
+- name: opencode-skills-tui
+  kind: plugin
+  origin: external
+  license: see upstream plugin docs
+  source: documented in plugins/README.md
+  dest: ~/.config/opencode/opencode.jsonc (plugin entries)
+  publish_mode: external-doc
+  batch: H5
+  status: planned
