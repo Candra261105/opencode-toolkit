@@ -14,8 +14,8 @@ di mesin pengunjung: baca rencana → minta izin → backup → pasang → verif
 
 | Folder | Isi | Terbit |
 |---|---|---|
-| `skills/custom/` | Skills buatan lokal pemilik | H2 |
-| `skills/third-party/` | Skills pihak ketiga (LICENSE + atribusi asli dipertahankan) | H3–H4 |
+| `skills/custom/` | 7 skills lokal, termasuk perbaikan panduan migration | H2 |
+| `skills/third-party/` | 3 skills Apache-2.0 pada H2; batch berikutnya dengan LICENSE + atribusi asli | H2–H4 |
 | `agents/` | Subagent kustom OpenCode | H4 |
 | `commands/` | Slash commands kustom | H4 |
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) | H5 |
@@ -26,6 +26,35 @@ di mesin pengunjung: baca rencana → minta izin → backup → pasang → verif
 Beberapa skills upstream tidak memiliki lisensi yang mengizinkan
 penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
 (link-only). Lihat [`docs/attribution.md`](docs/attribution.md).
+
+### Sudah terbit: H2
+
+Sepuluh skill telah dikemas: **clean-code**, **craft-studio**,
+**create-migration**, **media-toolkit**, **nothing-design**, **threejs-3d**,
+**web-search**, serta **impeccable**, **playwright-cli**, dan **playwright-trace**.
+Tiga terakhir berasal dari upstream Apache-2.0, bukan karya orisinal pemilik;
+lihat `UPSTREAM.md` di setiap folder untuk commit sumber dan kelengkapannya.
+
+Isi skill disalin sebagai berkas statis. Dependensi runtime tidak ikut dipasang.
+Launcher Impeccable dapat mengunduh engine saat pertama digunakan; pemasangan
+skill bukan izin untuk menjalankan launcher atau mengunduhnya.
+
+Backup instalasi sengaja menolak symlink agar salinan tidak tetap menunjuk
+isi yang akan diubah. Craft menolak output ikon yang sama dengan input,
+termasuk hardlink, meskipun memakai `--force`. Render HTML/SVG hanya untuk
+konten tepercaya, bukan sandbox untuk dokumen berbahaya.
+
+Pemeriksaan repo:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_*.py' -v
+bash scripts/check-secrets.sh
+bash scripts/validate.sh
+```
+
+Tes browser nyata bersifat opsional dan memerlukan Chromium yang sudah ada.
+Jika Chromium tidak tersedia, dua tes tersebut dilewati; keberhasilan tes
+lain tidak boleh dianggap sebagai bukti isolasi browser yang sudah diuji.
 
 ## Memakai
 

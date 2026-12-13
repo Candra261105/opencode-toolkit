@@ -11,9 +11,19 @@ see `manifest.yaml`, field `origin`.
 |---|---|---|
 | [osmontero/opencode-skills](https://github.com/osmontero/opencode-skills) | MIT — Copyright © 2026 Osmany Montero (root `LICENSE` of upstream, copied into each skill folder at publish time when the local copy lacks one) | applying-themes, building-accessible-interfaces, building-finetuning-datasets, building-mcp-servers, building-web-artifacts, coauthoring-docs, creating-algorithmic-art, designing-canvas-art, designing-frontend-interfaces, designing-user-experience, evolving-apis-and-schemas, investigating-performance, processing-pdf, reviewing-interface-quality, reviewing-security, testing-webapps, writing-release-notes |
 | [jpeggdev/humanize-writing](https://github.com/jpeggdev/humanize-writing) | MIT — Copyright © 2025 jpeggdev | humanize-writing |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 — Copyright 2025 Paul Bakaus; original LICENSE included | impeccable (H2) |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | Apache-2.0 — Microsoft Corporation and contributors; original LICENSE and NOTICE included | playwright-cli, playwright-trace (H2) |
 
 Audit basis (2026-12-12): local `SKILL.md` files are byte-for-byte identical
 (SHA-256 prefix match) to the upstream files above.
+
+H2 correction (2026-12-13): the earlier owner declaration was not sufficient
+evidence for Impeccable or the two Playwright skills. They are now packaged from
+complete, pinned upstream snapshots as Apache-2.0 content, not MIT/custom.
+Every downloaded file was checked against its upstream Git blob hash. Each
+folder includes an `UPSTREAM.md` with its source commit and runtime caveats.
+The Impeccable font-index JSON and bundled source files remain unchanged;
+upstream copyright and license comments are retained.
 
 ## Link-only (not copied — upstream has no license granting reuse)
 
@@ -33,9 +43,14 @@ upstream under upstream's terms:
 
 ## Original to this repo (MIT, root LICENSE)
 
-- `skills/custom/` (10 skills declared and confirmed by the repo owner as
-  their own work on 2026-12-12), `agents/` (12), `commands/` (6), scripts,
-  and docs.
+- `skills/custom/` (7 skills after the H2 source audit corrected three earlier
+  declarations), `agents/` (12), `commands/` (6), scripts, and docs.
+- The published `create-migration` guide was repaired to focus only on
+  migrations, follow the target project's existing conventions and checks,
+  and avoid references to missing scripts or unrelated example skills.
+- Craft's local renderer and output guards were repaired after review; its
+  tests use generated files only. The local Nothing-inspired guide was made
+  standalone rather than claiming to include three missing reference files.
 - MCP server definitions in `mcp/` and plugin references in `plugins/` are
   configuration templates pointing at third-party projects; those projects
   keep their own licenses (see `manifest.yaml`, `origin: external`).

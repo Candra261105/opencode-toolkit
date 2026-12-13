@@ -11,8 +11,40 @@ then copy/merge.
 2. Back up first:
 
    ```bash
-   cp -a ~/.config/opencode ~/.config/opencode/backup-toolkit-$(date +%Y%m%d-%H%M%S)
-   ```
+    (
+      set -eu
+      config="$HOME/.config/opencode"
+      backup="$config/backup-toolkit-$(date +%Y%m%d-%H%M%S)"
+      if [ -L "$config" ]; then
+        printf 'Stop: the config root is a symlink; resolve it explicitly first.\n' >&2
+        exit 1
+      fi
+      mkdir -p "$config"
+      for item in skills agents commands opencode.json opencode.jsonc; do
+        if [ -e "$config/$item" ] || [ -L "$config/$item" ]; then
+          links=$(find "$config/$item" -type l -print -quit)
+          if [ -n "$links" ]; then
+            printf 'Stop: %s contains a symlink; resolve it explicitly first.\n' "$item" >&2
+            exit 1
+          fi
+        fi
+      done
+      mkdir "$backup"
+      for item in skills agents commands opencode.json opencode.jsonc; do
+        if [ -e "$config/$item" ] || [ -L "$config/$item" ]; then
+          cp -a -- "$config/$item" "$backup/$item"
+        fi
+      done
+      printf 'Backup: %s\n' "$backup"
+    )
+    ```
+
+   Keep the printed backup path. Only the listed categories/config files are
+   copied; the backup directory is never copied into itself. If a directory
+   with that timestamp already exists, the recipe stops instead of replacing it.
+   Symlinked config roots, categories, files and nested entries are deliberately
+   rejected before copying. A backup of a symlink is not a snapshot of its target.
+   Do not follow or replace those links without a separate, explicit plan.
 
 3. Copy only the categories/items you want, e.g.:
 

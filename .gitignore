@@ -3,4 +3,5 @@ __pycache__/
 *.bak-*
 backup-toolkit-*/
 .superpowers/
+.serena/
 .DS_Store

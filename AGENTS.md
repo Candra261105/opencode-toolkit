@@ -31,6 +31,11 @@ existing file; ask again for each overwrite.
 
 ## 4. Backup before copying
 
+Inspect destination paths without following symlinks first. If the config root,
+an approved category, a touched file, or a nested destination is a symlink,
+stop and ask the user to resolve it explicitly. Do not follow, unlink, or
+overwrite the link. Copying a symlink does not snapshot the target's contents.
+
 Create `~/.config/opencode/backup-toolkit-<YYYYMMDD-HHMMSS>/` and copy every
 destination file/folder that will be touched into it, preserving relative
 paths. State the backup path in your plan and final report (it is the

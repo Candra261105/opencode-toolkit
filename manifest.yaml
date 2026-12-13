@@ -9,7 +9,7 @@ items:
   dest: ~/.config/opencode/skills/clean-code
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: craft-studio
   kind: skill
   origin: custom
@@ -18,7 +18,7 @@ items:
   dest: ~/.config/opencode/skills/craft-studio
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: create-migration
   kind: skill
   origin: custom
@@ -27,16 +27,16 @@ items:
   dest: ~/.config/opencode/skills/create-migration
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: impeccable
   kind: skill
-  origin: custom
-  license: MIT
-  source: local ~/.config/opencode/skills
+  origin: third-party
+  license: Apache-2.0
+  source: https://github.com/pbakaus/impeccable/tree/d5d8b7526ed8818e8715ae446ed60dc3d949c900/.agents/skills/impeccable
   dest: ~/.config/opencode/skills/impeccable
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: media-toolkit
   kind: skill
   origin: custom
@@ -45,7 +45,7 @@ items:
   dest: ~/.config/opencode/skills/media-toolkit
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: nothing-design
   kind: skill
   origin: custom
@@ -54,25 +54,25 @@ items:
   dest: ~/.config/opencode/skills/nothing-design
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: playwright-cli
   kind: skill
-  origin: custom
-  license: MIT
-  source: local ~/.config/opencode/skills
+  origin: third-party
+  license: Apache-2.0
+  source: https://github.com/microsoft/playwright/tree/dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a/packages/playwright-core/src/tools/skills/playwright-cli
   dest: ~/.config/opencode/skills/playwright-cli
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: playwright-trace
   kind: skill
-  origin: custom
-  license: MIT
-  source: local ~/.config/opencode/skills
+  origin: third-party
+  license: Apache-2.0
+  source: https://github.com/microsoft/playwright/tree/dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a/packages/playwright-core/src/tools/skills/playwright-trace
   dest: ~/.config/opencode/skills/playwright-trace
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: threejs-3d
   kind: skill
   origin: custom
@@ -81,7 +81,7 @@ items:
   dest: ~/.config/opencode/skills/threejs-3d
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: web-search
   kind: skill
   origin: custom
@@ -90,7 +90,7 @@ items:
   dest: ~/.config/opencode/skills/web-search
   publish_mode: copy
   batch: H2
-  status: planned
+  status: published
 - name: applying-themes
   kind: skill
   origin: third-party
