@@ -1,8 +1,9 @@
 # Roadmap 7 hari — publikasi bertahap (12–18 Des 2026)
 
-Satu batch per hari via automation. Setiap batch wajib lulus
-`scripts/check-secrets.sh` + `scripts/validate.sh` sebelum push;
-bila gagal, batch berhenti dan dilaporkan.
+Rencana awal memakai satu batch per hari, tetapi pemilik mempercepat
+penyelesaian pada 13 Desember 2026. Setiap batch tetap wajib lulus
+`scripts/check-secrets.sh` + `scripts/validate.sh` dan seluruh regresi
+sebelum push; bila gagal, batch berhenti dan dilaporkan.
 
 - [x] **H1 (12 Des)** Scaffold repo, `manifest.yaml`, kontrak installer
   (`AGENTS.md`), scripts validasi, audit origin, draf profil.
@@ -27,7 +28,8 @@ bila gagal, batch berhenti dan dilaporkan.
   bio (butuh scope `user` pada token `gh`: `gh auth refresh -h
   github.com -s user`, lalu bio diterapkan) dan pinned (GraphQL publik
   tidak menyediakan mutasi pin — lewat UI web profil).
-- [ ] **H7 (18 Des)** Validasi akhir, showcase README, tag `v1.0.0`.
+- [x] **H7 (18 Des, dipercepat 13 Des)** Validasi akhir, showcase README,
+  tag `v1.0.0`, dan GitHub Release.
 
 ## Jadwal lanjutan (09:00 Asia/Jakarta)
 
@@ -42,12 +44,15 @@ bila gagal, batch berhenti dan dilaporkan.
 - H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v` **dibatalkan 12 Des**
   karena profil final dipercepat selesai hari ini (sisa bio/pinned
   manual mengikuti `docs/profile-maintenance.md`).
-- H7 18 Des — `aut_26b14470700180BjpMNIdXZWTq`
+- H7 18 Des — dikerjakan manual dipercepat 13 Des;
+  `aut_26b14470700180BjpMNIdXZWTq` dijeda agar tidak berjalan dua kali.
 
 Lima jadwal lama yang berakhir `S2If`, `6N9U`, `ijB8`, `b8xy`, dan
 `vF9l` dijeda pada 12 Desember ketika chat dipulihkan; bukan jadwal aktif.
 Jadwal pengganti menarget chat lanjutan pada lokasi yang tersedia.
-Batch hari berikutnya tidak dipercepat.
+Pada 13 Desember pemilik mengganti ritme tersebut: seluruh batch yang
+tersisa diselesaikan hari yang sama; jadwal H3/H4/H5/H7 pengganti dijeda
+setelah pekerjaan manual selesai agar tidak ada eksekusi ulang.
 
 ## Audit origin (12 Des 2026, bukti hash SHA-256 vs clone upstream lokal)
 
@@ -110,10 +115,14 @@ Batch hari berikutnya tidak dipercepat.
   (kedua kartu `github-readme-stats` pada gambar) dihapus dari sumber
   profil dan repo profil publik. Animasi snake kontribusi dipertahankan.
   Biaya: profil tidak lagi menampilkan ringkasan bintang/bahasa otomatis.
+- R13 (13 Des): pemilik menghapus ritme 7 hari untuk sisa batch dan
+  memerintahkan penyelesaian langsung. Biaya: riwayat commit tidak lagi
+  menunjukkan satu batch per hari; audit dan gerbang kualitas tetap penuh.
 
 ## Hasil H2 — 13 Desember 2026
 
-- Sepuluh item manifest H2 berstatus `published`; H3–H5 tetap `planned`.
+- Sepuluh item manifest H2 berstatus `published`; H3–H5 kemudian diselesaikan
+  pada percepatan yang sama di 13 Desember.
 - Tiga paket upstream memuat LICENSE, NOTICE bila disediakan, dan
   `UPSTREAM.md`. Sebanyak 83 blob upstream unik diverifikasi dengan hash Git.
 - Paket Impeccable menyertakan referensi, launcher sumber, serta metadata

@@ -194,5 +194,26 @@ class H5TemplateTests(unittest.TestCase):
         self.assertRegex(docs, r"(?i)do not (copy|install from).*cache|jangan salin.*cache")
 
 
+class FinalReleaseTests(unittest.TestCase):
+    def test_every_non_held_manifest_item_is_published(self):
+        items = manifest_items()
+        held = [item for item in items if item.get("status") == "held"]
+        self.assertEqual([item["name"] for item in held], ["frontend-design"])
+        self.assertTrue(
+            all(item["status"] == "published" for item in items if item["name"] != "frontend-design")
+        )
+        self.assertFalse((ROOT / "skills/third-party/frontend-design").exists())
+        self.assertFalse((ROOT / "skills/custom/frontend-design").exists())
+
+    def test_readme_no_longer_claims_staged_publication_is_in_progress(self):
+        readme = (ROOT / "README.md").read_text()
+        self.assertNotIn("sedang diterbitkan bertahap", readme)
+        self.assertIn("Selesai diterbitkan", readme)
+
+    def test_roadmap_marks_h7_complete(self):
+        roadmap = (ROOT / "docs/roadmap-7-days.md").read_text()
+        self.assertRegex(roadmap, r"(?m)^- \[x\] \*\*H7 \(18 Des, dipercepat 13 Des\)\*\*")
+
+
 if __name__ == "__main__":
     unittest.main()

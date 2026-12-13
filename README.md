@@ -1,14 +1,15 @@
 # opencode-toolkit
 
 Skills, agents, commands, MCP servers, dan plugins untuk
-[OpenCode](https://opencode.ai) — kurasi personal `@Candra261105` yang
-diterbitkan bertahap selama 7 hari (12–18 Desember 2026), lengkap dengan
-kontrak installer berizin agar agent (OpenCode dll.) memasangnya dengan aman
-di mesin pengunjung: baca rencana → minta izin → backup → pasang → verifikasi.
+[OpenCode](https://opencode.ai) — kurasi personal `@Candra261105`, lengkap
+dengan kontrak installer berizin agar agent (OpenCode dll.) memasangnya
+dengan aman di mesin pengunjung: baca rencana → minta izin → backup →
+pasang → verifikasi.
 
-> **Status: sedang diterbitkan bertahap.** Lihat
-> [`docs/roadmap-7-days.md`](docs/roadmap-7-days.md) untuk progres per hari.
-> Bagian yang belum terbit akan muncul sesuai jadwal roadmap.
+> **Status: Selesai diterbitkan.** Rencana awal 12–18 Desember 2026
+> dipercepat dan diselesaikan pada 13 Desember 2026 atas instruksi pemilik.
+> Lihat [`docs/roadmap-7-days.md`](docs/roadmap-7-days.md) untuk catatan
+> audit, lisensi, dan keputusan di setiap batch.
 
 ## Isi repo
 
@@ -21,19 +22,27 @@ di mesin pengunjung: baca rencana → minta izin → backup → pasang → verif
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) | H5 |
 | `plugins/` | Dokumentasi plugin npm + contoh konfigurasi | H5 |
 | `manifest.yaml` | Katalog semua item: asal, lisensi, tujuan instalasi | H1 |
-| `profile/` | Draf README profil GitHub pemilik | H1 (final H6) |
+| `profile/` | Sumber README profil GitHub pemilik (sinkron dengan repo profil) | H1/H6 |
 
 Beberapa skills upstream tidak memiliki lisensi yang mengizinkan
 penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
 (link-only). Lihat [`docs/attribution.md`](docs/attribution.md).
 
-### Sudah terbit: H2
+### Isi lengkap yang terbit
 
-Sepuluh skill telah dikemas: **clean-code**, **craft-studio**,
-**create-migration**, **media-toolkit**, **nothing-design**, **threejs-3d**,
-**web-search**, serta **impeccable**, **playwright-cli**, dan **playwright-trace**.
-Tiga terakhir berasal dari upstream Apache-2.0, bukan karya orisinal pemilik;
-lihat `UPSTREAM.md` di setiap folder untuk commit sumber dan kelengkapannya.
+- **Skills custom (7):** clean-code, craft-studio, create-migration,
+  media-toolkit, nothing-design, threejs-3d, web-search.
+- **Skills pihak ketiga (21):** impeccable, playwright-cli, playwright-trace,
+  17 skills osmontero/opencode-skills, dan humanize-writing. Lisensi mengikuti
+  file di setiap folder (MIT atau Apache-2.0); lihat `UPSTREAM.md` pada paket
+  snapshot khusus dan [`docs/attribution.md`](docs/attribution.md).
+- **Link-only (6):** skill Vercel yang hanya ditautkan, tidak disalin.
+- **Held (1):** `frontend-design` dikecualikan sampai sumber/lisensi valid
+  terkonfirmasi.
+- **Agents (12), commands (6), MCP template (18), dan plugin docs (7).**
+
+Profil publik tidak lagi menampilkan bagian **Statistik GitHub**; animasi
+snake kontribusi dan bagian profil lainnya dipertahankan.
 
 Isi skill disalin sebagai berkas statis. Dependensi runtime tidak ikut dipasang.
 Launcher Impeccable dapat mengunduh engine saat pertama digunakan; pemasangan
