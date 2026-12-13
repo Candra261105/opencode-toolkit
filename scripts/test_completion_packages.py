@@ -205,14 +205,14 @@ class FinalReleaseTests(unittest.TestCase):
         self.assertFalse((ROOT / "skills/third-party/frontend-design").exists())
         self.assertFalse((ROOT / "skills/custom/frontend-design").exists())
 
-    def test_readme_no_longer_claims_staged_publication_is_in_progress(self):
+    def test_readme_has_no_publication_status_block(self):
         readme = (ROOT / "README.md").read_text()
         self.assertNotIn("sedang diterbitkan bertahap", readme)
-        self.assertIn("Selesai diterbitkan", readme)
+        self.assertNotIn("Selesai diterbitkan", readme)
+        self.assertNotIn("roadmap-7-days", readme)
 
-    def test_roadmap_marks_h7_complete(self):
-        roadmap = (ROOT / "docs/roadmap-7-days.md").read_text()
-        self.assertRegex(roadmap, r"(?m)^- \[x\] \*\*H7 \(18 Des, dipercepat 13 Des\)\*\*")
+    def test_roadmap_file_is_removed(self):
+        self.assertFalse((ROOT / "docs/roadmap-7-days.md").exists())
 
 
 import tarfile

@@ -14,7 +14,7 @@ tanpa mengulang pekerjaan awal.
   Dua salinan tidak boleh divergen.
 - **Bio** adalah satu bidang di profil akun (bukan di README).
 - **Katalog proyek & toolkit** ada di repo `opencode-toolkit`
-  (`manifest.yaml`, `docs/roadmap-7-days.md`).
+  (`manifest.yaml`).
 
 ## Aset gambar profil (layanan eksternal + snake)
 

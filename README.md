@@ -6,11 +6,6 @@ dengan kontrak installer berizin agar agent (OpenCode dll.) memasangnya
 dengan aman di mesin pengunjung: baca rencana → minta izin → backup →
 pasang → verifikasi.
 
-> **Status: Selesai diterbitkan.** Rencana awal 12–18 Desember 2026
-> dipercepat dan diselesaikan pada 13 Desember 2026 atas instruksi pemilik.
-> Lihat [`docs/roadmap-7-days.md`](docs/roadmap-7-days.md) untuk catatan
-> audit, lisensi, dan keputusan publikasi.
-
 ## Isi repo
 
 | Folder | Isi |
