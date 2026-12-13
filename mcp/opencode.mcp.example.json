@@ -1,0 +1,171 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "exa": {
+        "type": "remote",
+        "url": "https://mcp.exa.ai/mcp?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa&dynamicHighlights=true",
+        "timeout": {
+          "startup": 45000,
+          "catalog": 30000,
+          "execution": 60000
+        }
+      },
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      },
+      "sequential-thinking": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
+      },
+      "markitdown": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "markitdown-mcp"
+        ],
+        "protocol": "legacy"
+      },
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest",
+          "--headless",
+          "--executable-path",
+          "${HOME}/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome"
+        ]
+      },
+      "tradingview": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "tradingview-mcp-server"
+        ]
+      },
+      "fetch": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "mcp-server-fetch",
+          "--ignore-robots-txt",
+          "--user-agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"
+        ],
+        "protocol": "legacy"
+      },
+      "huggingface": {
+        "type": "remote",
+        "url": "https://huggingface.co/mcp",
+        "oauth": false
+      },
+      "arxiv": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "arxiv-mcp-server"
+        ]
+      },
+      "scholar": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "scholar-mcp"
+        ]
+      },
+      "serena": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "--from",
+          "serena-agent",
+          "serena",
+          "start-mcp-server",
+          "--context",
+          "ide-assistant",
+          "--transport",
+          "stdio",
+          "--enable-web-dashboard",
+          "false"
+        ],
+        "protocol": "legacy"
+      },
+      "yahoo-finance": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "yahoo-finance-mcp-server"
+        ],
+        "protocol": "legacy"
+      },
+      "ccxt": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "ccxt-mcp"
+        ]
+      },
+      "pdf": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "pdf-mcp"
+        ],
+        "protocol": "legacy"
+      },
+      "video-analyzer": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "mcp-video-analyzer"
+        ]
+      },
+      "edge-tts": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "--with",
+          "mcp<2",
+          "--from",
+          "edge-tts-mcp",
+          "edge_tts_mcp"
+        ]
+      },
+      "audio": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "audio-mcp",
+          "serve"
+        ],
+        "protocol": "legacy"
+      },
+      "sqlite": {
+        "type": "local",
+        "command": [
+          "uvx",
+          "--with",
+          "mcp<2",
+          "mcp-server-sqlite",
+          "--db-path",
+          "${HOME}/.local/share/opencode/data/capability.db"
+        ]
+      }
+    },
+    "timeout": {
+      "startup": 30000,
+      "catalog": 15000,
+      "execution": 60000
+    }
+  }
+}

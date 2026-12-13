@@ -59,8 +59,9 @@ then copy/merge.
 
 ## MCP servers
 
-`mcp/opencode.mcp.example.json` is a **template** (published H5 of the
-7-day roadmap; may still be a placeholder before that).
+`mcp/opencode.mcp.example.json` is a sanitized **template** (published in
+the accelerated H5 batch) containing the 18 MCP server shapes without local
+credentials or absolute home paths.
 
 - Merge its `mcp.servers` entries into your `opencode.json` — do not replace
   your whole config.

@@ -17,8 +17,9 @@ bila gagal, batch berhenti dan dilaporkan.
   lengkap; `humanize-writing` dilengkapi referensi dan LICENSE dari snapshot
   upstream. `agents/` (12) dan `commands/` (6) terpasang sebagai materi statis
   tanpa temuan kredensial/path pribadi.
-- [ ] **H5 (16 Des)** `mcp/opencode.mcp.example.json` (18 MCP disanitasi)
-  + `plugins/README.md` (7 plugin).
+- [x] **H5 (16 Des, dipercepat 13 Des)** `mcp/opencode.mcp.example.json`
+  (18 MCP disanitasi dengan placeholder `${HOME}`) + `plugins/README.md`
+  (7 plugin, tanpa menyalin cache npm).
 - [x] **H6 Profil final — dipercepat ke 12 Des** (atas permintaan
   pemilik; dapat diperbarui berkelanjutan, lihat
   `docs/profile-maintenance.md`): repo `Candra261105/Candra261105`
@@ -36,7 +37,8 @@ bila gagal, batch berhenti dan dilaporkan.
   `aut_26b1446f8001n5C0SS7uEDiNeJ` dijeda agar tidak berjalan dua kali.
 - H4 15 Des — dikerjakan manual dipercepat 13 Des;
   `aut_26b1446fe0016M5co5EuvmUnx3` dijeda agar tidak berjalan dua kali.
-- H5 16 Des — `aut_26b144703001h2kNKFeog5WHXT`
+- H5 16 Des — dikerjakan manual dipercepat 13 Des;
+  `aut_26b144703001h2kNKFeog5WHXT` dijeda agar tidak berjalan dua kali.
 - H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v` **dibatalkan 12 Des**
   karena profil final dipercepat selesai hari ini (sisa bio/pinned
   manual mengikuti `docs/profile-maintenance.md`).

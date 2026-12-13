@@ -486,7 +486,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: context7
   kind: mcp
   origin: external
@@ -495,7 +495,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: sequential-thinking
   kind: mcp
   origin: external
@@ -504,7 +504,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: markitdown
   kind: mcp
   origin: external
@@ -513,7 +513,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: playwright
   kind: mcp
   origin: external
@@ -522,7 +522,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: tradingview
   kind: mcp
   origin: external
@@ -531,7 +531,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: fetch
   kind: mcp
   origin: external
@@ -540,7 +540,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: huggingface
   kind: mcp
   origin: external
@@ -549,7 +549,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: arxiv
   kind: mcp
   origin: external
@@ -558,7 +558,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: scholar
   kind: mcp
   origin: external
@@ -567,7 +567,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: serena
   kind: mcp
   origin: external
@@ -576,7 +576,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: yahoo-finance
   kind: mcp
   origin: external
@@ -585,7 +585,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: ccxt
   kind: mcp
   origin: external
@@ -594,7 +594,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: pdf
   kind: mcp
   origin: external
@@ -603,7 +603,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: video-analyzer
   kind: mcp
   origin: external
@@ -612,7 +612,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: edge-tts
   kind: mcp
   origin: external
@@ -621,7 +621,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: audio
   kind: mcp
   origin: external
@@ -630,7 +630,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: sqlite
   kind: mcp
   origin: external
@@ -639,7 +639,7 @@ items:
   dest: ~/.config/opencode/opencode.json (merge mcp.servers)
   publish_mode: template
   batch: H5
-  status: planned
+  status: published
 - name: superpowers
   kind: plugin
   origin: external
@@ -648,7 +648,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-agent-memory
   kind: plugin
   origin: external
@@ -657,7 +657,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-snip
   kind: plugin
   origin: external
@@ -666,7 +666,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-dir-tree-tui
   kind: plugin
   origin: external
@@ -675,7 +675,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-gemini-auth
   kind: plugin
   origin: external
@@ -684,7 +684,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-models-discovery
   kind: plugin
   origin: external
@@ -693,7 +693,7 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published
 - name: opencode-skills-tui
   kind: plugin
   origin: external
@@ -702,4 +702,4 @@ items:
   dest: ~/.config/opencode/opencode.jsonc (plugin entries)
   publish_mode: external-doc
   batch: H5
-  status: planned
+  status: published

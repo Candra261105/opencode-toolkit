@@ -160,5 +160,39 @@ class H4PackageTests(unittest.TestCase):
                 self.assertIsNone(HOME_PATH.search(content))
 
 
+import json
+
+
+class H5TemplateTests(unittest.TestCase):
+    def test_h5_items_are_published(self):
+        items = items_for("H5")
+        self.assertEqual(len(items), 25)
+        self.assertTrue(all(item["status"] == "published" for item in items))
+
+    def test_sanitized_mcp_template_is_valid_and_private_path_free(self):
+        path = ROOT / "mcp/opencode.mcp.example.json"
+        self.assertTrue(path.is_file())
+        text = path.read_text()
+        data = json.loads(text)
+        servers = data["mcp"]["servers"]
+        expected = {item["name"] for item in items_for("H5") if item.get("kind") == "mcp"}
+        self.assertEqual(set(servers), expected)
+        self.assertEqual(len(servers), 18)
+        self.assertIn("timeout", data["mcp"])
+        self.assertIsNone(CREDENTIAL.search(text))
+        self.assertIsNone(HOME_PATH.search(text.replace("${HOME}/", "")))
+        self.assertNotIn("ikandi" + "linux", text)
+
+    def test_plugin_docs_list_all_plugins_and_forbid_cache_copying(self):
+        items = [item for item in items_for("H5") if item.get("kind") == "plugin"]
+        self.assertEqual(len(items), 7)
+        docs = (ROOT / "plugins/README.md").read_text()
+        for item in items:
+            with self.subTest(plugin=item["name"]):
+                self.assertIn(item["name"], docs)
+        self.assertIn("${HOME}", docs)
+        self.assertRegex(docs, r"(?i)do not (copy|install from).*cache|jangan salin.*cache")
+
+
 if __name__ == "__main__":
     unittest.main()
