@@ -4,7 +4,7 @@
   (keep both in sync; guide: opencode-toolkit/docs/profile-maintenance.md).
   Design inspired by curated community profile READMEs
   (maxrohowsky/best-github-profile-readme): animated header, skill badges,
-  about block, stats cards, contribution snake. No content or personal
+  about block, contribution snake. No content or personal
   assets are copied from those profiles; images come from the public
   generator services linked inline below.
   No personal data beyond the GitHub username is asserted (owner decision).
@@ -55,13 +55,6 @@ penuh**), agents, commands, MCP servers, dan dokumentasi plugins —
 dirancang agar agent AI memasangnya hanya dengan izin Anda, didahului
 backup, tanpa menimpa konfigurasi Anda sembarangan.
 Detail dan cara pakai: [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit).
-
-## Statistik GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Candra261105&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub Candra261105" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Candra261105&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Bahasa teratas Candra261105" />
-</div>
 
 <div align="center">
   <picture>

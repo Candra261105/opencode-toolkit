@@ -106,6 +106,10 @@ Batch hari berikutnya tidak dipercepat.
   tersedia. Dua tes browser nyata dilewati; tes batas argumen renderer
   tetap dijalankan. Biaya: isolasi file pada browser nyata belum dibuktikan
   pada mesin ini; tidak ada browser atau dependensi yang diunduh.
+- R12 (13 Des): atas permintaan pemilik, bagian **Statistik GitHub**
+  (kedua kartu `github-readme-stats` pada gambar) dihapus dari sumber
+  profil dan repo profil publik. Animasi snake kontribusi dipertahankan.
+  Biaya: profil tidak lagi menampilkan ringkasan bintang/bahasa otomatis.
 
 ## Hasil H2 — 13 Desember 2026
 
