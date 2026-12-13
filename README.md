@@ -9,20 +9,20 @@ pasang → verifikasi.
 > **Status: Selesai diterbitkan.** Rencana awal 12–18 Desember 2026
 > dipercepat dan diselesaikan pada 13 Desember 2026 atas instruksi pemilik.
 > Lihat [`docs/roadmap-7-days.md`](docs/roadmap-7-days.md) untuk catatan
-> audit, lisensi, dan keputusan di setiap batch.
+> audit, lisensi, dan keputusan publikasi.
 
 ## Isi repo
 
-| Folder | Isi | Terbit |
-|---|---|---|
-| `skills/custom/` | 7 skills lokal, termasuk perbaikan panduan migration | H2 |
-| `skills/third-party/` | 21 skills pihak ketiga lengkap (H2 Apache-2.0; H3–H4 campuran MIT/Apache-2.0 per folder) dengan LICENSE + atribusi asli | H2–H4 |
-| `agents/` | Subagent kustom OpenCode | H4 |
-| `commands/` | Slash commands kustom | H4 |
-| `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) | H5 |
-| `plugins/` | Dokumentasi plugin npm + contoh konfigurasi | H5 |
-| `manifest.yaml` | Katalog semua item: asal, lisensi, tujuan instalasi | H1 |
-| `profile/` | Sumber README profil GitHub pemilik (sinkron dengan repo profil) | H1/H6 |
+| Folder | Isi |
+|---|---|
+| `skills/custom/` | 7 skills lokal, termasuk perbaikan panduan migration |
+| `skills/third-party/` | 21 skills pihak ketiga lengkap (MIT/Apache-2.0 per folder) dengan LICENSE + atribusi asli |
+| `agents/` | Subagent kustom OpenCode |
+| `commands/` | Slash commands kustom |
+| `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) |
+| `plugins/` | Dokumentasi plugin npm + contoh konfigurasi |
+| `manifest.yaml` | Katalog semua item: asal, lisensi, tujuan instalasi |
+| `profile/` | Sumber README profil GitHub pemilik (sinkron dengan repo profil) |
 
 Beberapa skills upstream tidak memiliki lisensi yang mengizinkan
 penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
