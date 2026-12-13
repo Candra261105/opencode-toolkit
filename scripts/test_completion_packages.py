@@ -1,0 +1,131 @@
+"""Completion tests for the accelerated H3-H7 publication."""
+
+from pathlib import Path
+import re
+import unittest
+from urllib.parse import unquote
+
+
+ROOT = Path(__file__).resolve().parent.parent
+HOME_PATH = re.compile(r"/home/[^/\s]+/")
+CREDENTIAL = re.compile(
+    r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|\bsk-[A-Za-z0-9_-]{10,}|"
+    r"Bearer [A-Za-z0-9._-]{10,}|AKIA[0-9A-Z]{12,}|-----BEGIN [A-Z ]*PRIVATE KEY-----"
+)
+
+
+def manifest_items():
+    items = []
+    for line in (ROOT / "manifest.yaml").read_text().splitlines():
+        if line.startswith("- name:"):
+            items.append({"name": line.split(":", 1)[1].strip()})
+        elif line.startswith("  ") and ":" in line and items:
+            key, value = line.strip().split(":", 1)
+            items[-1][key] = value.strip()
+    return items
+
+
+def items_for(batch, publish_mode=None):
+    selected = [item for item in manifest_items() if item.get("batch") == batch]
+    if publish_mode is not None:
+        selected = [item for item in selected if item.get("publish_mode") == publish_mode]
+    return selected
+
+
+def prose(text, keep_inline=False):
+    lines = []
+    fence = None
+    for line in text.splitlines():
+        stripped = line.lstrip()
+        if stripped.startswith(("```", "~~~")):
+            marker = stripped[:3]
+            if fence is None:
+                fence = marker
+            elif fence == marker:
+                fence = None
+        elif fence is None:
+            lines.append(line)
+    text = "\n".join(lines)
+    return text if keep_inline else re.sub(r"(`+)(.*?)\1", "", text)
+
+
+def assert_skill_package_complete(case, item):
+    folder = ROOT / "skills" / item["origin"] / item["name"]
+    document = folder / "SKILL.md"
+    case.assertTrue(document.is_file(), str(document.relative_to(ROOT)))
+    frontmatter = document.read_text().split("---", 2)[1]
+    case.assertRegex(frontmatter, r"(?m)^name:\s*" + re.escape(item["name"]) + r"\s*$")
+    case.assertRegex(frontmatter, r"(?m)^description:\s*\S")
+
+    licenses = [
+        path for path in folder.iterdir()
+        if path.is_file() and path.name.lower().startswith(("license", "copying"))
+    ]
+    case.assertTrue(licenses, f"missing LICENSE for {item['name']}")
+    license_text = "\n".join(path.read_text(errors="ignore") for path in licenses)
+    declared = item.get("license", "")
+    if declared.startswith("Apache-2.0"):
+        case.assertIn("Apache License", license_text)
+    elif declared.startswith("MIT"):
+        case.assertIn("MIT License", license_text)
+    else:
+        case.fail(f"unsupported declared license for {item['name']}: {declared}")
+
+    for path in folder.rglob("*"):
+        case.assertFalse(path.is_symlink(), str(path.relative_to(ROOT)))
+        case.assertNotEqual(path.name, "__pycache__")
+        case.assertNotEqual(path.suffix, ".pyc")
+
+    for path in folder.rglob("*.md"):
+        content = path.read_text(errors="ignore")
+        case.assertIsNone(CREDENTIAL.search(content), str(path.relative_to(ROOT)))
+        case.assertIsNone(HOME_PATH.search(content), str(path.relative_to(ROOT)))
+        for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", prose(content)):
+            target = unquote(target.split("#", 1)[0])
+            if not target or "://" in target or target.startswith(("mailto:", "<")):
+                continue
+            case.assertTrue(
+                (path.parent / target).exists(),
+                f"{path.relative_to(ROOT)} -> {target}",
+            )
+        for line in prose(content, keep_inline=True).splitlines():
+            targets = re.findall(r"`((?:references?|scripts?)/[A-Za-z0-9_./-]+)`", line)
+            if not targets:
+                continue
+            named_siblings = []
+            for token in re.findall(r"`([A-Za-z0-9][A-Za-z0-9_-]*)`", line):
+                sibling = folder.parent / token
+                if sibling.is_dir() and sibling != folder:
+                    named_siblings.append(sibling)
+            for target in set(targets):
+                candidates = [folder / target] + [sibling / target for sibling in named_siblings]
+                case.assertTrue(
+                    any(candidate.exists() for candidate in candidates),
+                    f"{path.relative_to(ROOT)} -> literal {target}",
+                )
+
+
+class H3PackageTests(unittest.TestCase):
+    def test_h3_copy_items_are_published(self):
+        items = items_for("H3", "copy")
+        self.assertEqual(len(items), 9)
+        self.assertTrue(all(item["status"] == "published" for item in items))
+
+    def test_h3_copy_items_are_complete(self):
+        for item in items_for("H3", "copy"):
+            with self.subTest(name=item["name"]):
+                assert_skill_package_complete(self, item)
+
+    def test_h3_link_only_items_are_documented_not_copied(self):
+        items = items_for("H3", "link-only")
+        self.assertEqual(len(items), 6)
+        self.assertTrue(all(item["status"] == "published" for item in items))
+        attribution = (ROOT / "docs/attribution.md").read_text()
+        for item in items:
+            with self.subTest(name=item["name"]):
+                self.assertIn(item["name"], attribution)
+                self.assertFalse((ROOT / "skills/third-party" / item["name"]).exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

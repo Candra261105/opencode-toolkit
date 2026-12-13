@@ -15,7 +15,7 @@ di mesin pengunjung: baca rencana → minta izin → backup → pasang → verif
 | Folder | Isi | Terbit |
 |---|---|---|
 | `skills/custom/` | 7 skills lokal, termasuk perbaikan panduan migration | H2 |
-| `skills/third-party/` | 3 skills Apache-2.0 pada H2; batch berikutnya dengan LICENSE + atribusi asli | H2–H4 |
+| `skills/third-party/` | 3 skills Apache-2.0 pada H2 dan 9 skills MIT batch A pada H3, dengan LICENSE + atribusi asli | H2–H4 |
 | `agents/` | Subagent kustom OpenCode | H4 |
 | `commands/` | Slash commands kustom | H4 |
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) | H5 |

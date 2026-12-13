@@ -94,12 +94,12 @@ items:
 - name: applying-themes
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/applying-themes
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: building-accessible-interfaces
   kind: skill
   origin: third-party
@@ -108,7 +108,7 @@ items:
   dest: ~/.config/opencode/skills/building-accessible-interfaces
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: building-finetuning-datasets
   kind: skill
   origin: third-party
@@ -117,61 +117,61 @@ items:
   dest: ~/.config/opencode/skills/building-finetuning-datasets
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: building-mcp-servers
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/building-mcp-servers
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: building-web-artifacts
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/building-web-artifacts
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: coauthoring-docs
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/coauthoring-docs
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: creating-algorithmic-art
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/creating-algorithmic-art
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: designing-canvas-art
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/designing-canvas-art
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: designing-frontend-interfaces
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/designing-frontend-interfaces
   publish_mode: copy
   batch: H3
-  status: planned
+  status: published
 - name: designing-user-experience
   kind: skill
   origin: third-party
@@ -261,7 +261,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: react-best-practices
   kind: skill
   origin: third-party
@@ -270,7 +270,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: react-native-skills
   kind: skill
   origin: third-party
@@ -279,7 +279,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: react-view-transitions
   kind: skill
   origin: third-party
@@ -288,7 +288,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: web-design-guidelines
   kind: skill
   origin: third-party
@@ -297,7 +297,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: writing-guidelines
   kind: skill
   origin: third-party
@@ -306,7 +306,7 @@ items:
   dest: null
   publish_mode: link-only
   batch: H3
-  status: planned
+  status: published
 - name: frontend-design
   kind: skill
   origin: unknown

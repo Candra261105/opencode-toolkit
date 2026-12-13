@@ -9,8 +9,10 @@ bila gagal, batch berhenti dan dilaporkan.
 - [x] **H2 (13 Des)** 10 skill lengkap: 7 di `skills/custom/` dan 3 upstream
   Apache-2.0 di `skills/third-party/`. Koreksi asal/lisensi disetujui pemilik;
   rincian sumber dan pemeriksaan ada di bagian H2 di bawah.
-- [ ] **H3 (14 Des)** `skills/third-party/` batch A (9) + dokumentasi
-  link-only Vercel (6) di attribution.
+- [x] **H3 (14 Des, dipercepat 13 Des)** `skills/third-party/` batch A (9)
+  lengkap byte-identical terhadap clone upstream; 2 folder tanpa LICENSE
+  lokal dilengkapi LICENSE root MIT upstream. Dokumentasi link-only Vercel
+  (6) berstatus published tanpa menyalin isi skill.
 - [ ] **H4 (15 Des)** `skills/third-party/` batch B (9) + `agents/` (12)
   + `commands/` (6).
 - [ ] **H5 (16 Des)** `mcp/opencode.mcp.example.json` (18 MCP disanitasi)
@@ -28,7 +30,8 @@ bila gagal, batch berhenti dan dilaporkan.
 
 - H2 13 Des — dikerjakan manual atas permintaan pemilik;
   `aut_26b1446f200149os7QvD731L0t` dijeda agar tidak berjalan dua kali.
-- H3 14 Des — `aut_26b1446f8001n5C0SS7uEDiNeJ`
+- H3 14 Des — dikerjakan manual dipercepat 13 Des;
+  `aut_26b1446f8001n5C0SS7uEDiNeJ` dijeda agar tidak berjalan dua kali.
 - H4 15 Des — `aut_26b1446fe0016M5co5EuvmUnx3`
 - H5 16 Des — `aut_26b144703001h2kNKFeog5WHXT`
 - H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v` **dibatalkan 12 Des**

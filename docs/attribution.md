@@ -9,13 +9,24 @@ see `manifest.yaml`, field `origin`.
 
 | Upstream | License | Skills |
 |---|---|---|
-| [osmontero/opencode-skills](https://github.com/osmontero/opencode-skills) | MIT — Copyright © 2026 Osmany Montero (root `LICENSE` of upstream, copied into each skill folder at publish time when the local copy lacks one) | applying-themes, building-accessible-interfaces, building-finetuning-datasets, building-mcp-servers, building-web-artifacts, coauthoring-docs, creating-algorithmic-art, designing-canvas-art, designing-frontend-interfaces, designing-user-experience, evolving-apis-and-schemas, investigating-performance, processing-pdf, reviewing-interface-quality, reviewing-security, testing-webapps, writing-release-notes |
+| [osmontero/opencode-skills](https://github.com/osmontero/opencode-skills) | Per-folder `LICENSE.txt` where present (Apache-2.0 or MIT); otherwise upstream root MIT — Copyright © 2026 Osmany Montero — added at publish time | applying-themes, building-accessible-interfaces, building-finetuning-datasets, building-mcp-servers, building-web-artifacts, coauthoring-docs, creating-algorithmic-art, designing-canvas-art, designing-frontend-interfaces, designing-user-experience, evolving-apis-and-schemas, investigating-performance, processing-pdf, reviewing-interface-quality, reviewing-security, testing-webapps, writing-release-notes |
 | [jpeggdev/humanize-writing](https://github.com/jpeggdev/humanize-writing) | MIT — Copyright © 2025 jpeggdev | humanize-writing |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 — Copyright 2025 Paul Bakaus; original LICENSE included | impeccable (H2) |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | Apache-2.0 — Microsoft Corporation and contributors; original LICENSE and NOTICE included | playwright-cli, playwright-trace (H2) |
 
 Audit basis (2026-12-12): local `SKILL.md` files are byte-for-byte identical
 (SHA-256 prefix match) to the upstream files above.
+
+H3 accelerated copy (2026-12-13): the nine published folders were rechecked
+file-by-file against the local `osmontero/opencode-skills` clone and are
+byte-identical. Seven folders carry their own Apache-2.0 `LICENSE.txt`
+(Copyright 2026 Anthropic, PBC), so the manifest now states Apache-2.0 for
+those items instead of the blanket root-MIT label. The other two,
+`building-accessible-interfaces` and `building-finetuning-datasets`, lacked a
+folder license locally, so the upstream root MIT `LICENSE` was added as
+`LICENSE.txt` in each folder. One reference properly points to
+`scripts/check_contrast.py` in the sibling `applying-themes` skill, which is
+packaged in the same batch.
 
 H2 correction (2026-12-13): the earlier owner declaration was not sufficient
 evidence for Impeccable or the two Playwright skills. They are now packaged from
