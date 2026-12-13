@@ -13,8 +13,10 @@ bila gagal, batch berhenti dan dilaporkan.
   lengkap byte-identical terhadap clone upstream; 2 folder tanpa LICENSE
   lokal dilengkapi LICENSE root MIT upstream. Dokumentasi link-only Vercel
   (6) berstatus published tanpa menyalin isi skill.
-- [ ] **H4 (15 Des)** `skills/third-party/` batch B (9) + `agents/` (12)
-  + `commands/` (6).
+- [x] **H4 (15 Des, dipercepat 13 Des)** `skills/third-party/` batch B (9)
+  lengkap; `humanize-writing` dilengkapi referensi dan LICENSE dari snapshot
+  upstream. `agents/` (12) dan `commands/` (6) terpasang sebagai materi statis
+  tanpa temuan kredensial/path pribadi.
 - [ ] **H5 (16 Des)** `mcp/opencode.mcp.example.json` (18 MCP disanitasi)
   + `plugins/README.md` (7 plugin).
 - [x] **H6 Profil final — dipercepat ke 12 Des** (atas permintaan
@@ -32,7 +34,8 @@ bila gagal, batch berhenti dan dilaporkan.
   `aut_26b1446f200149os7QvD731L0t` dijeda agar tidak berjalan dua kali.
 - H3 14 Des — dikerjakan manual dipercepat 13 Des;
   `aut_26b1446f8001n5C0SS7uEDiNeJ` dijeda agar tidak berjalan dua kali.
-- H4 15 Des — `aut_26b1446fe0016M5co5EuvmUnx3`
+- H4 15 Des — dikerjakan manual dipercepat 13 Des;
+  `aut_26b1446fe0016M5co5EuvmUnx3` dijeda agar tidak berjalan dua kali.
 - H5 16 Des — `aut_26b144703001h2kNKFeog5WHXT`
 - H6 17 Des — `aut_26913eb56001q4f2lNGSo37k3v` **dibatalkan 12 Des**
   karena profil final dipercepat selesai hari ini (sisa bio/pinned

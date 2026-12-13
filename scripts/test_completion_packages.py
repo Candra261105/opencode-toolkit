@@ -127,5 +127,38 @@ class H3PackageTests(unittest.TestCase):
                 self.assertFalse((ROOT / "skills/third-party" / item["name"]).exists())
 
 
+class H4PackageTests(unittest.TestCase):
+    def test_h4_copy_skills_are_published(self):
+        items = items_for("H4", "copy")
+        skills = [item for item in items if item.get("kind") == "skill"]
+        self.assertEqual(len(skills), 9)
+        self.assertTrue(all(item["status"] == "published" for item in skills))
+
+    def test_h4_copy_skills_are_complete(self):
+        for item in items_for("H4", "copy"):
+            if item.get("kind") != "skill":
+                continue
+            with self.subTest(name=item["name"]):
+                assert_skill_package_complete(self, item)
+
+    def test_h4_agents_and_commands_are_published(self):
+        agents = [item for item in items_for("H4", "copy") if item.get("kind") == "agent"]
+        commands = [item for item in items_for("H4", "copy") if item.get("kind") == "command"]
+        self.assertEqual(len(agents), 12)
+        self.assertEqual(len(commands), 6)
+        self.assertTrue(all(item["status"] == "published" for item in agents + commands))
+        self.assertEqual(len(list((ROOT / "agents").glob("*.md"))), 12)
+        self.assertEqual(len(list((ROOT / "commands").glob("*.md"))), 6)
+        for item in agents + commands:
+            folder = "agents" if item["kind"] == "agent" else "commands"
+            path = ROOT / folder / f"{item['name']}.md"
+            with self.subTest(path=str(path.relative_to(ROOT))):
+                self.assertTrue(path.is_file())
+                self.assertFalse(path.is_symlink())
+                content = path.read_text(errors="ignore")
+                self.assertIsNone(CREDENTIAL.search(content))
+                self.assertIsNone(HOME_PATH.search(content))
+
+
 if __name__ == "__main__":
     unittest.main()

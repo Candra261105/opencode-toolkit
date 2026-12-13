@@ -28,6 +28,17 @@ folder license locally, so the upstream root MIT `LICENSE` was added as
 `scripts/check_contrast.py` in the sibling `applying-themes` skill, which is
 packaged in the same batch.
 
+H4 accelerated copy (2026-12-13): the eight remaining osmontero folders were
+also byte-identical to the local clone. Six received the upstream root MIT
+license as `LICENSE.txt`; `processing-pdf` already carries MIT, while
+`testing-webapps` carries Apache-2.0 in its folder and its manifest license
+was corrected accordingly. `humanize-writing` was completed from the pinned
+upstream snapshot `da03340e5bb38cdf412f697aca66d113560f75b2`: the local copy
+had only `SKILL.md`, so `references/ai-tells.md` and the MIT `LICENSE` were
+added unchanged. No upstream credits were found in the 12 agents or
+6 commands; they remain owner-declared custom content under the repo MIT
+license, with no credential or absolute-home findings.
+
 H2 correction (2026-12-13): the earlier owner declaration was not sufficient
 evidence for Impeccable or the two Playwright skills. They are now packaged from
 complete, pinned upstream snapshots as Apache-2.0 content, not MIT/custom.

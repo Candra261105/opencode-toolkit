@@ -180,7 +180,7 @@ items:
   dest: ~/.config/opencode/skills/designing-user-experience
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: evolving-apis-and-schemas
   kind: skill
   origin: third-party
@@ -189,7 +189,7 @@ items:
   dest: ~/.config/opencode/skills/evolving-apis-and-schemas
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: humanize-writing
   kind: skill
   origin: third-party
@@ -198,7 +198,7 @@ items:
   dest: ~/.config/opencode/skills/humanize-writing
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: investigating-performance
   kind: skill
   origin: third-party
@@ -207,7 +207,7 @@ items:
   dest: ~/.config/opencode/skills/investigating-performance
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: processing-pdf
   kind: skill
   origin: third-party
@@ -216,7 +216,7 @@ items:
   dest: ~/.config/opencode/skills/processing-pdf
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: reviewing-interface-quality
   kind: skill
   origin: third-party
@@ -225,7 +225,7 @@ items:
   dest: ~/.config/opencode/skills/reviewing-interface-quality
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: reviewing-security
   kind: skill
   origin: third-party
@@ -234,16 +234,16 @@ items:
   dest: ~/.config/opencode/skills/reviewing-security
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: testing-webapps
   kind: skill
   origin: third-party
-  license: MIT (Osmany Montero)
+  license: Apache-2.0
   source: github.com/osmontero/opencode-skills
   dest: ~/.config/opencode/skills/testing-webapps
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: writing-release-notes
   kind: skill
   origin: third-party
@@ -252,7 +252,7 @@ items:
   dest: ~/.config/opencode/skills/writing-release-notes
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: composition-patterns
   kind: skill
   origin: third-party
@@ -324,7 +324,7 @@ items:
   dest: ~/.config/opencode/agents/ai-researcher.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: code-reviewer
   kind: agent
   origin: custom
@@ -333,7 +333,7 @@ items:
   dest: ~/.config/opencode/agents/code-reviewer.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: code-simplifier
   kind: agent
   origin: custom
@@ -342,7 +342,7 @@ items:
   dest: ~/.config/opencode/agents/code-simplifier.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: deep-research
   kind: agent
   origin: custom
@@ -351,7 +351,7 @@ items:
   dest: ~/.config/opencode/agents/deep-research.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: frontend-designer
   kind: agent
   origin: custom
@@ -360,7 +360,7 @@ items:
   dest: ~/.config/opencode/agents/frontend-designer.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: media-producer
   kind: agent
   origin: custom
@@ -369,7 +369,7 @@ items:
   dest: ~/.config/opencode/agents/media-producer.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: powershell-5.1-expert
   kind: agent
   origin: custom
@@ -378,7 +378,7 @@ items:
   dest: ~/.config/opencode/agents/powershell-5.1-expert.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: small-model-build
   kind: agent
   origin: custom
@@ -387,7 +387,7 @@ items:
   dest: ~/.config/opencode/agents/small-model-build.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: source-checker
   kind: agent
   origin: custom
@@ -396,7 +396,7 @@ items:
   dest: ~/.config/opencode/agents/source-checker.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: technical-writer
   kind: agent
   origin: custom
@@ -405,7 +405,7 @@ items:
   dest: ~/.config/opencode/agents/technical-writer.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: threejs-3d
   kind: agent
   origin: custom
@@ -414,7 +414,7 @@ items:
   dest: ~/.config/opencode/agents/threejs-3d.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: trading-analyst
   kind: agent
   origin: custom
@@ -423,7 +423,7 @@ items:
   dest: ~/.config/opencode/agents/trading-analyst.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: check-sources
   kind: command
   origin: custom
@@ -432,7 +432,7 @@ items:
   dest: ~/.config/opencode/commands/check-sources.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: craft
   kind: command
   origin: custom
@@ -441,7 +441,7 @@ items:
   dest: ~/.config/opencode/commands/craft.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: deep-search
   kind: command
   origin: custom
@@ -450,7 +450,7 @@ items:
   dest: ~/.config/opencode/commands/deep-search.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: small-code
   kind: command
   origin: custom
@@ -459,7 +459,7 @@ items:
   dest: ~/.config/opencode/commands/small-code.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: task-brief
   kind: command
   origin: custom
@@ -468,7 +468,7 @@ items:
   dest: ~/.config/opencode/commands/task-brief.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: web-search
   kind: command
   origin: custom
@@ -477,7 +477,7 @@ items:
   dest: ~/.config/opencode/commands/web-search.md
   publish_mode: copy
   batch: H4
-  status: planned
+  status: published
 - name: exa
   kind: mcp
   origin: external
