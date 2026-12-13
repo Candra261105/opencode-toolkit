@@ -215,5 +215,74 @@ class FinalReleaseTests(unittest.TestCase):
         self.assertRegex(roadmap, r"(?m)^- \[x\] \*\*H7 \(18 Des, dipercepat 13 Des\)\*\*")
 
 
+import tarfile
+
+
+class FinalReviewFixTests(unittest.TestCase):
+    def test_shadcn_archive_has_upstream_mit_notice(self):
+        folder = ROOT / "skills/third-party/building-web-artifacts"
+        notice = folder / "scripts/shadcn-components.LICENSE.txt"
+        self.assertTrue(notice.is_file())
+        text = notice.read_text()
+        self.assertIn("MIT License", text)
+        self.assertIn("Copyright (c) 2023 shadcn", text)
+        self.assertIn("shadcn", (ROOT / "docs/attribution.md").read_text())
+        archive = folder / "scripts/shadcn-components.tar.gz"
+        with tarfile.open(archive) as bundle:
+            members = [member for member in bundle.getmembers() if member.isfile()]
+            self.assertGreater(len(members), 0)
+            for member in members:
+                handle = bundle.extractfile(member)
+                if handle is None:
+                    continue
+                content = handle.read().decode("utf-8", errors="ignore")
+                self.assertIsNone(CREDENTIAL.search(content), member.name)
+                self.assertIsNone(HOME_PATH.search(content), member.name)
+
+    def test_every_canvas_font_family_has_ofl(self):
+        fonts = ROOT / "skills/third-party/designing-canvas-art/canvas-fonts"
+        styles = r"(Regular|Bold|Italic|BoldItalic|Medium|Light|SemiBold|Black|Thin|ExtraLight|ExtraBold)"
+        families = {
+            re.sub(rf"-{styles}\.ttf$", "", path.name)
+            for path in fonts.glob("*.ttf")
+        }
+        self.assertGreater(len(families), 20)
+        for family in families:
+            with self.subTest(family=family):
+                ofl = fonts / f"{family}-OFL.txt"
+                self.assertTrue(ofl.is_file(), f"missing OFL for {family}")
+                self.assertIn("SIL OPEN FONT LICENSE", ofl.read_text(errors="ignore"))
+
+    def test_mcp_template_has_no_author_specific_browser_path(self):
+        template = ROOT / "mcp/opencode.mcp.example.json"
+        text = template.read_text()
+        self.assertNotIn("--executable-path", text)
+        self.assertNotIn("chromium-1255", text)
+        data = json.loads(text)
+        command = data["mcp"]["servers"]["playwright"]["command"]
+        self.assertEqual(command[:3], ["npx", "-y", "@playwright/mcp@latest"])
+
+    def test_profile_maintenance_no_longer_describes_stats_cards(self):
+        guide = (ROOT / "docs/profile-maintenance.md").read_text()
+        self.assertNotIn("github-readme-stats", guide)
+        self.assertNotIn("kartu statistik", guide)
+
+    def test_install_docs_cover_companion_skills_and_sqlite_db_path(self):
+        install = (ROOT / "INSTALL.md").read_text()
+        self.assertIn("designing-user-experience", install)
+        self.assertIn("commands/craft.md", install)
+        self.assertIn("--db-path", install)
+
+    def test_published_plans_do_not_contain_local_username(self):
+        plans = ROOT / "docs/superpowers/plans"
+        for path in plans.glob("*.md"):
+            with self.subTest(path=path.name):
+                self.assertNotIn("ikandi" + "linux", path.read_text())
+
+    def test_attribution_pins_osmontero_clone_commit(self):
+        attribution = (ROOT / "docs/attribution.md").read_text()
+        self.assertIn("3478280631435fcb9e2d85c5f053f8e8e64364b8", attribution)
+
+
 if __name__ == "__main__":
     unittest.main()

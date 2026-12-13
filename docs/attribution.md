@@ -11,11 +11,19 @@ see `manifest.yaml`, field `origin`.
 |---|---|---|
 | [osmontero/opencode-skills](https://github.com/osmontero/opencode-skills) | Per-folder `LICENSE.txt` where present (Apache-2.0 or MIT); otherwise upstream root MIT — Copyright © 2026 Osmany Montero — added at publish time | applying-themes, building-accessible-interfaces, building-finetuning-datasets, building-mcp-servers, building-web-artifacts, coauthoring-docs, creating-algorithmic-art, designing-canvas-art, designing-frontend-interfaces, designing-user-experience, evolving-apis-and-schemas, investigating-performance, processing-pdf, reviewing-interface-quality, reviewing-security, testing-webapps, writing-release-notes |
 | [jpeggdev/humanize-writing](https://github.com/jpeggdev/humanize-writing) | MIT — Copyright © 2025 jpeggdev | humanize-writing |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) components bundled inside `building-web-artifacts` | MIT — Copyright (c) 2023 shadcn; full notice in `skills/third-party/building-web-artifacts/scripts/shadcn-components.LICENSE.txt` | `shadcn-components.tar.gz` archive (49 component files) |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 — Copyright 2025 Paul Bakaus; original LICENSE included | impeccable (H2) |
 | [microsoft/playwright](https://github.com/microsoft/playwright) | Apache-2.0 — Microsoft Corporation and contributors; original LICENSE and NOTICE included | playwright-cli, playwright-trace (H2) |
 
 Audit basis (2026-12-12): local `SKILL.md` files are byte-for-byte identical
-(SHA-256 prefix match) to the upstream files above.
+(SHA-256 prefix match) to the upstream files above. The osmontero folders in
+H3–H4 were rechecked file-by-file against local clone commit
+`3478280631435fcb9e2d85c5f053f8e8e64364b8` of `osmontero/opencode-skills`;
+the only additions are the documented root-MIT `LICENSE.txt` files where a
+folder had no license. Bundled components keep their own notices: the
+shadcn/ui archive in `building-web-artifacts` carries the MIT notice above,
+and every canvas font family in `designing-canvas-art` carries its family
+SIL OFL text (including IBMPlexSerif and InstrumentSerif).
 
 H3 accelerated copy (2026-12-13): the nine published folders were rechecked
 file-by-file against the local `osmontero/opencode-skills` clone and are

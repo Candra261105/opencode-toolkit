@@ -20,7 +20,7 @@ tanpa mengulang pekerjaan awal.
 
 Layout mengikuti pola kurasi komunitas
 ([maxrohowsky/best-github-profile-readme](https://github.com/maxrohowsky/best-github-profile-readme)):
-header animasi, badges skill, blok “about”, kartu statistik, dan animasi
+header animasi, badges skill, blok “about”, dan animasi
 ular kontribusi. Tidak ada isi/aset personal yang disalin dari profil
 referensi; semua gambar berasal dari layanan generator publik berikut
 (verifikasi satu per satu dengan `curl -sSI <url>` bila profil terlihat rusak):
@@ -29,7 +29,6 @@ referensi; semua gambar berasal dari layanan generator publik berikut
 |---|---|---|
 | Header mengetik | `readme-typing-svg.demolab.com` | param `lines` dipisah `;`, spasi `+` |
 | Ikon tech stack | `skillicons.dev/icons?i=...` | id= rust,dart,flutter,laravel,php,python,mysql,linux,git,github |
-| Kartu statistik & bahasa | `github-readme-stats.vercel.app` | **tanpa** `count_private` — hanya aktivitas publik |
 | Snake kontribusi | workflow `Platane/snk@v3` di repo profil (`.github/workflows/snake.yml`, sumber terpelihara: `profile/snake.yml`) | hasil di branch `output`, diperbarui harian via cron; mode gelap/terang via `<picture>` |
 | Badge stars/lisensi | `img.shields.io/github/...` | dinamis dari repo toolkit |
 

@@ -57,6 +57,15 @@ then copy/merge.
    Identical existing files are safe to overwrite; if you have your own
    edited version of a skill, diff before overwriting.
 
+   Some items reference companion skills, so install them together rather
+   than one folder at a time: `designing-user-experience` references
+   `designing-frontend-interfaces/references/app-styles.md` and
+   `layout-and-composition.md`; `designing-frontend-interfaces` references
+   `scripts/check_contrast.py` from the `applying-themes` skill; and
+   `commands/craft.md` is the command companion for the `craft-studio`
+   skill. If a companion is missing, install it before using the item that
+   references it.
+
 ## MCP servers
 
 `mcp/opencode.mcp.example.json` is a sanitized **template** (published in
@@ -67,6 +76,9 @@ credentials or absolute home paths.
   your whole config.
 - Replace every literal `${HOME}` with your home directory, and binary-only
   commands (`uvx`, `npx`) rely on your `PATH`.
+- The `sqlite` server's `--db-path ${HOME}/.local/share/opencode/data/capability.db`
+  is an example value: point it at a database path you control and create the
+  parent directory first, or the server cannot open its database.
 - Tokens/secrets belong in environment variables or your local config only,
   never in a committed file.
 

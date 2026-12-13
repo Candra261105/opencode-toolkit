@@ -110,7 +110,7 @@ Manifest schema (Task 1, dipakai semua task berikutnya):
 
 - [ ] **Step 1: Gagal dulu.** `python3 -m json.tool mcp/opencode.mcp.example.json` sebelum dibuat → error file tidak ada.
 - [ ] **Step 2: Implementasi.** Hasilkan JSON dengan struktur `mcp.servers` yang sama bentuknya, semua command absolut `~/...` diganti biner relatif/`uvx`/`npx` + komentar placeholder `${HOME}` di `plugins/README.md` pendamping (JSON tidak mendukung komentar — placeholder ditulis sebagai nilai `${HOME}/...` agar tetap valid JSON). `plugins/README.md`: daftar plugin npm (Superpowers, agent-memory, snip, dir-tree-tui, gemini-auth, models-discovery, skills-tui) + contoh potongan `opencode.jsonc`, dengan peringatan “jangan salin cache; pasang lewat konfigurasi resmi”.
-- [ ] **Step 3: Verifikasi.** `json.tool` → valid; `grep -c ikandilinux mcp/opencode.mcp.example.json` → 0; `check-secrets.sh && validate.sh` → PASS.
+- [ ] **Step 3: Verifikasi.** `json.tool` → valid; `grep -c <username> mcp/opencode.mcp.example.json` → 0; `check-secrets.sh && validate.sh` → PASS.
 - [ ] **Step 4:** Commit + push: `feat(mcp,plugins): sanitized MCP template & plugin docs (H5)`.
 
 ### Task 6 (H6, 17 Des): Poles Profil GitHub
@@ -132,7 +132,7 @@ Manifest schema (Task 1, dipakai semua task berikutnya):
 
 **Interfaces:** Consumes seluruh hasil Task 1–6. Produces rilis terverifikasi.
 
-- [ ] **Step 1:** Tes menyeluruh: `bash scripts/check-secrets.sh && bash scripts/validate.sh` → PASS; `grep -rIn ikandilinux . --exclude-dir=.git` pada file publik → 0 match di luar atribusi yang memang menyebut path upstream (bila ada, justifikasi tertulis di roadmap).
+- [ ] **Step 1:** Tes menyeluruh: `bash scripts/check-secrets.sh && bash scripts/validate.sh` → PASS; `grep -rIn <username> . --exclude-dir=.git` pada file publik → 0 match di luar atribusi yang memang menyebut path upstream (bila ada, justifikasi tertulis di roadmap).
 - [ ] **Step 2:** Ulangi klasifikasi: setiap folder `skills/custom/` tidak memiliki LICENSE pihak ketiga & tidak ada di clone upstream; setiap `third-party/` punya entri attribution. Ketidakcocokan → pindah folder + perbaiki sebelum rilis.
 - [ ] **Step 3:** Verifikasi profil live: `gh api user --jq '{bio,public_repos}'` cocok; `gh repo view` untuk toolkit + repo profil.
 - [ ] **Step 4:** Commit `docs: showcase & v1.0.0 release notes (H7)`, `git tag v1.0.0 && git push origin v1.0.0` (via gh release bila tersedia: `gh release create v1.0.0 --title 'v1.0.0 — 7-day publish complete'`).

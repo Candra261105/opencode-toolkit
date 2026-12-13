@@ -64,9 +64,9 @@ fi
 # Absolute publisher home path must not appear in tracked text files.
 if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   HOMEPAT="/home/ikandi""linux/"
-  if git grep -n "$HOMEPAT" -- ':!docs/superpowers' ':!scripts' >/dev/null 2>&1; then
+  if git grep -n "$HOMEPAT" -- ':!scripts' >/dev/null 2>&1; then
     echo "FAIL absolute home path in tracked files"
-    git grep -n "$HOMEPAT" -- ':!docs/superpowers' ':!scripts' | head -20
+    git grep -n "$HOMEPAT" -- ':!scripts' | head -20
     fail=1
   fi
 fi
