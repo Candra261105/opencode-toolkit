@@ -147,8 +147,16 @@ class H4PackageTests(unittest.TestCase):
         self.assertEqual(len(agents), 12)
         self.assertEqual(len(commands), 6)
         self.assertTrue(all(item["status"] == "published" for item in agents + commands))
-        self.assertEqual(len(list((ROOT / "agents").glob("*.md"))), 12)
-        self.assertEqual(len(list((ROOT / "commands").glob("*.md"))), 6)
+        for kind, folder in (("agent", "agents"), ("command", "commands")):
+            expected = {
+                f"{item['name']}.md" for item in manifest_items()
+                if item.get("kind") == kind
+                and item.get("status") == "published"
+                and item.get("publish_mode") == "copy"
+            }
+            self.assertEqual(
+                {path.name for path in (ROOT / folder).glob("*.md")}, expected
+            )
         for item in agents + commands:
             folder = "agents" if item["kind"] == "agent" else "commands"
             path = ROOT / folder / f"{item['name']}.md"

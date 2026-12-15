@@ -703,3 +703,138 @@ items:
   publish_mode: external-doc
   batch: H5
   status: published
+- name: toolbox-first
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/toolbox-first
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: bug-hunter
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/bug-hunter
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: secure-build
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/secure-build
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: tool-operator
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/tool-operator.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: bug-hunter
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/bug-hunter.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: bug-fixer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/bug-fixer.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: secure-build-review
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/secure-build-review.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: alat
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/alat.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: olah-batch
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/olah-batch.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: hemat-token
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/hemat-token.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: buru-bug
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/buru-bug.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: perbaiki-bug
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/perbaiki-bug.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: verifikasi-bug
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/verifikasi-bug.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: cek-keamanan
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/cek-keamanan.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
+- name: cek-rilis
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/cek-rilis.md
+  publish_mode: copy
+  batch: quality-workflows-2026-12-15
+  status: published
