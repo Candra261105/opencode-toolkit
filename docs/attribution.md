@@ -71,10 +71,25 @@ upstream under upstream's terms:
   `404: Not Found` (a broken download) and no upstream source could be
   confirmed locally. Excluded until a valid source/license is confirmed.
 
+## Local quality-workflow instructions (MIT, root LICENSE)
+
+- Skills: `toolbox-first`, `bug-hunter`, `secure-build`.
+- Agents: `tool-operator`, `bug-hunter`, `bug-fixer`, `secure-build-review`.
+- Commands: `alat`, `olah-batch`, `hemat-token`, `buru-bug`, `perbaiki-bug`,
+  `verifikasi-bug`, `cek-keamanan`, `cek-rilis`.
+- These are owner-declared local instruction documents copied as static files;
+  each new skill folder carries the repo MIT LICENSE. At publication time,
+  `secure-build-review` permissions were tightened to a default-deny allowlist
+  and `bug-fixer` gained explicit edit denials for PEM/key files. The other
+  copied instruction files were byte-identical to the owner's local copies.
+- The external Toolbox MCP, Bug Hunter, and AppSec backends/CLIs, plus the
+  Superpowers skills referenced by these instructions, **tidak disertakan**
+  here and remain under their own projects' terms. The repo MIT license
+  covers these instruction documents, not those external backends.
+
 ## Original to this repo (MIT, root LICENSE)
 
-- `skills/custom/` (7 skills after the H2 source audit corrected three earlier
-  declarations), `agents/` (12), `commands/` (6), scripts, and docs.
+- `skills/custom/` (10), `agents/` (16), `commands/` (14), scripts, and docs.
 - The published `create-migration` guide was repaired to focus only on
   migrations, follow the target project's existing conventions and checks,
   and avoid references to missing scripts or unrelated example skills.

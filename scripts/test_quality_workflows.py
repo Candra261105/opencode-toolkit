@@ -146,6 +146,77 @@ class QualityWorkflowTests(unittest.TestCase):
         ):
             self.assertEqual(configured_effect(header, action), "deny", action)
 
+    def test_public_inventory_and_prerequisite_docs_match_manifest(self):
+        items = manifest_items()
+        published = [item for item in items if item.get("status") == "published"]
+        inventory = {
+            "custom_skills": sum(
+                item.get("kind") == "skill"
+                and item.get("origin") == "custom"
+                and item.get("publish_mode") == "copy"
+                for item in items
+            ),
+            "third_party_copied": sum(
+                item.get("kind") == "skill"
+                and item.get("origin") == "third-party"
+                and item.get("publish_mode") == "copy"
+                for item in items
+            ),
+            "agents": sum(item.get("kind") == "agent" for item in published),
+            "commands": sum(item.get("kind") == "command" for item in published),
+            "mcp": sum(item.get("kind") == "mcp" for item in published),
+            "plugins": sum(item.get("kind") == "plugin" for item in published),
+            "link_only": sum(item.get("publish_mode") == "link-only" for item in items),
+            "held": sum(item.get("status") == "held" for item in items),
+        }
+        self.assertEqual(
+            inventory,
+            {
+                "custom_skills": 10,
+                "third_party_copied": 21,
+                "agents": 16,
+                "commands": 14,
+                "mcp": 18,
+                "plugins": 7,
+                "link_only": 6,
+                "held": 1,
+            },
+        )
+
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn("`skills/custom/` | 10 skills lokal", readme)
+        self.assertIn("**Skills custom (10):**", readme)
+        self.assertIn(
+            "**Agents (16), commands (14), MCP template (18), dan plugin docs (7).**",
+            readme,
+        )
+        self.assertIn("[`docs/quality-workflows.md`](docs/quality-workflows.md)", readme)
+
+        guide = ROOT / "docs/quality-workflows.md"
+        self.assertTrue(guide.is_file(), "missing quality-workflows guide")
+        guide_text = guide.read_text()
+        for required in (
+            "tidak disertakan",
+            "Toolbox MCP",
+            "Bug Hunter",
+            "AppSec",
+            "Superpowers",
+            "jangan melanjutkan",
+            "bukan bukti",
+        ):
+            with self.subTest(required=required):
+                self.assertIn(required, guide_text)
+
+        install = (ROOT / "INSTALL.md").read_text()
+        self.assertIn("## Quality workflows (instructions only)", install)
+        self.assertIn("[`docs/quality-workflows.md`](docs/quality-workflows.md)", install)
+
+        attribution = (ROOT / "docs/attribution.md").read_text()
+        for name in sorted(SKILLS | AGENTS | set(COMMANDS)):
+            with self.subTest(attribution=name):
+                self.assertIn(name, attribution)
+        self.assertIn("tidak disertakan", attribution)
+
     def test_package_text_has_no_secrets_private_paths_or_shell_expansion(self):
         paths = (
             [f"skills/custom/{name}/SKILL.md" for name in SKILLS]

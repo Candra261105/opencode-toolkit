@@ -66,6 +66,18 @@ then copy/merge.
    skill. If a companion is missing, install it before using the item that
    references it.
 
+## Quality workflows (instructions only)
+
+The Toolbox, Bug Hunter, and Secure Build bundles are instruction files only.
+Installing them does not install the Toolbox MCP backend, Bug Hunter MCP/CLI,
+AppSec MCP/CLI, or the Superpowers skills referenced by those instructions.
+Read [`docs/quality-workflows.md`](docs/quality-workflows.md), install each
+bundle's skill, agents, and commands together, and inspect/adapt each agent's
+permission frontmatter for your local OpenCode configuration before enabling
+it. If a required backend is unavailable, stop that workflow instead of
+installing software or bypassing permissions without separate approval. The
+published permission declarations are not proof of runtime enforcement.
+
 ## MCP servers
 
 `mcp/opencode.mcp.example.json` is a sanitized **template** (published in
