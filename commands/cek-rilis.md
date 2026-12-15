@@ -1,6 +1,7 @@
 ---
 description: Gerbang rilis keamanan. Gagal bila ada temuan pemblokir atau pemeriksaan wajib belum lengkap
 agent: secure-build-review
+subagent: true
 ---
 
 Jalankan gerbang rilis keamanan untuk proyek ini. Ini pemeriksaan baca-saja; jangan mengubah file.

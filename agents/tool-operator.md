@@ -13,7 +13,7 @@ permissions:
     effect: allow
   - action: execute
     resource: "*"
-    effect: allow
+    effect: ask
   - action: toolbox_*
     resource: "*"
     effect: allow

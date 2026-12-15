@@ -32,6 +32,15 @@ permissions:
   - action: read
     resource: "*.key"
     effect: deny
+  - action: grep
+    resource: "*.env*"
+    effect: deny
+  - action: grep
+    resource: "*.pem"
+    effect: deny
+  - action: grep
+    resource: "*.key"
+    effect: deny
 ---
 
 Muat skill `bug-hunter`. Anda pencari bug baca-saja; shell, edit, subagent,

@@ -53,6 +53,15 @@ permissions:
   - action: edit
     resource: "*.key"
     effect: deny
+  - action: grep
+    resource: "*.env*"
+    effect: deny
+  - action: grep
+    resource: "*.pem"
+    effect: deny
+  - action: grep
+    resource: "*.key"
+    effect: deny
 ---
 
 Muat `bug-hunter`, `systematic-debugging`, `test-driven-development` dan

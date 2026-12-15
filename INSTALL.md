@@ -77,6 +77,9 @@ permission frontmatter for your local OpenCode configuration before enabling
 it. If a required backend is unavailable, stop that workflow instead of
 installing software or bypassing permissions without separate approval. The
 published permission declarations are not proof of runtime enforcement.
+`execute` is not namespace-scoped in the published frontmatter; the published
+`tool-operator` asks before Code Mode. Only enable it for trusted parents and inputs, or set `execute` to deny if your setup exposes Toolbox tools
+directly without Code Mode.
 
 ## MCP servers
 

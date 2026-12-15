@@ -1,6 +1,7 @@
 ---
 description: Pemeriksaan keamanan mendalam proyek lokal (Semgrep, Gitleaks, OSV offline, SQL/TLS) plus review hak akses
 agent: secure-build-review
+subagent: true
 ---
 
 Jalankan pemeriksaan keamanan mendalam untuk proyek ini dan laporkan hasilnya.

@@ -79,9 +79,13 @@ upstream under upstream's terms:
   `verifikasi-bug`, `cek-keamanan`, `cek-rilis`.
 - These are owner-declared local instruction documents copied as static files;
   each new skill folder carries the repo MIT LICENSE. At publication time,
-  `secure-build-review` permissions were tightened to a default-deny allowlist
-  and `bug-fixer` gained explicit edit denials for PEM/key files. The other
-  copied instruction files were byte-identical to the owner's local copies.
+  permission adaptations were made: `secure-build-review` was tightened to a
+  default-deny allowlist; `secure-build-review`, `bug-hunter`, and `bug-fixer`
+  gained grep denials for secret-file patterns; `bug-fixer` gained explicit
+  edit denials for PEM/key files; `tool-operator` execute was changed from
+  allow to ask; and `cek-keamanan`/`cek-rilis` gained explicit
+  `subagent: true`. The remaining copied instruction files were
+  byte-identical to the owner's local copies.
 - The external Toolbox MCP, Bug Hunter, and AppSec backends/CLIs, plus the
   Superpowers skills referenced by these instructions, **tidak disertakan**
   here and remain under their own projects' terms. The repo MIT license

@@ -41,6 +41,11 @@ provider, atau permission OpenCode Anda. Ikuti kontrak pemasangan di
    kebijakan persetujuan mesin Anda. Permission yang diterbitkan adalah
    deklarasi konfigurasi; test repo mengevaluasi teks aturan tersebut, tetapi
    **bukan bukti** penegakan runtime, isolasi sandbox, atau kepatuhan model.
+   Khusus `tool-operator`, `execute` pada frontmatter yang diterbitkan
+   tidak dapat dibatasi per namespace dan dipasang sebagai `ask`; hanya
+   aktifkan agent ini untuk parent/input tepercaya, atau set `execute`
+   menjadi `deny` bila Toolbox terpasang langsung sebagai tool tanpa
+   Code Mode.
 3. Sebelum menjalankan workflow, periksa status backend bila alat tersedia,
    misalnya `toolbox_status`, `bughunter_bughunter_status`, atau
    `appsec_appsec_status`. Bila backend hilang, gagal, atau cakupannya tidak

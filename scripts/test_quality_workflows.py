@@ -98,7 +98,7 @@ class QualityWorkflowTests(unittest.TestCase):
                 if agent is not None:
                     self.assertRegex(header, rf"(?m)^agent: {re.escape(agent)}$")
                     self.document(f"agents/{agent}.md")
-                if name in {"buru-bug", "verifikasi-bug"}:
+                if name in {"buru-bug", "verifikasi-bug", "cek-keamanan", "cek-rilis"}:
                     self.assertRegex(header, r"(?m)^subagent: true$")
                 elif name == "perbaiki-bug":
                     self.assertRegex(header, r"(?m)^subagent: false$")
@@ -118,9 +118,10 @@ class QualityWorkflowTests(unittest.TestCase):
                 self.assertEqual(configured_effect(header, scanner), "allow")
                 self.assertEqual(configured_effect(header, "read", "src/main.py"), "allow")
                 for path in (".env", "nested/.env.local", "server.pem", "private.key"):
-                    self.assertEqual(
-                        configured_effect(header, "read", path), "deny", path
-                    )
+                    for action in ("read", "grep"):
+                        self.assertEqual(
+                            configured_effect(header, action, path), "deny", path
+                        )
 
     def test_bug_fixer_requires_shell_approval_and_cannot_edit_secrets(self):
         _, header = self.document("agents/bug-fixer.md")
@@ -131,12 +132,12 @@ class QualityWorkflowTests(unittest.TestCase):
         for action in ("execute", "subagent", "webfetch", "automation_create"):
             self.assertEqual(configured_effect(header, action), "deny")
         for path in (".env", "nested/.env.local", "server.pem", "private.key"):
-            for action in ("read", "edit"):
+            for action in ("read", "edit", "grep"):
                 self.assertEqual(configured_effect(header, action, path), "deny", path)
 
-    def test_tool_operator_routes_only_to_toolbox(self):
+    def test_tool_operator_gates_execute_and_documents_code_mode_limitation(self):
         _, header = self.document("agents/tool-operator.md")
-        self.assertEqual(configured_effect(header, "execute"), "allow")
+        self.assertEqual(configured_effect(header, "execute"), "ask")
         self.assertEqual(configured_effect(header, "toolbox_toolbox_run"), "allow")
         self.assertEqual(configured_effect(header, "read", "input.csv"), "ask")
         self.assertEqual(configured_effect(header, "external_directory"), "ask")
@@ -145,6 +146,12 @@ class QualityWorkflowTests(unittest.TestCase):
             "bughunter_bughunter_scan", "automation_create",
         ):
             self.assertEqual(configured_effect(header, action), "deny", action)
+        guide = (ROOT / "docs/quality-workflows.md").read_text()
+        self.assertIn("tidak dapat dibatasi per namespace", guide)
+        self.assertIn("parent/input tepercaya", guide)
+        install = (ROOT / "INSTALL.md").read_text()
+        self.assertIn("not namespace-scoped", install)
+        self.assertIn("trusted parents and inputs", install)
 
     def test_public_inventory_and_prerequisite_docs_match_manifest(self):
         items = manifest_items()
