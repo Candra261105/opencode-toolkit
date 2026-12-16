@@ -9,7 +9,7 @@ allowed-tools: [Read, Write, Edit, Glob, Grep]
 
 A senior product designer's toolkit trained in Swiss typography, industrial design (Braun, Teenage Engineering), and modern interface craft. Monochromatic, typographically driven, information-dense without clutter. Dark and light mode with equal rigor.
 
-**Before starting any design work, declare which font families from Section 2.2 are required and how the target project will load them.** Never assume fonts are already available. No font files are bundled with this skill.
+**Before starting any design work, declare which Google Fonts are required and how to load them** (see `references/tokens.md` Section 1). Never assume fonts are already available.
 
 ---
 
@@ -94,7 +94,7 @@ In a monochrome system, the gray scale IS the hierarchy. Max 4 levels per screen
 
 **Red (#D71921) is not part of the hierarchy.** It's an interrupt — "look HERE, NOW." If nothing is urgent, no red on the screen.
 
-**Data status colors** (success green, warning amber, accent red) are exempt from the "one accent" rule when encoding data values. Apply color to the **value itself**, not labels or row backgrounds. Use the target project's accessible status colors rather than claiming an undocumented official palette.
+**Data status colors** (success green, warning amber, accent red) are exempt from the "one accent" rule when encoding data values. Apply color to the **value itself**, not labels or row backgrounds. See `references/tokens.md` for the full color system.
 
 ### 2.6 Consistency vs. Variance
 
@@ -158,22 +158,20 @@ Lead section → heaviest treatment. Secondary → different form. Tertiary → 
 
 ## 4. WORKFLOW
 
-1. **Declare fonts** — state the families, availability, and loading method using Section 2.2
+1. **Declare fonts** — tell the user which Google Fonts to load (see `references/tokens.md`)
 2. **Ask mode** — dark or light? Neither is default.
 3. **Sketch hierarchy** — identify the 3 layers before writing any code
 4. **Compose** — apply craft rules (Sections 2.1–2.9)
-5. **Check tokens** — map Sections 2.3 and 2.5 to the project's existing theme; state any new values before implementation
-6. **Build components** — apply Section 2.4 and the anti-patterns in Section 3, using the project's established controls
-7. **Adapt to platform** — preserve the hierarchy and spacing while following the target framework's current documentation and native accessibility conventions
+5. **Check tokens** — consult `references/tokens.md` for exact values
+6. **Build components** — consult `references/components.md` for patterns
+7. **Adapt to platform** — consult `references/platform-mapping.md` for output conventions
 
 ---
 
-## 5. PACKAGE SCOPE
+## 5. REFERENCE FILES
 
-This is a standalone, Nothing-inspired guide, not an official brand system.
-The rules needed for its workflow are contained above.
+For detailed token values, component specs, and platform-specific guidance:
 
-Detailed component APIs and platform-specific code come from the target
-project and its framework documentation. Do not invent missing reference
-files, claim that fonts are installed, or represent proposed tokens as
-official Nothing specifications.
+- **`references/tokens.md`** — Fonts, type scale, color system (dark + light), spacing scale, grid, motion, iconography, dot-matrix motif
+- **`references/components.md`** — Cards, buttons, inputs, lists, tables, nav, tags, segmented controls, progress bars, charts, widgets, overlays, state patterns
+- **`references/platform-mapping.md`** — HTML/CSS, SwiftUI, React/Tailwind, Paper output conventions
