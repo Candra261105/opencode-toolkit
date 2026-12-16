@@ -77,9 +77,15 @@ Skills copied from the owner's local collection with their original in-folder
 LICENSE retained intact (copyright holders are stated in each LICENSE):
 
 - **MIT:** animate, baseline-ui, design-anatomy, design-taste-frontend, esphome, find-skills, gsap-core, hallmark, node-red, rust-architect, rust-best-practices, rust-port, rust-review, ui-ux-pro-max, zero-jank-scroll
-- **BSD-2-Clause:** async-rust, idiomatic-rust, ownership-not-clone, port-from-c, port-from-cpp, port-from-go, port-from-java, port-from-python, port-from-typescript, port-to-rust, rust-api-design, rust-code-review, rust-concurrency, rust-docs, rust-errors, rust-ffi, rust-macros, rust-observability, rust-performance, rust-serde, rust-skills-map, rust-supply-chain, rust-testing, setup-rust-ci, setup-rust-pre-commit, setup-rust-skills, type-driven-design, unsafe-rust
+- **BSD-3-Clause:** async-rust, idiomatic-rust, ownership-not-clone, port-from-c, port-from-cpp, port-from-go, port-from-java, port-from-python, port-from-typescript, port-to-rust, rust-api-design, rust-code-review, rust-concurrency, rust-docs, rust-errors, rust-ffi, rust-macros, rust-observability, rust-performance, rust-serde, rust-skills-map, rust-supply-chain, rust-testing, setup-rust-ci, setup-rust-pre-commit, setup-rust-skills, type-driven-design, unsafe-rust
 - **Apache-2.0:** claude-api, docx, internal-comms, pptx, skill-creator, ui-styling, unsafe-rust-review, xlsx
 
+- `ui-styling` canvas fonts: the three missing OFL texts (IBM Plex Serif,
+  Instrument Serif, Outfit) were copied from the sibling
+  `designing-canvas-art` folder, whose TTFs are identical.
+- Publication adaptation: `reviewer` and `security-auditor` gained
+  deny-by-default permission blocks (secret-file read/grep denials),
+  mirroring the earlier workflow agents; their bodies are unchanged.
 - `find-skills` is pinned in its `SOURCE.md` to vercel-labs/skills commit
   `48f4d097ff5bf9692d28d728c345356aecf85c25` (MIT, (c) 2026 Vercel, Inc.).
 - Publication redaction: credential-shaped example placeholders in

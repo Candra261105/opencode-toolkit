@@ -850,7 +850,7 @@ items:
 - name: async-rust
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/async-rust
   publish_mode: copy
@@ -940,7 +940,7 @@ items:
 - name: idiomatic-rust
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/idiomatic-rust
   publish_mode: copy
@@ -967,7 +967,7 @@ items:
 - name: ownership-not-clone
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/ownership-not-clone
   publish_mode: copy
@@ -976,7 +976,7 @@ items:
 - name: port-from-c
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-c
   publish_mode: copy
@@ -985,7 +985,7 @@ items:
 - name: port-from-cpp
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-cpp
   publish_mode: copy
@@ -994,7 +994,7 @@ items:
 - name: port-from-go
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-go
   publish_mode: copy
@@ -1003,7 +1003,7 @@ items:
 - name: port-from-java
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-java
   publish_mode: copy
@@ -1012,7 +1012,7 @@ items:
 - name: port-from-python
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-python
   publish_mode: copy
@@ -1021,7 +1021,7 @@ items:
 - name: port-from-typescript
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-from-typescript
   publish_mode: copy
@@ -1030,7 +1030,7 @@ items:
 - name: port-to-rust
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/port-to-rust
   publish_mode: copy
@@ -1048,7 +1048,7 @@ items:
 - name: rust-api-design
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-api-design
   publish_mode: copy
@@ -1075,7 +1075,7 @@ items:
 - name: rust-code-review
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-code-review
   publish_mode: copy
@@ -1084,7 +1084,7 @@ items:
 - name: rust-concurrency
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-concurrency
   publish_mode: copy
@@ -1093,7 +1093,7 @@ items:
 - name: rust-docs
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-docs
   publish_mode: copy
@@ -1102,7 +1102,7 @@ items:
 - name: rust-errors
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-errors
   publish_mode: copy
@@ -1111,7 +1111,7 @@ items:
 - name: rust-ffi
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-ffi
   publish_mode: copy
@@ -1120,7 +1120,7 @@ items:
 - name: rust-macros
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-macros
   publish_mode: copy
@@ -1129,7 +1129,7 @@ items:
 - name: rust-observability
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-observability
   publish_mode: copy
@@ -1138,7 +1138,7 @@ items:
 - name: rust-performance
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-performance
   publish_mode: copy
@@ -1165,7 +1165,7 @@ items:
 - name: rust-serde
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-serde
   publish_mode: copy
@@ -1174,7 +1174,7 @@ items:
 - name: rust-skills-map
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-skills-map
   publish_mode: copy
@@ -1183,7 +1183,7 @@ items:
 - name: rust-supply-chain
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-supply-chain
   publish_mode: copy
@@ -1192,7 +1192,7 @@ items:
 - name: rust-testing
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/rust-testing
   publish_mode: copy
@@ -1201,7 +1201,7 @@ items:
 - name: setup-rust-ci
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/setup-rust-ci
   publish_mode: copy
@@ -1210,7 +1210,7 @@ items:
 - name: setup-rust-pre-commit
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/setup-rust-pre-commit
   publish_mode: copy
@@ -1219,7 +1219,7 @@ items:
 - name: setup-rust-skills
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/setup-rust-skills
   publish_mode: copy
@@ -1246,7 +1246,7 @@ items:
 - name: type-driven-design
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/type-driven-design
   publish_mode: copy
@@ -1273,7 +1273,7 @@ items:
 - name: unsafe-rust
   kind: skill
   origin: third-party
-  license: BSD-2-Clause
+  license: BSD-3-Clause
   source: local ~/.config/opencode/skills (LICENSE in folder)
   dest: ~/.config/opencode/skills/unsafe-rust
   publish_mode: copy

@@ -8,7 +8,7 @@ from test_completion_packages import CREDENTIAL, HOME_PATH, manifest_items
 
 ROOT = Path(__file__).resolve().parent.parent
 BATCH = "backlog-2026-12-16"
-LICENSED_SKILLS = {'design-taste-frontend': 'MIT', 'ui-styling': 'Apache-2.0', 'ui-ux-pro-max': 'MIT', 'esphome': 'MIT', 'claude-api': 'Apache-2.0', 'hallmark': 'MIT', 'pptx': 'Apache-2.0', 'xlsx': 'Apache-2.0', 'docx': 'Apache-2.0', 'node-red': 'MIT', 'skill-creator': 'Apache-2.0', 'rust-best-practices': 'MIT', 'unsafe-rust-review': 'Apache-2.0', 'rust-architect': 'MIT', 'rust-review': 'MIT', 'design-anatomy': 'MIT', 'idiomatic-rust': 'BSD-2-Clause', 'rust-api-design': 'BSD-2-Clause', 'rust-port': 'MIT', 'setup-rust-skills': 'BSD-2-Clause', 'rust-code-review': 'BSD-2-Clause', 'port-to-rust': 'BSD-2-Clause', 'zero-jank-scroll': 'MIT', 'rust-errors': 'BSD-2-Clause', 'ownership-not-clone': 'BSD-2-Clause', 'type-driven-design': 'BSD-2-Clause', 'rust-testing': 'BSD-2-Clause', 'internal-comms': 'Apache-2.0', 'animate': 'MIT', 'port-from-python': 'BSD-2-Clause', 'rust-supply-chain': 'BSD-2-Clause', 'port-from-typescript': 'BSD-2-Clause', 'setup-rust-ci': 'BSD-2-Clause', 'rust-skills-map': 'BSD-2-Clause', 'port-from-c': 'BSD-2-Clause', 'gsap-core': 'MIT', 'port-from-cpp': 'BSD-2-Clause', 'port-from-java': 'BSD-2-Clause', 'unsafe-rust': 'BSD-2-Clause', 'port-from-go': 'BSD-2-Clause', 'async-rust': 'BSD-2-Clause', 'rust-performance': 'BSD-2-Clause', 'rust-docs': 'BSD-2-Clause', 'rust-macros': 'BSD-2-Clause', 'setup-rust-pre-commit': 'BSD-2-Clause', 'rust-ffi': 'BSD-2-Clause', 'rust-concurrency': 'BSD-2-Clause', 'rust-serde': 'BSD-2-Clause', 'rust-observability': 'BSD-2-Clause', 'find-skills': 'MIT', 'baseline-ui': 'MIT'}
+LICENSED_SKILLS = {'design-taste-frontend': 'MIT', 'ui-styling': 'Apache-2.0', 'ui-ux-pro-max': 'MIT', 'esphome': 'MIT', 'claude-api': 'Apache-2.0', 'hallmark': 'MIT', 'pptx': 'Apache-2.0', 'xlsx': 'Apache-2.0', 'docx': 'Apache-2.0', 'node-red': 'MIT', 'skill-creator': 'Apache-2.0', 'rust-best-practices': 'MIT', 'unsafe-rust-review': 'Apache-2.0', 'rust-architect': 'MIT', 'rust-review': 'MIT', 'design-anatomy': 'MIT', 'idiomatic-rust': 'BSD-3-Clause', 'rust-api-design': 'BSD-3-Clause', 'rust-port': 'MIT', 'setup-rust-skills': 'BSD-3-Clause', 'rust-code-review': 'BSD-3-Clause', 'port-to-rust': 'BSD-3-Clause', 'zero-jank-scroll': 'MIT', 'rust-errors': 'BSD-3-Clause', 'ownership-not-clone': 'BSD-3-Clause', 'type-driven-design': 'BSD-3-Clause', 'rust-testing': 'BSD-3-Clause', 'internal-comms': 'Apache-2.0', 'animate': 'MIT', 'port-from-python': 'BSD-3-Clause', 'rust-supply-chain': 'BSD-3-Clause', 'port-from-typescript': 'BSD-3-Clause', 'setup-rust-ci': 'BSD-3-Clause', 'rust-skills-map': 'BSD-3-Clause', 'port-from-c': 'BSD-3-Clause', 'gsap-core': 'MIT', 'port-from-cpp': 'BSD-3-Clause', 'port-from-java': 'BSD-3-Clause', 'unsafe-rust': 'BSD-3-Clause', 'port-from-go': 'BSD-3-Clause', 'async-rust': 'BSD-3-Clause', 'rust-performance': 'BSD-3-Clause', 'rust-docs': 'BSD-3-Clause', 'rust-macros': 'BSD-3-Clause', 'setup-rust-pre-commit': 'BSD-3-Clause', 'rust-ffi': 'BSD-3-Clause', 'rust-concurrency': 'BSD-3-Clause', 'rust-serde': 'BSD-3-Clause', 'rust-observability': 'BSD-3-Clause', 'find-skills': 'MIT', 'baseline-ui': 'MIT'}
 HELD_SKILLS = ['slack-gif-creator', '3dviz-pro-max', 'ai-check', 'airflow-dag-patterns', 'animation', 'animation-vocabulary', 'api-contracts', 'architecture-patterns', 'asset-optimization', 'banner-design', 'blender-director', 'blender-modeler', 'brand', 'caveman', 'claude-code-setup', 'colab-cloud-compute', 'css-tailwind', 'data-quality-frameworks', 'data-storytelling', 'design', 'design-system', 'design-system-patterns', 'docs-readme', 'export-pipeline', 'file-conversion', 'find-animation-opportunities', 'fixing-motion-performance', 'fullstack-router', 'git-workflow', 'go-backend', 'godot-gdscript-patterns', 'gsap-frameworks', 'gsap-performance', 'gsap-plugins', 'gsap-react', 'gsap-scrolltrigger', 'gsap-timeline', 'gsap-utils', 'ha-dashboard-design', 'home-assistant', 'humanize', 'humanize-code', 'improve-animations', 'improve-ui', 'interaction-design', 'java-spring', 'kpi-dashboard-design', 'lighting', 'materials', 'ml-pipeline-workflow', 'mql5-compile-errors', 'mql5-ea', 'mql5-patterns', 'mql5-strategy-intake', 'mt5-backtest-report', 'node-backend', 'php-laravel', 'prompt-engineering-patterns', 'python-fastapi', 'quant-backtest', 'rag-implementation', 'react-nextjs', 'responsive-design', 'review-animations', 'rigging', 'risk-metrics-calculation', 'rust-core', 'slides', 'sql-database', 'testing-playwright', 'trading-risk', 'typescript-strict', 'unity-ecs-patterns', 'uv-package-manager', 'visual-design-foundations', 'wcag-audit-patterns', 'wokwi-simulator']
 AGENTS = ['3d-artist', 'accessibility-expert', 'ai-engineer', 'arm-cortex-expert', 'business-analyst', 'cloud-architect', 'data-engineer', 'data-scientist', 'debugger', 'deployment-engineer', 'docs-architect', 'document-specialist', 'ea-builder', 'fintech-engineer', 'frontend-craft-lead', 'frontend-developer', 'fullstack-builder', 'game-developer', 'humanizer', 'iot-engineer', 'legal-advisor', 'mcp-developer', 'mermaid-expert', 'ml-engineer', 'mobile-developer', 'performance-engineer', 'planner', 'quant-analyst', 'research-analyst', 'reviewer', 'risk-manager', 'security-auditor', 'seo-specialist', 'tester', 'ui-designer', 'unity-developer']
 COMMANDS = ['ai-check', 'backtest', 'cari-skill', 'caveman', 'commit', 'debug', 'docs', 'handoff', 'humanize', 'humanize-code', 'scaffold', 'testgen']
@@ -16,7 +16,7 @@ LICENSE_SNIPPET = {
     "MIT": "MIT License",
     "Apache-2.0": "Apache License",
     "BSD-2-Clause": "Redistribution and use in source and binary forms",
-    "BSD-3-Clause": "Redistribution and use in source and binary forms",
+    "BSD-3-Clause": "BSD 3-Clause License",
 }
 
 
@@ -119,6 +119,25 @@ class BacklogPackageTests(unittest.TestCase):
         self.assertIn("`skills/custom/` | 11 skills lokal", readme)
         self.assertIn("72 skills pihak ketiga", readme)
         self.assertIn("**Agents (52), commands (26), MCP template (18), dan plugin docs (7).**", readme)
+
+    def test_readonly_agents_carry_deny_by_default_permissions(self):
+        from test_quality_workflows import configured_effect
+
+        for name in ("reviewer", "security-auditor"):
+            with self.subTest(agent=name):
+                text = (ROOT / "agents" / (name + ".md")).read_text()
+                header = text.split("---", 2)[1]
+                for action in ("edit", "shell", "execute", "subagent", "webfetch"):
+                    self.assertEqual(configured_effect(header, action), "deny", action)
+                self.assertEqual(configured_effect(header, "read", "src/main.py"), "allow")
+                for action in ("read", "grep"):
+                    self.assertEqual(configured_effect(header, action, ".env"), "deny", action)
+
+    def test_ui_styling_fonts_carry_all_ofl_texts(self):
+        fonts = ROOT / "skills/third-party/ui-styling/canvas-fonts"
+        for filename in ("IBMPlexSerif-OFL.txt", "InstrumentSerif-OFL.txt", "Outfit-OFL.txt"):
+            with self.subTest(font=filename):
+                self.assertTrue((fonts / filename).is_file(), filename)
 
 
 if __name__ == "__main__":
