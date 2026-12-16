@@ -180,13 +180,13 @@ class QualityWorkflowTests(unittest.TestCase):
             inventory,
             {
                 "custom_skills": 11,
-                "third_party_copied": 73,
+                "third_party_copied": 72,
                 "agents": 52,
                 "commands": 26,
                 "mcp": 18,
                 "plugins": 7,
                 "link_only": 6,
-                "held": 78,
+                "held": 79,
             },
         )
 

@@ -11,7 +11,7 @@ pasang → verifikasi.
 | Folder | Isi |
 |---|---|
 | `skills/custom/` | 11 skills lokal, termasuk workflow kualitas, AMV editor, dan perbaikan panduan migration |
-| `skills/third-party/` | 73 skills pihak ketiga lengkap (MIT/BSD/Apache-2.0 per folder) dengan LICENSE + atribusi asli |
+| `skills/third-party/` | 72 skills pihak ketiga lengkap (MIT/BSD/Apache-2.0 per folder) dengan LICENSE + atribusi asli |
 | `agents/` | 52 subagent kustom OpenCode |
 | `commands/` | 26 slash commands kustom |
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) |
@@ -28,14 +28,14 @@ penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
 - **Skills custom (11):** clean-code, craft-studio, create-migration,
   media-toolkit, nothing-design, threejs-3d, web-search, toolbox-first,
   bug-hunter, secure-build, amv-gmv-editor.
-- **Skills pihak ketiga (73):** impeccable, playwright-cli, playwright-trace,
-  17 skills osmontero/opencode-skills, humanize-writing, dan 52 skills
+- **Skills pihak ketiga (72):** impeccable, playwright-cli, playwright-trace,
+  17 skills osmontero/opencode-skills, humanize-writing, dan 51 skills
   backlog berlisensi dari salinan lokal (termasuk find-skills). Lisensi
   mengikuti file di setiap folder (MIT, BSD, atau Apache-2.0); lihat
   `UPSTREAM.md`/`SOURCE.md` pada paket snapshot khusus dan
   [`docs/attribution.md`](docs/attribution.md).
 - **Link-only (6):** skill Vercel yang hanya ditautkan, tidak disalin.
-- **Held (78):** `frontend-design`, `motion-director`, dan 76 skills lokal
+- **Held (79):** `frontend-design`, `motion-director`, `slack-gif-creator` (advisori dependensi), dan 76 skills lokal
   tanpa lisensi di folder dikecualikan sampai sumber/lisensi valid
   terkonfirmasi.
 - **Agents (52), commands (26), MCP template (18), dan plugin docs (7).**

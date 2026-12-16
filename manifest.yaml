@@ -1239,10 +1239,10 @@ items:
   origin: third-party
   license: Apache-2.0
   source: local ~/.config/opencode/skills (LICENSE in folder)
-  dest: ~/.config/opencode/skills/slack-gif-creator
-  publish_mode: copy
+  dest: null
+  publish_mode: held
   batch: backlog-2026-12-16
-  status: published
+  status: held
 - name: type-driven-design
   kind: skill
   origin: third-party

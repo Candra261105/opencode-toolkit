@@ -78,7 +78,7 @@ LICENSE retained intact (copyright holders are stated in each LICENSE):
 
 - **MIT:** animate, baseline-ui, design-anatomy, design-taste-frontend, esphome, find-skills, gsap-core, hallmark, node-red, rust-architect, rust-best-practices, rust-port, rust-review, ui-ux-pro-max, zero-jank-scroll
 - **BSD-2-Clause:** async-rust, idiomatic-rust, ownership-not-clone, port-from-c, port-from-cpp, port-from-go, port-from-java, port-from-python, port-from-typescript, port-to-rust, rust-api-design, rust-code-review, rust-concurrency, rust-docs, rust-errors, rust-ffi, rust-macros, rust-observability, rust-performance, rust-serde, rust-skills-map, rust-supply-chain, rust-testing, setup-rust-ci, setup-rust-pre-commit, setup-rust-skills, type-driven-design, unsafe-rust
-- **Apache-2.0:** claude-api, docx, internal-comms, pptx, skill-creator, slack-gif-creator, ui-styling, unsafe-rust-review, xlsx
+- **Apache-2.0:** claude-api, docx, internal-comms, pptx, skill-creator, ui-styling, unsafe-rust-review, xlsx
 
 - `find-skills` is pinned in its `SOURCE.md` to vercel-labs/skills commit
   `48f4d097ff5bf9692d28d728c345356aecf85c25` (MIT, (c) 2026 Vercel, Inc.).
@@ -88,6 +88,9 @@ LICENSE retained intact (copyright holders are stated in each LICENSE):
 - `amv-gmv-editor` is owner-declared custom content (MIT) published at the
   owner's explicit request; absolute toolkit paths were generalized to
   `~/amv-toolkit` and its external backend is not included in this repo.
+- `slack-gif-creator` (Apache-2.0) is held despite its license because its
+  unpinned `requirements.txt` trips 80 offline OSV advisories (38 blocking);
+  pin patched versions and retest before copying.
 - 76 local skills without any in-folder license, plus the `motion-director`
   agent (which references the external claude-motion project), are held
   in `manifest.yaml` and not copied until a valid license/source is confirmed.
