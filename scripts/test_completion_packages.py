@@ -206,9 +206,9 @@ class FinalReleaseTests(unittest.TestCase):
     def test_every_non_held_manifest_item_is_published(self):
         items = manifest_items()
         held = [item for item in items if item.get("status") == "held"]
-        self.assertEqual([item["name"] for item in held], ["frontend-design"])
+        self.assertIn("frontend-design", [item["name"] for item in held])
         self.assertTrue(
-            all(item["status"] == "published" for item in items if item["name"] != "frontend-design")
+            all(item["status"] == "published" for item in items if item.get("status") != "held")
         )
         self.assertFalse((ROOT / "skills/third-party/frontend-design").exists())
         self.assertFalse((ROOT / "skills/custom/frontend-design").exists())

@@ -179,22 +179,22 @@ class QualityWorkflowTests(unittest.TestCase):
         self.assertEqual(
             inventory,
             {
-                "custom_skills": 10,
-                "third_party_copied": 21,
-                "agents": 16,
-                "commands": 14,
+                "custom_skills": 11,
+                "third_party_copied": 73,
+                "agents": 52,
+                "commands": 26,
                 "mcp": 18,
                 "plugins": 7,
                 "link_only": 6,
-                "held": 1,
+                "held": 78,
             },
         )
 
         readme = (ROOT / "README.md").read_text()
-        self.assertIn("`skills/custom/` | 10 skills lokal", readme)
-        self.assertIn("**Skills custom (10):**", readme)
+        self.assertIn("`skills/custom/` | 11 skills lokal", readme)
+        self.assertIn("**Skills custom (11):**", readme)
         self.assertIn(
-            "**Agents (16), commands (14), MCP template (18), dan plugin docs (7).**",
+            "**Agents (52), commands (26), MCP template (18), dan plugin docs (7).**",
             readme,
         )
         self.assertIn("[`docs/quality-workflows.md`](docs/quality-workflows.md)", readme)

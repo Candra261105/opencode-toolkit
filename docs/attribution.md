@@ -71,6 +71,33 @@ upstream under upstream's terms:
   `404: Not Found` (a broken download) and no upstream source could be
   confirmed locally. Excluded until a valid source/license is confirmed.
 
+## Licensed local backlog (2026-12-16)
+
+Skills copied from the owner's local collection with their original in-folder
+LICENSE retained intact (copyright holders are stated in each LICENSE):
+
+- **MIT:** animate, baseline-ui, design-anatomy, design-taste-frontend, esphome, find-skills, gsap-core, hallmark, node-red, rust-architect, rust-best-practices, rust-port, rust-review, ui-ux-pro-max, zero-jank-scroll
+- **BSD-2-Clause:** async-rust, idiomatic-rust, ownership-not-clone, port-from-c, port-from-cpp, port-from-go, port-from-java, port-from-python, port-from-typescript, port-to-rust, rust-api-design, rust-code-review, rust-concurrency, rust-docs, rust-errors, rust-ffi, rust-macros, rust-observability, rust-performance, rust-serde, rust-skills-map, rust-supply-chain, rust-testing, setup-rust-ci, setup-rust-pre-commit, setup-rust-skills, type-driven-design, unsafe-rust
+- **Apache-2.0:** claude-api, docx, internal-comms, pptx, skill-creator, slack-gif-creator, ui-styling, unsafe-rust-review, xlsx
+
+- `find-skills` is pinned in its `SOURCE.md` to vercel-labs/skills commit
+  `48f4d097ff5bf9692d28d728c345356aecf85c25` (MIT, (c) 2026 Vercel, Inc.).
+- Publication redaction: credential-shaped example placeholders in
+  `claude-api` were shortened so the repo secret scan stays strict; no real
+  credential was present. No other licensed file was edited.
+- `amv-gmv-editor` is owner-declared custom content (MIT) published at the
+  owner's explicit request; absolute toolkit paths were generalized to
+  `~/amv-toolkit` and its external backend is not included in this repo.
+- 76 local skills without any in-folder license, plus the `motion-director`
+  agent (which references the external claude-motion project), are held
+  in `manifest.yaml` and not copied until a valid license/source is confirmed.
+- Local sync published 2026-12-16: `nothing-design` references were refreshed
+  from the owner's local copy. The repaired published `create-migration`
+  guide, the safety-guarded published `craft-studio` (the divergent local
+  copy fails the craft safety tests), and the pinned Apache snapshots
+  (`impeccable`, Playwright skills) were deliberately not overwritten by
+  divergent local copies.
+
 ## Local quality-workflow instructions (MIT, root LICENSE)
 
 - Skills: `toolbox-first`, `bug-hunter`, `secure-build`.
@@ -93,7 +120,7 @@ upstream under upstream's terms:
 
 ## Original to this repo (MIT, root LICENSE)
 
-- `skills/custom/` (10), `agents/` (16), `commands/` (14), scripts, and docs.
+- `skills/custom/` (11), `agents/` (52), `commands/` (26), scripts, and docs.
 - The published `create-migration` guide was repaired to focus only on
   migrations, follow the target project's existing conventions and checks,
   and avoid references to missing scripts or unrelated example skills.

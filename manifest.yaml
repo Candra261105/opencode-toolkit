@@ -838,3 +838,1605 @@ items:
   publish_mode: copy
   batch: quality-workflows-2026-12-15
   status: published
+- name: animate
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/animate
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: async-rust
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/async-rust
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: baseline-ui
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/baseline-ui
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: claude-api
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/claude-api
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: design-anatomy
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/design-anatomy
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: design-taste-frontend
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/design-taste-frontend
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: docx
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/docx
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: esphome
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/esphome
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: find-skills
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: https://github.com/vercel-labs/skills/tree/48f4d097ff5bf9692d28d728c345356aecf85c25/skills/find-skills
+  dest: ~/.config/opencode/skills/find-skills
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: gsap-core
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/gsap-core
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: hallmark
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/hallmark
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: idiomatic-rust
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/idiomatic-rust
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: internal-comms
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/internal-comms
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: node-red
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/node-red
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ownership-not-clone
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/ownership-not-clone
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-c
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-c
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-cpp
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-cpp
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-go
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-go
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-java
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-java
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-python
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-python
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-from-typescript
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-from-typescript
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: port-to-rust
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/port-to-rust
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: pptx
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/pptx
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-api-design
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-api-design
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-architect
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-architect
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-best-practices
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-best-practices
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-code-review
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-code-review
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-concurrency
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-concurrency
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-docs
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-docs
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-errors
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-errors
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-ffi
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-ffi
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-macros
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-macros
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-observability
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-observability
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-performance
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-performance
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-port
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-port
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-review
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-review
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-serde
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-serde
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-skills-map
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-skills-map
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-supply-chain
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-supply-chain
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: rust-testing
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/rust-testing
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: setup-rust-ci
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/setup-rust-ci
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: setup-rust-pre-commit
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/setup-rust-pre-commit
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: setup-rust-skills
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/setup-rust-skills
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: skill-creator
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/skill-creator
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: slack-gif-creator
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/slack-gif-creator
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: type-driven-design
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/type-driven-design
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ui-styling
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/ui-styling
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ui-ux-pro-max
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/ui-ux-pro-max
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: unsafe-rust
+  kind: skill
+  origin: third-party
+  license: BSD-2-Clause
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/unsafe-rust
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: unsafe-rust-review
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/unsafe-rust-review
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: xlsx
+  kind: skill
+  origin: third-party
+  license: Apache-2.0
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/xlsx
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: zero-jank-scroll
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: local ~/.config/opencode/skills (LICENSE in folder)
+  dest: ~/.config/opencode/skills/zero-jank-scroll
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: amv-gmv-editor
+  kind: skill
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/skills
+  dest: ~/.config/opencode/skills/amv-gmv-editor
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: 3d-artist
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/3d-artist.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: accessibility-expert
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/accessibility-expert.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ai-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/ai-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: arm-cortex-expert
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/arm-cortex-expert.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: business-analyst
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/business-analyst.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: cloud-architect
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/cloud-architect.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: data-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/data-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: data-scientist
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/data-scientist.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: debugger
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/debugger.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: deployment-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/deployment-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: docs-architect
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/docs-architect.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: document-specialist
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/document-specialist.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ea-builder
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/ea-builder.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: fintech-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/fintech-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: frontend-craft-lead
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/frontend-craft-lead.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: frontend-developer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/frontend-developer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: fullstack-builder
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/fullstack-builder.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: game-developer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/game-developer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: humanizer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/humanizer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: iot-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/iot-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: legal-advisor
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/legal-advisor.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: mcp-developer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/mcp-developer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: mermaid-expert
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/mermaid-expert.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ml-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/ml-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: mobile-developer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/mobile-developer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: performance-engineer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/performance-engineer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: planner
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/planner.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: quant-analyst
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/quant-analyst.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: research-analyst
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/research-analyst.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: reviewer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/reviewer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: risk-manager
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/risk-manager.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: security-auditor
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/security-auditor.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: seo-specialist
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/seo-specialist.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: tester
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/tester.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ui-designer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/ui-designer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: unity-developer
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/unity-developer.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: ai-check
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/ai-check.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: backtest
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/backtest.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: cari-skill
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/cari-skill.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: caveman
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/caveman.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: commit
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/commit.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: debug
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/debug.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: docs
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/docs.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: handoff
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/handoff.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: humanize
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/humanize.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: humanize-code
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/humanize-code.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: scaffold
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/scaffold.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: testgen
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/testgen.md
+  publish_mode: copy
+  batch: backlog-2026-12-16
+  status: published
+- name: 3dviz-pro-max
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: ai-check
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: airflow-dag-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: animation
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: animation-vocabulary
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: api-contracts
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: architecture-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: asset-optimization
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: banner-design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: blender-director
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: blender-modeler
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: brand
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: caveman
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: claude-code-setup
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: colab-cloud-compute
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: css-tailwind
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: data-quality-frameworks
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: data-storytelling
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: design-system
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: design-system-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: docs-readme
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: export-pipeline
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: file-conversion
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: find-animation-opportunities
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: fixing-motion-performance
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: fullstack-router
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: git-workflow
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: go-backend
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: godot-gdscript-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-frameworks
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-performance
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-plugins
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-react
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-scrolltrigger
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-timeline
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: gsap-utils
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: ha-dashboard-design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: home-assistant
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: humanize
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: humanize-code
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: improve-animations
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: improve-ui
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: interaction-design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: java-spring
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: kpi-dashboard-design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: lighting
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: materials
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: ml-pipeline-workflow
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: mql5-compile-errors
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: mql5-ea
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: mql5-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: mql5-strategy-intake
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: mt5-backtest-report
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: node-backend
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: php-laravel
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: prompt-engineering-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: python-fastapi
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: quant-backtest
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: rag-implementation
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: react-nextjs
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: responsive-design
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: review-animations
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: rigging
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: risk-metrics-calculation
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: rust-core
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: slides
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: sql-database
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: testing-playwright
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: trading-risk
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: typescript-strict
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: unity-ecs-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: uv-package-manager
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: visual-design-foundations
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: wcag-audit-patterns
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: wokwi-simulator
+  kind: skill
+  origin: unknown
+  license: none-in-folder
+  source: local ~/.config/opencode/skills
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
+- name: motion-director
+  kind: agent
+  origin: unknown
+  license: unknown
+  source: local ~/.config/opencode/agents
+  dest: null
+  publish_mode: held
+  batch: backlog-2026-12-16
+  status: held
