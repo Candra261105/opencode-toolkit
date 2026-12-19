@@ -112,13 +112,13 @@ class BacklogPackageTests(unittest.TestCase):
         items = manifest_items()
         published = [i for i in items if i.get("status") == "published"]
         self.assertEqual(sum(i.get("kind") == "skill" and i.get("origin") == "custom" and i.get("publish_mode") == "copy" for i in items), 11)
-        self.assertEqual(sum(i.get("kind") == "skill" and i.get("origin") == "third-party" and i.get("publish_mode") == "copy" for i in items), 72)
-        self.assertEqual(sum(i.get("kind") == "agent" for i in published), 52)
-        self.assertEqual(sum(i.get("kind") == "command" for i in published), 26)
+        self.assertEqual(sum(i.get("kind") == "skill" and i.get("origin") == "third-party" and i.get("publish_mode") == "copy" for i in items), 73)
+        self.assertEqual(sum(i.get("kind") == "agent" for i in published), 53)
+        self.assertEqual(sum(i.get("kind") == "command" for i in published), 28)
         readme = (ROOT / "README.md").read_text()
         self.assertIn("`skills/custom/` | 11 skills lokal", readme)
-        self.assertIn("72 skills pihak ketiga", readme)
-        self.assertIn("**Agents (52), commands (26), MCP template (18), dan plugin docs (7).**", readme)
+        self.assertIn("73 skills pihak ketiga", readme)
+        self.assertIn("**Agents (53), commands (28), MCP template historis (18), plugin docs (7),", readme)
 
     def test_readonly_agents_carry_deny_by_default_permissions(self):
         from test_quality_workflows import configured_effect

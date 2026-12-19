@@ -83,6 +83,10 @@ directly without Code Mode.
 
 ## MCP servers
 
+Pembaruan 2026-12-19: TradingView dan Video Analyzer dinonaktifkan di template
+(`disabled: true`) karena paket ditarik/startup gagal. Jangan mengaktifkannya
+sebelum ada versi yang dapat diverifikasi. Lihat `docs/refresh-2026-12-19.md`.
+
 `mcp/opencode.mcp.example.json` is a sanitized **template** (published in
 the accelerated H5 batch) containing the 18 MCP server shapes without local
 credentials or absolute home paths.

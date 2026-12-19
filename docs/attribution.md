@@ -129,7 +129,15 @@ LICENSE retained intact (copyright holders are stated in each LICENSE):
 
 ## Original to this repo (MIT, root LICENSE)
 
-- `skills/custom/` (11), `agents/` (52), `commands/` (26), scripts, and docs.
+Tambahan 2026-12-19: `bob` disalin tanpa mengubah `SKILL.md` dari
+[Bndrwe/bob](https://github.com/Bndrwe/bob), commit
+`05ad343f6241bc3533fc1c696c31ecfd5e895051`. MIT, Copyright (c) 2026 Andrew;
+LICENSE asli disertakan. Hanya skill, bukan engine atau compiler.
+`lean-coder`, `coding-ringkas`, `ringkas-kode` dan plugin `lean-code-local`
+adalah tambahan lokal orisinal di bawah MIT root. Tes plugin hanya disesuaikan
+path import-nya untuk layout repo; tidak ada cache pihak ketiga disalin.
+
+- `skills/custom/` (11), `agents/` (53), `commands/` (28), scripts, and docs.
 - The published `create-migration` guide was repaired to focus only on
   migrations, follow the target project's existing conventions and checks,
   and avoid references to missing scripts or unrelated example skills.

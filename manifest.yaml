@@ -1,6 +1,51 @@
 # Source of truth for every item in this repo. See AGENTS.md for the
 # permissioned installer contract agents must follow when installing.
 items:
+- name: bob
+  kind: skill
+  origin: third-party
+  license: MIT
+  source: https://github.com/Bndrwe/bob/tree/05ad343f6241bc3533fc1c696c31ecfd5e895051/skills/bob
+  dest: ~/.config/opencode/skills/bob
+  publish_mode: copy
+  batch: refresh-2026-12-19
+  status: published
+- name: lean-coder
+  kind: agent
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/agents
+  dest: ~/.config/opencode/agents/lean-coder.md
+  publish_mode: copy
+  batch: refresh-2026-12-19
+  status: published
+- name: coding-ringkas
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/coding-ringkas.md
+  publish_mode: copy
+  batch: refresh-2026-12-19
+  status: published
+- name: ringkas-kode
+  kind: command
+  origin: custom
+  license: MIT
+  source: local ~/.config/opencode/commands
+  dest: ~/.config/opencode/commands/ringkas-kode.md
+  publish_mode: copy
+  batch: refresh-2026-12-19
+  status: published
+- name: lean-code-local
+  kind: plugin
+  origin: custom
+  license: MIT
+  source: plugins/lean-code-local
+  dest: user-selected local plugin directory
+  publish_mode: copy
+  batch: refresh-2026-12-19
+  status: published
 - name: clean-code
   kind: skill
   origin: custom

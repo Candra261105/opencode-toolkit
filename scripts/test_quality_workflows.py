@@ -180,11 +180,11 @@ class QualityWorkflowTests(unittest.TestCase):
             inventory,
             {
                 "custom_skills": 11,
-                "third_party_copied": 72,
-                "agents": 52,
-                "commands": 26,
+                "third_party_copied": 73,
+                "agents": 53,
+                "commands": 28,
                 "mcp": 18,
-                "plugins": 7,
+                "plugins": 8,
                 "link_only": 6,
                 "held": 79,
             },
@@ -194,7 +194,7 @@ class QualityWorkflowTests(unittest.TestCase):
         self.assertIn("`skills/custom/` | 11 skills lokal", readme)
         self.assertIn("**Skills custom (11):**", readme)
         self.assertIn(
-            "**Agents (52), commands (26), MCP template (18), dan plugin docs (7).**",
+            "**Agents (53), commands (28), MCP template historis (18), plugin docs (7),",
             readme,
         )
         self.assertIn("[`docs/quality-workflows.md`](docs/quality-workflows.md)", readme)

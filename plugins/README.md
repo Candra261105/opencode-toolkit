@@ -1,10 +1,16 @@
 # Plugin documentation
 
-This page documents the seven plugin entries used by the toolkit author's
-OpenCode setup. It intentionally contains **configuration examples only**:
+This page documents seven third-party plugin entries used by the toolkit author's
+OpenCode setup. Those entries are **configuration examples only**:
 do not copy a plugin installation from `~/.cache/opencode/npm`, and do not
 install from cache. Install plugins through OpenCode's normal plugin
 configuration so the package manager can resolve, version, and remove them.
+
+The separate `lean-code-local/` folder contains an original dependency-free
+local plugin and its tests (MIT, root LICENSE). It adds one conditional coding
+hint; it does not edit user messages, change models, or replace security checks.
+After permission and backup, configure its directory as a local plugin.
+See [the refresh notes](../docs/refresh-2026-12-19.md).
 
 ## Plugin entries
 
