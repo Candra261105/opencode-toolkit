@@ -77,6 +77,12 @@ export const profiles = {
     agents: ["trading-analyst"],
     tools: ["subagent"],
   },
+  trading: {
+    mcp: [],
+    skills: ["quant-backtest", "trading-risk", "smc-price-action", "mt5-backtest-report", "risk-metrics-calculation"],
+    agents: ["quant-analyst", "trading-analyst", "risk-manager"],
+    tools: ["subagent"],
+  },
   database: {
     mcp: ["sqlite"],
     skills: ["sql-database"],
@@ -123,6 +129,7 @@ const rules = {
   research: /\b(arxiv|scholar|paper ilmiah|makalah ilmiah)\b/i,
   finance: /\b(saham|yahoo.finance|harga emas|xauusd)\b/i,
   exchange: /\b(ccxt|crypto|kripto|exchange)\b/i,
+  trading: /\b(forex|smc|smart money|order ?block|fvg|fair value gap|backtest|walk-forward|prop firm|price action|market structure|bos|choch|xauusd|quant)\b/i,
   database: /\b(sqlite|database|basis data)\b/i,
   threeD: /\b(sculta|three\.?js|model 3d|objek 3d)\b/i,
   bob: /\bbob\b/i,

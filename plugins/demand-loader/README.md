@@ -10,7 +10,8 @@ sesuai konfigurasi Anda; pin versi/cache jika membutuhkan operasi offline.
 ## Cara kerja
 
 - Prompt tugas memilih profil sederhana: coding, debug, web, browser, data,
-  dokumen, PDF, audio, riset, keuangan, dan lainnya.
+  dokumen, PDF, audio, riset, keuangan, trading (backtest/forex/SMC tanpa MCP),
+  dan lainnya.
 - Bila klasifikasi tidak cocok, AI dapat mencari metadata melalui `demand`
   dengan `action: "catalog", query: "GSAP"` lalu memilih `skill/gsap-core`.
   Hasil dibatasi 20 item, tanpa isi skill atau konfigurasi privat.

@@ -18,6 +18,11 @@ test("requested work selects small profiles, not the entire collection", () => {
   assert.deepEqual(chooseProfiles("Buat gambar poster"), ["image"]);
   assert.ok(capabilities(["image"]).tools.includes("generate_image"));
   assert.ok(capabilities(["video"]).tools.includes("generate_video"));
+  const trading = chooseProfiles("Uji backtest strategi SMC order block EURUSD dengan biaya");
+  assert.ok(trading.includes("trading"));
+  assert.deepEqual(capabilities(["trading"]).mcp, []);
+  assert.ok(capabilities(["trading"]).skills.includes("smc-price-action"));
+  assert.ok(capabilities(["trading"]).skills.includes("quant-backtest"));
 });
 
 test("profile capabilities have no arbitrary commands or broken servers", () => {
