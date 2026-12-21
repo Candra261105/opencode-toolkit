@@ -127,12 +127,57 @@ LICENSE retained intact (copyright holders are stated in each LICENSE):
   here and remain under their own projects' terms. The repo MIT license
   covers these instruction documents, not those external backends.
 
+## Motion & video batch (2026-12-21)
+
+Upstream instructions were installed from pinned snapshots and copied into this
+repo unchanged (only `SOURCE.md` and, for OpenMotion, the upstream root
+`LICENSE` were added; no upstream skill text was edited):
+
+- **Cinetic v3 (MIT):** `cinetic-studio` and `cinetic` from
+  [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) tag `v3.0.0`, commit
+  `ba59853731b5c1a8053fcdc979120f62921ce040`. Each folder carries the upstream
+  `LICENSE.txt`. `cinetic` bundles the Remotion kit instructions/assets only;
+  `node_modules` and Chromium are not included.
+- **OpenMotion (Apache-2.0):** `openmotion`, `openmotion-design`,
+  `openmotion-director`, `openmotion-game`, `openmotion-media`,
+  `openmotion-production`, `openmotion-recreate`,
+  `openmotion-template-to-video`, `openmotion-video-to-template` from
+  [nexu-io/openmotion](https://github.com/nexu-io/openmotion) commit
+  `056d8855a794922838407415eeeec470f2392a02`. Each folder carries the upstream
+  root `LICENSE` (Apache License 2.0). `openmotion-game` additionally carries
+  the upstream `LICENSE-HIGGSFIELD` (MIT) and `PROVENANCE.md` for its
+  Higgsfield handbook portions.
+- Upstream markdown references to `docs/transcripts.md` and kit/project-relative
+  `scripts/...` paths are repository/project context links; those external or
+  project-generated files are not part of the skills-only snapshot. Runtime
+  dependencies (Python venv, Remotion `npm install`/Chromium, OpenMotion local
+  runtime) are not copied into the repo or installed by the toolkit.
+- The OpenMotion Cloud MCP endpoint (`https://apps.open-design.ai/mcp`, OAuth
+  2.1 or PAT fallback) is documented as optional and disabled by default. No
+  account, token, or paid media generation is included or enabled.
+
+Original local additions in this batch, under the repo MIT license (root
+`LICENSE`; `skills/custom/motion-video-studio/LICENSE` also included):
+
+- Skill `motion-video-studio` (router and quality gate; Python scripts
+  `motion_preflight.py`, `video_qa.py`, and their tests).
+- Agent `motion-video-director` and command `motion-video`.
+- Plugin `plugins/motion-tools-local/` — dependency-free local tools
+  `motion_preflight` and `video_qa` plus tests. It does not add MCP servers,
+  accounts, or package installs.
+- `demand-loader` profile `motion` (no default MCPs) and tests updated for the
+  new profile. See [`docs/motion-video.md`](motion-video.md).
+
 ## Original to this repo (MIT, root LICENSE)
 
 Tambahan 2026-12-21: `plugins/demand-loader/`, termasuk pemilih profil,
 lease per sesi, tes dan pengukuran proses Linux, adalah kode orisinal di bawah
 MIT root; salinan LICENSE disertakan agar folder dapat dipindahkan sendiri.
 Tidak ada config privat atau backend MCP yang disalin ke paket ini.
+`plugins/motion-tools-local/`, skill `motion-video-studio`, agent
+`motion-video-director`, dan command `motion-video` adalah tambahan orisinal
+batch motion di bawah MIT root; tidak ada file media, model, atau kredensial
+yang disertakan.
 
 Tambahan 2026-12-19: `bob` disalin tanpa mengubah `SKILL.md` dari
 [Bndrwe/bob](https://github.com/Bndrwe/bob), commit
@@ -142,7 +187,8 @@ LICENSE asli disertakan. Hanya skill, bukan engine atau compiler.
 adalah tambahan lokal orisinal di bawah MIT root. Tes plugin hanya disesuaikan
 path import-nya untuk layout repo; tidak ada cache pihak ketiga disalin.
 
-- `skills/custom/` (11), `agents/` (53), `commands/` (28), scripts, and docs.
+- `skills/custom/` (12), `skills/third-party/` (84 copied skills plus 6
+  link-only entries), `agents/` (54), `commands/` (29), scripts, plugins, and docs.
 - The published `create-migration` guide was repaired to focus only on
   migrations, follow the target project's existing conventions and checks,
   and avoid references to missing scripts or unrelated example skills.

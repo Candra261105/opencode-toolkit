@@ -11,7 +11,7 @@ sesuai konfigurasi Anda; pin versi/cache jika membutuhkan operasi offline.
 
 - Prompt tugas memilih profil sederhana: coding, debug, web, browser, data,
   dokumen, PDF, audio, riset, keuangan, trading (backtest/forex/SMC tanpa MCP),
-  dan lainnya.
+  motion (Cinetic/OpenMotion/web video tanpa MCP default), dan lainnya.
 - Bila klasifikasi tidak cocok, AI dapat mencari metadata melalui `demand`
   dengan `action: "catalog", query: "GSAP"` lalu memilih `skill/gsap-core`.
   Hasil dibatasi 20 item, tanpa isi skill atau konfigurasi privat.
@@ -84,6 +84,8 @@ Contoh minimal berikut mengelola **MCP yang sudah Anda konfigurasi**:
 Pertahankan semua field server existing saat mengatur `disabled: true`.
 Server di luar `managedMcp` tidak dikelola plugin. Server yang sudah ditarik/
 rusak (`tradingview`, `video-analyzer`) tidak dibuka oleh pengatur ini.
+`openmotion` adalah MCP remote yang sengaja dibiarkan `disabled: true` sampai
+pengguna menyetujui login/OAuth; profil `motion` tidak membukanya otomatis.
 Bob adalah skill; pengatur tidak memasang atau menyediakan engine Bob.
 
 Filter katalog baru diikat sesudah sumber konfigurasi tersedia, sebelum

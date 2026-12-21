@@ -18,6 +18,15 @@ test("requested work selects small profiles, not the entire collection", () => {
   assert.deepEqual(chooseProfiles("Buat gambar poster"), ["image"]);
   assert.ok(capabilities(["image"]).tools.includes("generate_image"));
   assert.ok(capabilities(["video"]).tools.includes("generate_video"));
+  assert.deepEqual(chooseProfiles("Buat film motion graphics dengan Cinetic"), ["motion"]);
+  const motion = capabilities(["motion"]);
+  assert.deepEqual(motion.mcp, []);
+  assert.ok(motion.skills.includes("motion-video-studio"));
+  assert.ok(motion.skills.includes("cinetic-studio"));
+  assert.ok(motion.skills.includes("openmotion-director"));
+  assert.ok(motion.agents.includes("motion-video-director"));
+  assert.ok(motion.tools.includes("generate_video"));
+  assert.deepEqual(chooseProfiles("Jelaskan apa itu Cinetic"), []);
   const trading = chooseProfiles("Uji backtest strategi SMC order block EURUSD dengan biaya");
   assert.ok(trading.includes("trading"));
   assert.deepEqual(capabilities(["trading"]).mcp, []);

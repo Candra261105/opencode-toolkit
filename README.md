@@ -10,12 +10,12 @@ pasang → verifikasi.
 
 | Folder | Isi |
 |---|---|
-| `skills/custom/` | 11 skills lokal, termasuk workflow kualitas, AMV editor, dan perbaikan panduan migration |
-| `skills/third-party/` | 73 skills pihak ketiga lengkap (MIT/BSD/Apache-2.0 per folder) dengan LICENSE + atribusi asli |
-| `agents/` | 53 agent kustom OpenCode |
-| `commands/` | 28 slash commands kustom |
+| `skills/custom/` | 12 skills lokal, termasuk workflow kualitas, AMV editor, perbaikan panduan migration, dan router motion/video |
+| `skills/third-party/` | 84 skills pihak ketiga lengkap (MIT/BSD/Apache-2.0 per folder) dengan LICENSE + atribusi asli |
+| `agents/` | 54 agent kustom OpenCode |
+| `commands/` | 29 slash commands kustom |
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) |
-| `plugins/` | Dokumentasi plugin npm + dua plugin lokal beserta tes |
+| `plugins/` | Dokumentasi plugin npm + tiga plugin lokal beserta tes |
 | `manifest.yaml` | Katalog semua item: asal, lisensi, tujuan instalasi |
 | `profile/` | Sumber README profil GitHub pemilik (sinkron dengan repo profil) |
 
@@ -25,24 +25,29 @@ penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
 
 ### Isi lengkap yang terbit
 
-- **Skills custom (11):** clean-code, craft-studio, create-migration,
-  media-toolkit, nothing-design, threejs-3d, web-search, toolbox-first,
-  bug-hunter, secure-build, amv-gmv-editor.
-- **Skills pihak ketiga (73):** bob, impeccable, playwright-cli, playwright-trace,
-  17 skills osmontero/opencode-skills, humanize-writing, dan 51 skills
-  backlog berlisensi dari salinan lokal (termasuk find-skills). Lisensi
-  mengikuti file di setiap folder (MIT, BSD, atau Apache-2.0); lihat
-  `UPSTREAM.md`/`SOURCE.md` pada paket snapshot khusus dan
-  [`docs/attribution.md`](docs/attribution.md).
+- **Skills custom (12):** clean-code, craft-studio, create-migration,
+  media-toolkit, motion-video-studio, nothing-design, threejs-3d, web-search,
+  toolbox-first, bug-hunter, secure-build, amv-gmv-editor.
+- **Skills pihak ketiga (84):** bob, impeccable, playwright-cli, playwright-trace,
+  17 skills osmontero/opencode-skills, humanize-writing, 51 skills backlog
+  berlisensi dari salinan lokal (termasuk find-skills), serta 11 skills motion
+  Cinetic v3 (MIT) dan OpenMotion (Apache-2.0). Lisensi mengikuti file di setiap
+  folder (MIT, BSD, atau Apache-2.0); lihat `UPSTREAM.md`/`SOURCE.md` pada paket
+  snapshot khusus dan [`docs/attribution.md`](docs/attribution.md).
 - **Link-only (6):** skill Vercel yang hanya ditautkan, tidak disalin.
 - **Held (79):** `frontend-design`, `motion-director`, `slack-gif-creator` (advisori dependensi), dan 76 skills lokal
   tanpa lisensi di folder dikecualikan sampai sumber/lisensi valid
   terkonfirmasi.
-- **Agents (53), commands (28), MCP template historis (18), plugin docs (7),
-  dan dua plugin lokal.**
+- **Agents (54), commands (29), MCP template historis (18), plugin docs (7),
+  dan tiga plugin lokal.**
 - **Mode on-demand:** [`plugins/demand-loader/README.md`](plugins/demand-loader/README.md)
   mengatur MCP dan katalog skill/agent sesuai tugas. Plugin opsional lain tidak
   dimuat-bongkar otomatis; inti dan izin keamanan tetap aktif.
+- **Motion/video (21 Desember):** [`docs/motion-video.md`](docs/motion-video.md)
+  mencatat Cinetic v3, OpenMotion, skill router `motion-video-studio`, agent
+  `motion-video-director`, command `/motion-video`, plugin lokal
+  `motion-tools-local`, profil `motion` tanpa MCP default, dan MCP Cloud
+  OpenMotion opsional yang tetap nonaktif sampai izin/OAuth.
 - **Pembaruan 19 Desember:** [`docs/refresh-2026-12-19.md`](docs/refresh-2026-12-19.md)
   mencatat Bob (skill saja, engine belum tersedia), coding ringkas, dan
   hambatan startup TradingView/Video Analyzer. Lewati dua entri MCP tersebut.
@@ -82,7 +87,7 @@ untuk menemukan nama/kata kunci (mis. “rust”, “pdf”, “trading”).
 Skills yang tidak disalin sebagai berkas (link-only) dan yang ditahan
 (held) dicatat di akhir katalog.
 
-### 🧠 Skills (84)
+### 🧠 Skills (96)
 
 #### 🎨 Desain, UI & Animasi
 
@@ -187,12 +192,24 @@ Skills yang tidak disalin sebagai berkas (link-only) dan yang ditahan
 | `processing-pdf` | > |
 | `xlsx` | Use this skill any time a spreadsheet file is the primary input or output |
 
-#### 🎬 3D & Video
+#### 🎬 3D, Motion & Video
 
 | Item | Fungsi singkat |
 |---|---|
 | `amv-gmv-editor` | Use when the user wants an AMV, GMV, or beat-synced music video edit; cutting video clips or images to the rhythm/beats of a song they provi… |
 | `bob` | Model 3D parts and scenes with Bob, a headless modeler and path tracer |
+| `cinetic` | Direct, animate, score and review films using the Cinetic Remotion kit (`kit/`, React/Node 22+) |
+| `cinetic-studio` | Create, score and deliver launch ads, motion graphics, kinetic typography, and VFX locally (Python + FFmpeg) |
+| `motion-video-studio` | Router dan quality gate lokal untuk produksi film motion, web video, remake template, dan QA video |
+| `openmotion` | Router OpenMotion/OpenGame untuk video, game browser, dan koneksi Cloud MCP via OAuth/PAT (opsional) |
+| `openmotion-design` | Author, revise, version, and export HTML Design Studio projects through OpenMotion |
+| `openmotion-director` | Plan original motion videos, storyboards, sound design, and creative review with OpenMotion |
+| `openmotion-game` | Build, remix, validate, and port playable 2D/3D/9:16 browser games (Termasuk porsi handbook MIT Higgsfield) |
+| `openmotion-media` | Generate, poll, and inspect image/video/speech/music assets via configured providers (paid consent required) |
+| `openmotion-production` | Execute local edits, previews, exports, troubleshooting, and delivery for existing OpenMotion projects |
+| `openmotion-recreate` | Recreate a reference video as an editable OpenMotion project while preserving or swapping content and brand assets |
+| `openmotion-template-to-video` | Browse, compare, recommend, and adapt OpenMotion catalog templates or supplied project folders/ZIPs |
+| `openmotion-video-to-template` | Rebuild a reference video into a reusable editable OpenMotion template with source, assets, preview, and guide |
 | `threejs-3d` | Use when building or debugging 3D graphics on the web with Three.js or React Three Fiber — scenes, cameras, lighting, materials, GLTF models… |
 
 #### ✍️ Penulisan & Komunikasi
@@ -234,7 +251,7 @@ Skills yang tidak disalin sebagai berkas (link-only) dan yang ditahan
 | `web-design-guidelines` | Panduan UI mengikuti Web Interface Guidelines |
 | `writing-guidelines` | Panduan gaya penulisan dokumentasi |
 
-### 🤖 Agents (53)
+### 🤖 Agents (54)
 
 #### 🔍 Riset & Analisis
 
@@ -302,6 +319,7 @@ Skills yang tidak disalin sebagai berkas (link-only) dan yang ditahan
 | `frontend-craft-lead` | Router for frontend craft tasks: design anatomy from an image, scroll-driven and parallax interfaces, animation building and audit, anti-AI-… |
 | `frontend-designer` | Designs and builds distinctive 2D web interfaces — landing pages, dashboards, forms, and components — with strong hierarchy, typography, col… |
 | `media-producer` | Produces and edits images, PDFs, audio, and video — image generation, OCR, PDF extraction, text-to-speech, audio cleanup, video analysis, tr… |
+| `motion-video-director` | Motion & video director/router for local films, Remotion web video, OpenMotion workflows, kinetic typography, and verified video delivery |
 | `performance-engineer` | Expert performance engineer specializing in modern observability, application optimization, and scalable system performance |
 | `threejs-3d` | Builds and debugs 3D web experiences with Three.js and React Three Fiber — scenes, models, materials, lighting, animation, instancing, and p… |
 | `ui-designer` | Expert UI designer specializing in component creation, layout systems, and visual design implementation |
@@ -325,7 +343,7 @@ Skills yang tidak disalin sebagai berkas (link-only) dan yang ditahan
 | `tool-operator` | Operates existing local tools for mechanical conversion, data, OCR, media and simple assets with compact validated file results |
 
 
-### ⌨️ Commands / Tools (28)
+### ⌨️ Commands / Tools (29)
 
 Slash command yang diketik di OpenCode, mis. `/cari-skill <tujuan>`.
 
@@ -358,6 +376,7 @@ Slash command yang diketik di OpenCode, mis. `/cari-skill <tujuan>`.
 | `alat` | /alat — Cari operasi dan batas kemampuan alat lokal tanpa menjalankan konversi |
 | `craft` | /craft — Buat artefak kreatif dan dokumen lokal (gambar, poster, PDF, DOCX, PPTX, XLSX, video, audio, STL/DXF, tekstur) tanpa memasang aplikasi Craft |
 | `hemat-token` | /hemat-token — Kerjakan tugas mekanis dengan alat lokal dan hasil ringkas tanpa instalasi baru |
+| `motion-video` | /motion-video — Buat atau perbaiki video/film motion, web video, motion graphics, remake template, dan QA video dengan Cinetic/OpenMotion |
 | `olah-batch` | /olah-batch — Olah maksimal 8 tugas independen dengan alat lokal dan status per tugas |
 
 #### ✍️ Kode Ringkas, Gaya & Commit
@@ -430,7 +449,7 @@ tidak ikut dipasang. Pasang per server yang dibutuhkan.
 | `tradingview` | Data & indikator TradingView |
 | `yahoo-finance` | Harga, laporan keuangan, dan berita saham Yahoo |
 
-### 🧩 Plugins (9)
+### 🧩 Plugins (10)
 
 #### Plugin lokal repo ini
 
@@ -438,6 +457,7 @@ tidak ikut dipasang. Pasang per server yang dibutuhkan.
 |---|---|
 | `demand-loader` | Plugin lokal: MCP opsional cold-start + katalog skill/agent on-demand |
 | `lean-code-local` | Plugin lokal: hint coding ringkas bersyarat, tanpa mengubah pesan/model |
+| `motion-tools-local` | Plugin lokal: tool baca `motion_preflight` dan QA video `video_qa` tanpa dependensi |
 
 #### Plugin pihak ketiga (contoh konfigurasi saja)
 

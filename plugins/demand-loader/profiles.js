@@ -113,6 +113,19 @@ export const profiles = {
     agents: ["media-producer"],
     tools: ["generate_video", "subagent"],
   },
+  motion: {
+    mcp: [],
+    skills: [
+      "motion-video-studio", "cinetic-studio", "cinetic",
+      "openmotion", "openmotion-director", "openmotion-production",
+      "openmotion-template-to-video", "openmotion-recreate",
+      "openmotion-video-to-template", "openmotion-media",
+      "openmotion-design", "openmotion-game",
+      "media-toolkit", "gsap-core", "gsap-timeline", "threejs-3d", "review-animations",
+    ],
+    agents: ["motion-video-director", "media-producer"],
+    tools: ["generate_image", "generate_video", "subagent"],
+  },
 };
 
 const rules = {
@@ -135,6 +148,7 @@ const rules = {
   bob: /\bbob\b/i,
   image: /\b(gambar|poster|image|ilustrasi)\b/i,
   video: /\b(buat video|generate video|create video)\b/i,
+  motion: /\b(cinetic|openmotion|open motion|remotion|motion graphics|motion design|motion|film|storyboard|story board|kinetic typography|video promosi|video iklan|video profile|company profile|launch film|reels|shorts|animasi web|web video|hyperframes|motion\.md)\b/i,
 };
 
 export function chooseProfiles(text) {

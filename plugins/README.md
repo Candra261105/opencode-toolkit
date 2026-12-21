@@ -17,6 +17,15 @@ optional MCPs cold and selects capability catalogs on demand. It does not
 hot-load/unload other plugins or change permissions. See its
 [configuration, controls, tests and limits](demand-loader/README.md).
 
+`motion-tools-local/` is a third original local plugin (MIT), dependency-free
+and using Node.js stdlib plus system `ffmpeg`/`ffprobe`. It adds two local
+read/QA tools only: `motion_preflight` (read-only environment check for the
+Cinetic/OpenMotion stack) and `video_qa` (ffprobe metadata, audio/loudness,
+optional contact sheet; absolute input path and never overwrites the input).
+It does not install packages, upload files, change models, or alter
+permissions. See [its README](motion-tools-local/README.md) and
+[`docs/motion-video.md`](../docs/motion-video.md).
+
 ## Plugin entries
 
 | Manifest name | Example entry |
