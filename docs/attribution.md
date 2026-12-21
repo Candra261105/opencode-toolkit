@@ -129,6 +129,11 @@ LICENSE retained intact (copyright holders are stated in each LICENSE):
 
 ## Original to this repo (MIT, root LICENSE)
 
+Tambahan 2026-12-21: `plugins/demand-loader/`, termasuk pemilih profil,
+lease per sesi, tes dan pengukuran proses Linux, adalah kode orisinal di bawah
+MIT root; salinan LICENSE disertakan agar folder dapat dipindahkan sendiri.
+Tidak ada config privat atau backend MCP yang disalin ke paket ini.
+
 Tambahan 2026-12-19: `bob` disalin tanpa mengubah `SKILL.md` dari
 [Bndrwe/bob](https://github.com/Bndrwe/bob), commit
 `05ad343f6241bc3533fc1c696c31ecfd5e895051`. MIT, Copyright (c) 2026 Andrew;

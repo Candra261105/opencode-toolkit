@@ -15,7 +15,7 @@ pasang → verifikasi.
 | `agents/` | 53 agent kustom OpenCode |
 | `commands/` | 28 slash commands kustom |
 | `mcp/` | Template konfigurasi MCP (disanitasi, tanpa secret) |
-| `plugins/` | Dokumentasi plugin npm + plugin lokal coding ringkas beserta tes |
+| `plugins/` | Dokumentasi plugin npm + dua plugin lokal beserta tes |
 | `manifest.yaml` | Katalog semua item: asal, lisensi, tujuan instalasi |
 | `profile/` | Sumber README profil GitHub pemilik (sinkron dengan repo profil) |
 
@@ -39,7 +39,10 @@ penyalinan ulang — untuk itu repo hanya menyediakan **tautan + metadata**
   tanpa lisensi di folder dikecualikan sampai sumber/lisensi valid
   terkonfirmasi.
 - **Agents (53), commands (28), MCP template historis (18), plugin docs (7),
-  dan satu plugin lokal.**
+  dan dua plugin lokal.**
+- **Mode on-demand:** [`plugins/demand-loader/README.md`](plugins/demand-loader/README.md)
+  mengatur MCP dan katalog skill/agent sesuai tugas. Plugin opsional lain tidak
+  dimuat-bongkar otomatis; inti dan izin keamanan tetap aktif.
 - **Pembaruan 19 Desember:** [`docs/refresh-2026-12-19.md`](docs/refresh-2026-12-19.md)
   mencatat Bob (skill saja, engine belum tersedia), coding ringkas, dan
   hambatan startup TradingView/Video Analyzer. Lewati dua entri MCP tersebut.

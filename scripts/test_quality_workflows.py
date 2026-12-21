@@ -184,7 +184,7 @@ class QualityWorkflowTests(unittest.TestCase):
                 "agents": 53,
                 "commands": 28,
                 "mcp": 18,
-                "plugins": 8,
+                "plugins": 9,
                 "link_only": 6,
                 "held": 79,
             },

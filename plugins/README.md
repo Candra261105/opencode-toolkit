@@ -12,6 +12,11 @@ hint; it does not edit user messages, change models, or replace security checks.
 After permission and backup, configure its directory as a local plugin.
 See [the refresh notes](../docs/refresh-2026-12-19.md).
 
+`demand-loader/` is a second original local plugin (MIT). It starts configured
+optional MCPs cold and selects capability catalogs on demand. It does not
+hot-load/unload other plugins or change permissions. See its
+[configuration, controls, tests and limits](demand-loader/README.md).
+
 ## Plugin entries
 
 | Manifest name | Example entry |

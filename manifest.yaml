@@ -1,6 +1,15 @@
 # Source of truth for every item in this repo. See AGENTS.md for the
 # permissioned installer contract agents must follow when installing.
 items:
+- name: demand-loader
+  kind: plugin
+  origin: custom
+  license: MIT
+  source: plugins/demand-loader
+  dest: user-selected local plugin directory
+  publish_mode: copy
+  batch: demand-2026-12-21
+  status: published
 - name: bob
   kind: skill
   origin: third-party
