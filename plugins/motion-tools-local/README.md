@@ -1,24 +1,15 @@
 # motion-tools-local
 
-Plugin lokal OpenCode tanpa dependensi (Node.js stdlib + `ffmpeg`/`ffprobe` sistem).
-Plugin ini **hanya menambah dua tool baca/QA lokal**; tidak memasang paket, tidak
-mengubah model, tidak mengunggah file, dan tidak menyentuh izin atau kredensial.
+This local OpenCode plugin adds two tools for checking a motion setup and inspecting video files. It uses the Node.js standard library and the system `ffmpeg` and `ffprobe` executables. It leaves packages, models, credentials, and permissions unchanged and keeps files on your machine.
 
 ## Tools
 
-- `motion_preflight` — cek baca-saja kesiapan stack motion: ffmpeg/ffprobe, Node,
-  npm, python3, git, uv; venv `~/.local/share/opencode-motion/venv` beserta paket
-  NumPy/OpenCV/Skia/HarfBuzz; skrip inti Cinetic; jumlah skill OpenMotion; sisa
-  disk dan RAM tersedia. Tidak pernah menjalankan instalasi.
-- `video_qa` — QA teknis file video lokal: metadata ffprobe (codec, resolusi, fps,
-  frame count, pixel format, tag warna), stream audio, loudness EBU R128 opsional,
-  cek resolusi yang diharapkan, dan contact sheet opsional ke `/tmp/opencode`.
-  `path` wajib absolut. Bila `sheet: true`, file JPG baru dibuat di `/tmp/opencode`
-  dan path-nya dikembalikan; file input tidak pernah ditimpa.
+- `motion_preflight` checks ffmpeg, ffprobe, Node, npm, python3, git, and uv. It also checks `~/.local/share/opencode-motion/venv` for NumPy, OpenCV, Skia, and HarfBuzz, locates core Cinetic scripts, counts OpenMotion skills, and reports free disk space and RAM. This check is read-only.
+- `video_qa` reports the codec, resolution, frame rate, frame count, pixel format, color tags, and audio streams. It can check the expected resolution and measure EBU R128 loudness. Supply an absolute `path`. With `sheet: true`, the tool saves a new JPG contact sheet in `/tmp/opencode` and returns its path. The input file stays intact.
 
-## Pemasangan
+## Installation
 
-Setelah izin dan backup, daftarkan direktori plugin ini di array `plugins` OpenCode:
+After approval and backup, add the plugin directory to the OpenCode `plugins` array:
 
 ```jsonc
 {
@@ -27,19 +18,16 @@ Setelah izin dan backup, daftarkan direktori plugin ini di array `plugins` OpenC
 }
 ```
 
-Gunakan path absolut hasil clone Anda (placeholder `~` tidak diperluas oleh
-OpenCode). Jangan menyalin cache npm. Muat ulang sesi/aplikasi agar tool terbaca.
+Replace the example path with the absolute path to your local copy. OpenCode does not expand `~` here. Leave npm caches in place and reload the session or application to discover the tools.
 
-Tes tanpa dependensi:
+Run the tests without extra dependencies:
 
 ```sh
 node --test tests/plugin.test.mjs
 ```
 
-## Batasan
+## Limitations
 
-- Bukan penilai kualitas estetika; hanya pemeriksaan teknis. Keputusan visual
-  tetap butuh menonton hasil dan membaca contact sheet/frame.
-- `accurate` dan `loudness` men-decode seluruh video sehingga lebih lambat dan
-  memakai CPU/RAM sesuai panjang video.
-- Tidak membaca konfigurasi privat atau kredensial MCP.
+- The checks cover technical properties. Watch the video and inspect individual frames or a contact sheet to judge visual quality.
+- `accurate` and `loudness` decode the entire file. Longer videos take more time and computing resources.
+- The plugin does not read private settings or MCP credentials.

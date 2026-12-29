@@ -1,33 +1,18 @@
 # Demand loader
 
-Plugin OpenCode V2 tanpa dependensi tambahan. MCP tambahan mulai nonaktif;
-perintah yang membutuhkan fitur membukanya melalui profil kecil atau katalog
-komponen yang sudah terpasang. Tidak ada model/layanan baru dan tidak ada
-pemasangan paket oleh plugin.
-Command MCP existing seperti `npx`/`uvx` tetap dapat mengunduh dependensi
-sesuai konfigurasi Anda; pin versi/cache jika membutuhkan operasi offline.
+This OpenCode V2 plugin starts optional MCP servers only when a task needs them. It selects from registered profiles and capabilities without adding packages, models, or services. Existing MCP commands such as `npx` and `uvx` may still download dependencies. Pin versions and prepare caches for offline use.
 
-## Cara kerja
+## How it works
 
-- Prompt tugas memilih profil sederhana: coding, debug, web, browser, data,
-  dokumen, PDF, audio, riset, keuangan, trading (backtest/forex/SMC tanpa MCP),
-  motion (Cinetic/OpenMotion/web video tanpa MCP default), dan lainnya.
-- Bila klasifikasi tidak cocok, AI dapat mencari metadata melalui `demand`
-  dengan `action: "catalog", query: "GSAP"` lalu memilih `skill/gsap-core`.
-  Hasil dibatasi 20 item, tanpa isi skill atau konfigurasi privat.
-- ID individual: `skill/<id>`, `agent/<id>`, `mcp/<nama>`. Hanya komponen
-  yang sudah terdaftar dapat dipilih; tidak menerima command, URL atau path baru.
-- Skill tetap terdaftar, tetapi deskripsi yang tidak dipilih tidak diiklankan.
-  Agent tambahan disembunyikan sampai dibutuhkan. Ini bukan izin keamanan.
-- Pilihan sesi digabung per lokasi. Melepas satu sesi tidak memutus sesi lain.
-  Sesi busy/retry tidak kedaluwarsa. Sesi idle dilepas setelah 120 detik
-  ditambah paling lama 30 detik interval pemeriksaan.
-- Child yang mulai tanpa prompt normal mewarisi pilihan aktif secara konservatif.
-  Riwayat percakapan tidak dihapus atau ditulis ulang.
-- Tool lokal untuk pemulihan dan izin inti tetap tersedia; bukan semua tool
-  bawaan dimatikan. Tool opsional dibatasi pada request saat ini.
+- Task prompts select profiles for coding, debugging, web browsing, data, documents, PDFs, audio, research, finance, and other work. Trading (backtesting, forex, SMC) and motion (Cinetic, OpenMotion, web video) use no MCP servers by default.
+- If a prompt misses a profile, the assistant can search `demand` with `action: "catalog", query: "GSAP"` and select `skill/gsap-core`. Each search returns up to 20 metadata entries without skill contents or private configuration.
+- Individual IDs use `skill/<id>`, `agent/<id>`, or `mcp/<name>`. Only registered components are eligible. The plugin rejects arbitrary commands, URLs, and paths.
+- Skills stay registered. The plugin hides unselected descriptions and optional agents until needed. Visibility does not grant access.
+- Sessions at the same location share active selections. Releasing one session preserves components needed by another. Busy and retrying sessions stay active. Idle sessions expire after 120 seconds, plus up to 30 seconds for the next check.
+- Child sessions started without a normal prompt inherit active selections conservatively. Conversation history stays intact.
+- Core permissions and local recovery tools remain available. Optional tools are filtered for the current request.
 
-## Kontrol manual
+## Manual controls
 
 ```text
 /hemat status
@@ -40,23 +25,13 @@ sesuai konfigurasi Anda; pin versi/cache jika membutuhkan operasi offline.
 /hemat semua
 ```
 
-`semua` berarti semua **profil standar**, bukan mengubah konfigurasi plugin.
-`tahan` menjaga stream/job server yang masih hidup setelah giliran AI selesai;
-lepaskan secara manual ketika job selesai. Pengatur tidak dapat mendeteksi
-setiap jenis job internal MCP secara otomatis.
+Use `aktif` to activate a profile or individual capability, `lepas` to release it, and `semua` to select all standard profiles. These commands leave plugin configuration unchanged. Use `tahan` to keep a stream or server job alive between turns. Release it manually when the job finishes. The loader cannot detect every internal MCP job.
 
-Command ini tidak memanggil model. Status ditaruh pada entri konteks
-`demand-status`, bukan dibuat sebagai balasan AI baru. Untuk balasan chat,
-tanyakan “status fitur” agar AI membaca hasil alat `demand`.
-Pelepasan saat sesi sedang bekerja ditunda sampai idle.
-Pilihan manual tetap berlaku pada perintah lanjutan yang tidak cocok dengan
-classifier, sampai dilepas atau kedaluwarsa saat idle.
+The command runs without a model call. It writes status to the `demand-status` context entry. For a chat response, ask the assistant to check `demand` status. Release requests wait for busy sessions to become idle. Manual selections survive follow-up prompts that do not match a profile until release or idle expiry.
 
-## Konfigurasi
+## Configuration
 
-Ikuti kontrak izin per kategori dan backup di `../../AGENTS.md`.
-Jangan mengganti seluruh config, kredensial, model atau aturan izin.
-Contoh minimal berikut mengelola **MCP yang sudah Anda konfigurasi**:
+Follow the category approval and backup instructions in `../../AGENTS.md`. Keep your existing configuration, credentials, models, and permissions. This example manages **an MCP server you have already configured**:
 
 ```jsonc
 {
@@ -81,51 +56,23 @@ Contoh minimal berikut mengelola **MCP yang sudah Anda konfigurasi**:
 }
 ```
 
-Pertahankan semua field server existing saat mengatur `disabled: true`.
-Server di luar `managedMcp` tidak dikelola plugin. Server yang sudah ditarik/
-rusak (`tradingview`, `video-analyzer`) tidak dibuka oleh pengatur ini.
-`openmotion` adalah MCP remote yang sengaja dibiarkan `disabled: true` sampai
-pengguna menyetujui login/OAuth; profil `motion` tidak membukanya otomatis.
-Bob adalah skill; pengatur tidak memasang atau menyediakan engine Bob.
+Keep all existing server fields when setting `disabled: true`. Only entries in `managedMcp` are managed. The loader skips withdrawn or broken servers (`tradingview`, `video-analyzer`). The remote `openmotion` server stays disabled pending approval for login or OAuth. The `motion` profile does not start it automatically. Bob is a skill. Its engine is separate and must already be available.
 
-Filter katalog baru diikat sesudah sumber konfigurasi tersedia, sebelum
-request/command berikutnya. Ini diperlukan karena sumber user dimuat setelah
-setup plugin pada versi yang diuji. Katalog UI sebelum request pertama dapat
-masih memperlihatkan definisi yang terdaftar; agent tersebut belum bekerja.
+The tested version loads user configuration after plugin setup. Catalog filtering starts once configuration sources are available, before the next request or command. The UI may still show registered definitions before the first request. This does not mean those agents are running.
 
-Jika mematikan Superpowers untuk menghilangkan bootstrap selalu-aktif,
-skill prosesnya dapat tetap tersedia melalui `skills: ["<direktori skills
-Superpowers yang sudah terpasang>"]`. Jangan mengunduh cache/source baru
-otomatis. Tanpa sumber tersebut, skill proses yang hilang bukan “terpasang”.
+If you disable Superpowers to remove its always-on startup instructions, you can retain its workflow skills through `skills: ["<existing Superpowers skills directory>"]`. Use an existing source directory. Do not download a cache or source tree automatically. Missing skills are unavailable until a source is configured.
 
-## Batas plugin lain dan keamanan
+## Other plugins and permissions
 
-**Tidak ada bongkar-muat otomatis plugin lain per sesi.** API yang terdokumentasi
-mengatur plugin lewat konfigurasi global/lokasi, bukan lease per sesi.
-Pada pemasangan pemilik, tujuh plugin opsional dinonaktifkan dengan selector
-`-<id>`; autentikasi, discovery model, AppSec, Bug Hunter dan inti tetap aktif.
-Pemasangan Anda perlu memilih pengecualian sendiri agar provider tidak putus.
-Plugin opsional tersebut hanya pulih lewat perubahan konfigurasi, bukan
-`demand` atau `/hemat semua`.
+**The loader cannot start or stop other plugins per session.** The plugin API uses global or location configuration. The author disabled seven optional plugins with `-<id>` selectors while keeping authentication, model discovery, AppSec, Bug Hunter, and core features active. Choose exclusions carefully to preserve provider access. Restore disabled plugins through configuration. Neither `demand` nor `/hemat semua` can restore them.
 
-Aktivasi otomatis maupun manual memeriksa izin `demand.activate`; penggunaan alat sesudahnya
-tetap diperiksa OpenCode. Profil bukan sandbox, bukan pemisahan izin antar-sesi,
-dan bukan pengganti kebijakan. Katalog skill/agent dan koneksi MCP memakai
-union lokasi, bukan isolasi sesi yang ketat. Klasifikasi kata kunci tidak
-sempurna: pertanyaan/negasi sederhana dibiarkan ringan; gunakan katalog untuk
-kasus yang lebih rumit.
+Both manual and automatic activation check `demand.activate`. OpenCode still checks subsequent tool calls. Profiles do not sandbox tasks or isolate permissions. Skill and agent catalogs and MCP connections reflect the combined needs of sessions at the same location. Simple questions and negations generally keep the default selection small. Use the catalog if keyword matching misses a task.
 
-Kegagalan rekonsiliasi satu event tidak menghentikan event berikutnya;
-rekonsiliasi dicoba lagi pada interval berikutnya. Stream status yang putus
-dicoba sambung ulang setelah satu detik. Lease dengan status busy yang tidak
-pasti dipertahankan demi keselamatan; perintah `lepas` juga memeriksa timestamp
-sesi, bukan menganggap sesi sudah idle hanya karena belum mulai memanggil model.
+If an update fails, later events still run and the next interval retries the update. A disconnected status stream retries after one second. Sessions with uncertain busy status retain their selections. `lepas` checks session timestamps before treating a session as idle, even before the first model call.
 
-Jangan reload/mengganti kode pengatur ketika tugas MCP masih berjalan.
-Reload menghapus lease in-memory; menyembunyikan katalog juga tidak menghapus
-instruksi yang sudah masuk ke riwayat sesi lama.
+Avoid reloading or replacing the loader during an MCP task. Reloading clears in-memory leases. Hiding catalog entries leaves earlier instructions in existing session histories.
 
-## Tes dan pengukuran
+## Tests and measurements
 
 ```sh
 node --test plugins/demand-loader/tests/*.test.mjs
@@ -133,21 +80,10 @@ python3 -B -m unittest discover -s plugins/demand-loader/tests -p 'test_*.py'
 python3 -B plugins/demand-loader/measure.py
 ```
 
-Pada Linux Mint pemilik: tiga snapshot sebelum pemasangan masing-masing
-**19 proses MCP, 720,46 MiB PSS**; tiga snapshot idle sesudahnya
-**0 proses MCP yang cocok, 0 MiB PSS**. Proses inti OpenCode tidak dihitung.
-Ini snapshot berpasangan, bukan angka penghematan tetap untuk komputer lain.
-Skrip hanya mengenali marker MCP yang tercantum beserta descendants; melaporkan
-PSS yang tidak dapat dibaca. Tidak mencetak command line, token, atau PID.
+On the author’s Linux Mint machine, three baseline snapshots each showed **19 MCP processes and 720.46 MiB PSS**. Three idle snapshots after installation showed **zero matching MCP processes and 0 MiB PSS**. Measurements exclude the OpenCode core process. Results depend on the machine and workload. The script counts only known MCP markers and their descendants, reports unreadable PSS values, and omits command lines, tokens, and process IDs.
 
-Uji native dua sesi: Sculta connected → sesi kedua connected → pelepasan sesi
-pertama tetap connected → pelepasan terakhir disabled; tanpa token model.
-Katalog cold terverifikasi: 186 skill masih terdaftar, 0 diiklankan;
-62 agent terdaftar, 4 terlihat pada lingkungan yang diuji.
+In a two-session test, Sculta stayed connected after the first session released it and switched to disabled after the final release. The test used no model tokens. At startup, the tested environment had 186 registered skills with none advertised and 62 registered agents with four visible.
 
-Untuk rollback, bandingkan config sekarang dengan backup privat Anda lalu
-pulihkan hanya field yang diubah. Jangan menimpa perubahan yang dibuat sesudah
-pemasangan. File definisi skill dan agent tidak perlu dipulihkan karena tidak
-diubah oleh pengatur.
+To roll back, compare the current configuration with your private backup and restore only the affected fields. Keep any later edits. The loader leaves skill and agent definition files unchanged.
 
-MIT; lihat LICENSE di folder ini.
+MIT. See LICENSE in this directory.

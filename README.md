@@ -1,12 +1,12 @@
 # opencode-toolkit
 
-Skills, agents, commands, MCP servers, and plugins for
-[OpenCode](https://opencode.ai) — personal curation by `@Candra261105`,
-complete with a permissioned installer contract so agents (OpenCode etc.)
-can install safely on visitor machines: read the plan → ask permission →
-backup → install → verify.
+A collection of skills, agents, commands, MCP server templates, and plugins for
+[OpenCode](https://opencode.ai), maintained by `@Candra261105`.
 
-## Repo contents
+Browse the catalog by task or search with **Ctrl+F**. Before installing anything,
+agents must show a plan, ask for permission, back up affected files, and verify the result.
+
+## Repository contents
 
 | Folder | Contents |
 |---|---|
@@ -22,7 +22,7 @@ backup → install → verify.
 Some upstream skills do not have licenses that permit copying — for those the
 repo only provides **links + metadata** (link-only). See [`docs/attribution.md`](docs/attribution.md).
 
-### Complete published contents
+### What’s included
 
 - **Custom skills (12):** clean-code, craft-studio, create-migration,
   media-toolkit, motion-video-studio, nothing-design, threejs-3d, web-search,
@@ -37,7 +37,7 @@ repo only provides **links + metadata** (link-only). See [`docs/attribution.md`]
 - **Held (79):** `frontend-design`, `motion-director`, `slack-gif-creator`
   (dependency advisory), and 76 local skills without folder licenses excluded
   until source/license is confirmed.
-- **Agents (54), commands (29), MCP historical template (18), plugin docs (7),
+- **Agents (54), commands (29), MCP server examples (18), plugin docs (7),
   and three local plugins.**
 - **On-demand mode:** [`plugins/demand-loader/README.md`](plugins/demand-loader/README.md)
   configures MCP and skill/agent catalogs per task. Other optional plugins are
@@ -51,17 +51,14 @@ repo only provides **links + metadata** (link-only). See [`docs/attribution.md`]
   covers Bob (skill only, engine not yet available), concise coding, and
   TradingView/Video Analyzer startup blockers. Skip those two MCP entries.
 - **Quality workflows:** [`docs/quality-workflows.md`](docs/quality-workflows.md)
-  covers three Toolbox, Bug Hunter, and Secure Build bundles. Toolbox/Bug
+  covers the Toolbox, Bug Hunter, and Secure Build bundles. Toolbox/Bug
   Hunter/AppSec backends and Superpowers skills referenced are not included.
-
-The public profile no longer displays the **GitHub Stats** section; contribution
-snake animation and other profile sections are retained.
 
 Skill content is copied as static files. Runtime dependencies are not installed.
 The Impeccable launcher may download the engine on first use; installing a skill
 is not permission to run the launcher or download it.
 
-Install backup intentionally rejects symlinks so copies do not keep pointing to
+The backup procedure rejects symlinks so copies do not keep pointing to
 content that may change. Craft refuses icon output identical to input, including
 hardlinks, even with `--force`. HTML/SVG rendering is for trusted content only,
 not a sandbox for malicious documents.
@@ -90,20 +87,20 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 
 | Item | Short description |
 |---|---|
-| `animate` | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what p… |
-| `applying-themes` | Use when a visual artifact needs a consistent color and type system applied — slide decks, reports, HTML pages, dashboards, PDFs, docs — or … |
+| `animate` | Plan and build an animation from timing and movement through final polish |
+| `applying-themes` | Apply a consistent color palette and typography to visual assets |
 | `baseline-ui` | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues |
 | `creating-algorithmic-art` | Use when creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration |
-| `design-anatomy` | Break a flat design image (banner, poster, thumbnail, social post, UI screenshot, LP section) into its anatomy — background, headline, sub c… |
+| `design-anatomy` | Break a flat design into layers, components, and layout rules |
 | `design-taste-frontend` | Anti-slop frontend skill for landing/company/product sites at figma.com/x.ai level: one visual system, real photos, hero entrance, and real browser checker |
 | `designing-canvas-art` | Use when creating beautiful visual art in .png and .pdf documents using design philosophy |
-| `designing-frontend-interfaces` | Use when building or restyling any web interface — landing pages, dashboards, marketing sites, web apps, React/Vue components, HTML/CSS layo… |
-| `designing-user-experience` | Use when designing how an interface behaves rather than how it looks — user flows, navigation and information architecture, forms and valida… |
-| `gsap-core` | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, pref… |
+| `designing-frontend-interfaces` | Build or restyle web pages and application interfaces |
+| `designing-user-experience` | Design navigation, interaction states, and feedback for user tasks |
+| `gsap-core` | Create tweens and timelines with the core GSAP API |
 | `hallmark` | Design skill for websites and new pages that look designed, not generated |
-| `impeccable` | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend inte… |
-| `nothing-design` | This skill should be used when the user explicitly says "Nothing style", "Nothing design", "/nothing-design", or directly asks to use/apply … |
-| `ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, a… |
+| `impeccable` | Critique and refine interface layouts, typography, and visual hierarchy |
+| `nothing-design` | Apply the Nothing design language when explicitly requested |
+| `ui-styling` | Build accessible interfaces with shadcn/ui components |
 | `ui-ux-pro-max` | UI/UX design intelligence for web, mobile, and desktop |
 | `zero-jank-scroll` | Designs, implements, audits, and repairs smooth, accessible, production-grade scroll-driven web interfaces |
 
@@ -111,9 +108,9 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 
 | Item | Short description |
 |---|---|
-| `building-accessible-interfaces` | Use when building or auditing any web UI for accessibility — keyboard navigation, screen readers, focus management, ARIA, color contrast, fo… |
+| `building-accessible-interfaces` | Check keyboard navigation, screen reader support, and other accessibility needs |
 | `building-web-artifacts` | Use when building elaborate, multi-component HTML artifacts using modern frontend technologies (React, Tailwind CSS, shadcn/ui) |
-| `node-red` | > |
+| `node-red` | Build and troubleshoot Node-RED automation flows |
 | `playwright-cli` | Automate browser interactions, test web pages and work with Playwright tests |
 | `playwright-trace` | Inspect Playwright trace files from the command line — list actions, view requests, console, errors, snapshots and screenshots |
 | `testing-webapps` | Use when testing local web applications using Playwright |
@@ -122,78 +119,78 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 
 | Item | Short description |
 |---|---|
-| `async-rust` | Write correct async Rust — runtime choice, Send and Sync bounds, cancellation safety, blocking work inside async contexts, and shared state … |
-| `idiomatic-rust` | Write Rust that reads like Rust — iterator pipelines over index loops, From/Into over ad-hoc converters, derives over hand-written impls, ne… |
+| `async-rust` | Choose an async runtime and manage task lifetimes and thread safety |
+| `idiomatic-rust` | Use Rust conventions for iterators, ownership, and API design |
 | `ownership-not-clone` | Use ownership and borrowing instead of reaching for clone, Rc, RefCell, or Arc<Mutex<_>> to silence the borrow checker |
-| `port-from-c` | Port C into Rust — recovering the ownership, lifetime, nullability, and length that C never recorded, mapping pointers to references and sli… |
-| `port-from-cpp` | Port C++ into Rust — RAII and smart pointers onto ownership, templates onto generics and traits, exceptions onto Result, the STL onto Rust c… |
-| `port-from-go` | Port Go into Rust — goroutines and channels onto tasks and async, interfaces onto traits, error values onto Result, and the value-semantics … |
-| `port-from-java` | Port Java into Rust — class hierarchies onto enums and composition, exceptions onto Result, collections and streams onto Rust equivalents, a… |
-| `port-from-python` | Port Python into Rust — construct mapping, the semantic traps (integer width, floor division, str versus bytes, exceptions to Result), and t… |
-| `port-from-typescript` | Port TypeScript or JavaScript into Rust — construct mapping against runtime semantics, the traps (every number is an f64, two kinds of absen… |
-| `port-to-rust` | Run a port into Rust without losing behaviour — define the parity contract, sequence the phases, migrate incrementally behind a stable bound… |
+| `port-from-c` | Translate C pointer and lifetime assumptions into Rust ownership rules |
+| `port-from-cpp` | Map C++ resource management and smart pointers to Rust types |
+| `port-from-go` | Translate Go channels and goroutines into Rust tasks and messaging |
+| `port-from-java` | Map Java class hierarchies to Rust enums and traits |
+| `port-from-python` | Port Python data structures and behavior to Rust |
+| `port-from-typescript` | Translate JavaScript and TypeScript constructs into Rust equivalents |
+| `port-to-rust` | Plan a Rust migration and check behavior against the original implementation |
 | `rust-api-design` | Design a Rust public API — trait design, generics versus dyn, sealed traits, what is exported, and which changes break semver |
-| `rust-architect` | Use when designing or architecting Rust applications, creating comprehensive project documentation, planning async/await patterns, defining … |
+| `rust-architect` | Design crate boundaries and application architecture for Rust projects |
 | `rust-best-practices` | Idiomatic Rust guide for writing, reviewing, refactoring, debugging, and explaining Rust code |
-| `rust-code-review` | Review Rust changes on two axes at once — standards (idioms, ownership, errors, API surface, unsafe) and spec (does the change do what was a… |
-| `rust-concurrency` | Pick the concurrency model from the workload shape — rayon for data parallelism, scoped threads for borrowed stack data, channels for handof… |
-| `rust-docs` | Doc comments as API contract — a one-line first sentence, module-level docs, Examples, Errors, Panics, Safety and Abort sections, doctests t… |
-| `rust-errors` | Design Rust error types and panic policy — Result over unwrap, thiserror for libraries, anyhow for binaries, context that survives the call … |
-| `rust-ffi` | Design an FFI boundary meant to last — a thin translation layer with the logic in core crates, no panic across the boundary, explicit owners… |
-| `rust-macros` | Write a macro only when a function, a trait, or a generic cannot do the job — then by-example before proc-macro, with hygiene, a `_private` … |
-| `rust-observability` | Logs are structured events with named fields, not formatted strings — tracing over log over println!, spans for async context, error chains … |
+| `rust-code-review` | Review Rust changes for correctness and adherence to project conventions |
+| `rust-concurrency` | Select a concurrency model for the workload |
+| `rust-docs` | Document public APIs with examples, errors, and safety requirements |
+| `rust-errors` | Design error types and decide when to return errors or panic |
+| `rust-ffi` | Define Rust interfaces for foreign code and clarify ownership across the boundary |
+| `rust-macros` | Decide when macros are useful and implement them in Rust |
+| `rust-observability` | Add structured events and diagnostic context to Rust applications |
 | `rust-performance` | Profile before optimizing, cut allocation out of hot paths, and treat LTO, codegen-units, PGO and target-cpu as the last five percent |
 | `rust-port` | Port C/C++/Python/Go/JS/TS to Rust idiomatically with proven tests |
 | `rust-review` | Review Rust code: idiom, API design, error handling, safety — prioritized report with rule + concrete fix |
-| `rust-serde` | Serde as the boundary where untrusted input becomes a domain type — rename_all, default, skip_serializing_if, flatten, the four enum represe… |
+| `rust-serde` | Validate input when converting serialized data into domain types |
 | `rust-skills-map` | The router for this skill set — which Rust skill covers which decision, how they relate, and which one to reach for from where you are |
-| `rust-supply-chain` | Audit a Rust dependency tree — advisories, licences, banned and duplicate crates, and unmaintained dependencies — and turn each finding into… |
-| `rust-testing` | Design Rust tests that catch real regressions — unit, integration, doc, property, snapshot, and golden tests, and differential tests that pr… |
-| `setup-rust-ci` | Write a GitHub Actions workflow for a Rust repo — format, clippy at the configured level, tests, and an MSRV job, derived from the posture t… |
+| `rust-supply-chain` | Review dependency advisories, licenses, and supply chain risks |
+| `rust-testing` | Choose unit and integration tests to catch Rust regressions |
+| `setup-rust-ci` | Set up GitHub Actions checks for Rust repositories |
 | `setup-rust-pre-commit` | Set up fast pre-commit hooks for a Rust repo — format and lint the staged changes only, with CI left as the real gate |
-| `setup-rust-skills` | Configure a Rust repo for this skill set — lint and format configuration, and a recorded project posture (edition, MSRV, async runtime, no_s… |
-| `type-driven-design` | Make illegal states unrepresentable — enums instead of boolean and string flags, newtypes instead of bare primitives, parsed types instead o… |
-| `unsafe-rust` | Justify, document, and verify unsafe Rust — safety invariants on every unsafe block, sound safe wrappers, undefined behaviour hazards, and v… |
-| `unsafe-rust-review` | Write and review unsafe Rust `# Safety` documentation and safety comments (e.g., `// safety:` or `/// safety:` in any capitalization) as pro… |
+| `setup-rust-skills` | Configure project lints and defaults for the Rust skill collection |
+| `type-driven-design` | Use types and enums to rule out invalid states |
+| `unsafe-rust` | State safety invariants and verify unsafe Rust code |
+| `unsafe-rust-review` | Review unsafe Rust contracts and their `# Safety` documentation |
 
 #### 🧪 Quality, Debugging & Security
 
 | Item | Short description |
 |---|---|
-| `bug-hunter` | Use when hunting bugs, investigating crashes, regressions, wrong results, intermittent failures, failing tests, or repairing defects in a lo… |
+| `bug-hunter` | Investigate crashes, regressions, and unexpected behavior |
 | `clean-code` | Use when writing, refactoring, or reviewing code where the priority is short, readable, human-memorable code with optimal behavior |
-| `investigating-performance` | Use when something is too slow, uses too much memory or CPU, degrades under load, or times out — and before making any change intended to sp… |
-| `reviewing-interface-quality` | Use when asked to review, critique, audit, or improve an existing user interface — "review this UI", "why does this look generic", "make thi… |
-| `reviewing-security` | Use when reviewing code for security before merging or shipping, and when a change touches untrusted input, authentication, authorization, s… |
-| `secure-build` | Use when building or modifying web applications, APIs, services, software with database access, authentication or authorization logic, file … |
+| `investigating-performance` | Measure bottlenecks and investigate excessive resource use |
+| `reviewing-interface-quality` | Audit interface usability, consistency, and visual quality |
+| `reviewing-security` | Review code for security risks before merging |
+| `secure-build` | Check security controls when changing applications and services |
 
 #### 🤖 AI, Agent, Skill & MCP
 
 | Item | Short description |
 |---|---|
-| `building-finetuning-datasets` | Use when preparing to fine-tune, post-train, distill, or LoRA/QLoRA-tune an LLM, when generating synthetic or instruction training data, bui… |
+| `building-finetuning-datasets` | Prepare and review training examples for model fine-tuning |
 | `building-mcp-servers` | Use when building MCP (Model Context Protocol) servers to enable LLMs to interact with external services through well-designed tools |
-| `claude-api` | /- |
+| `claude-api` | Work with the Claude API and Anthropic SDKs |
 | `find-skills` | Helps users discover and install agent skills |
 | `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance |
-| `toolbox-first` | Use when a task involves mechanical conversion, CSV/JSON processing, arithmetic, OCR, sprite sheets, simple assets, audio/video editing, rep… |
+| `toolbox-first` | Use local tools for repetitive conversions and data processing |
 
 #### 📄 Documents, Data & Media
 
 | Item | Short description |
 |---|---|
-| `craft-studio` | Use when the user asks for local creative or office artifacts without installing the Craft apps — image edits and icon sets, layered ORA, po… |
+| `craft-studio` | Create local visual assets, office documents, and other creative files |
 | `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files) |
-| `media-toolkit` | Use when working with images, PDFs, audio, or video — generating images, converting or resizing pictures, OCR, extracting PDF text/tables, t… |
+| `media-toolkit` | Convert and edit images, documents, audio, and video |
 | `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both |
-| `processing-pdf` | > |
+| `processing-pdf` | Extract text and tables from PDFs and manipulate PDF pages |
 | `xlsx` | Use this skill any time a spreadsheet file is the primary input or output |
 
 #### 🎬 3D, Motion & Video
 
 | Item | Short description |
 |---|---|
-| `amv-gmv-editor` | Use when the user wants an AMV, GMV, or beat-synced music video edit; cutting video clips or images to the rhythm/beats of a song they provi… |
+| `amv-gmv-editor` | Plan and edit beat-synchronized anime and game music videos |
 | `bob` | Model 3D parts and scenes with Bob, a headless modeler and path tracer |
 | `cinetic` | Direct, animate, score and review films using the Cinetic Remotion kit (`kit/`, React/Node 22+) |
 | `cinetic-studio` | Create, score and deliver launch ads, motion graphics, kinetic typography, and VFX locally (Python + FFmpeg) |
@@ -207,16 +204,16 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | `openmotion-recreate` | Recreate a reference video as an editable OpenMotion project while preserving or swapping content and brand assets |
 | `openmotion-template-to-video` | Browse, compare, recommend, and adapt OpenMotion catalog templates or supplied project folders/ZIPs |
 | `openmotion-video-to-template` | Rebuild a reference video into a reusable editable OpenMotion template with source, assets, preview, and guide |
-| `threejs-3d` | Use when building or debugging 3D graphics on the web with Three.js or React Three Fiber — scenes, cameras, lighting, materials, GLTF models… |
+| `threejs-3d` | Build and debug interactive 3D scenes for the web |
 
 #### ✍️ Writing & Communication
 
 | Item | Short description |
 |---|---|
 | `coauthoring-docs` | Use when co-authoring documentation with users through a structured workflow |
-| `humanize-writing` | / |
+| `humanize-writing` | Revise prose for clarity, natural phrasing, and a consistent voice |
 | `internal-comms` | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use |
-| `writing-release-notes` | Use when preparing anything that announces a release to the people who consume it — CHANGELOG entries, GitHub release descriptions, version … |
+| `writing-release-notes` | Explain release changes and their impact on users |
 
 #### 🔍 Research & Search
 
@@ -228,14 +225,14 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 
 | Item | Short description |
 |---|---|
-| `esphome` | > |
+| `esphome` | Configure ESPHome devices and troubleshoot firmware projects |
 
 #### 🛠️ Workflow & Migration
 
 | Item | Short description |
 |---|---|
-| `create-migration` | Use when the user explicitly asks to create a database migration, add or change a column, or prepare a reversible schema change in an existi… |
-| `evolving-apis-and-schemas` | Use when changing anything other systems or stored data already depend on — editing a .proto file, writing a database migration, adding or d… |
+| `create-migration` | Prepare reversible changes to an existing database schema |
+| `evolving-apis-and-schemas` | Evolve APIs and data schemas while preserving compatibility |
 
 #### 🔗 Link-only skills (6 — links only, not copied)
 
@@ -258,7 +255,7 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | `business-analyst` | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights |
 | `data-scientist` | Expert data scientist for advanced analytics, machine learning, and statistical modeling |
 | `deep-research` | Searches the web and performs bounded deep research with primary-source citations, quota fallbacks, and compact evidence |
-| `research-analyst` | Use this agent when you need comprehensive research across multiple sources with synthesis of findings into actionable insights, trend ident… |
+| `research-analyst` | Compare sources and synthesize research findings |
 | `source-checker` | Checks citations, conflicting claims, benchmark methodology, and unsupported conclusions in an existing answer |
 
 #### 🛡️ Review, Audit & Security
@@ -277,24 +274,24 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | Item | Short description |
 |---|---|
 | `ai-engineer` | Build production-ready LLM applications, advanced RAG systems, and intelligent agents |
-| `arm-cortex-expert` | Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, S… |
+| `arm-cortex-expert` | Develop firmware for ARM Cortex-M microcontrollers |
 | `bug-fixer` | Reproduces and repairs a requested local bug with a failing regression test, minimal source change and verified tests |
-| `cloud-architect` | Expert cloud architect specializing in AWS/Azure/GCP/OCI multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps co… |
+| `cloud-architect` | Plan cloud infrastructure across AWS, Azure, and Google Cloud |
 | `code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving behavior |
 | `data-engineer` | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures |
 | `debugger` | Debugging specialist that reproduces bugs and isolates root causes |
 | `deployment-engineer` | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation |
 | `ea-builder` | MQL5 EA builder that mirrors Python sims and enforces risk guards |
-| `frontend-developer` | Use when building complete frontend applications across React, Vue, and Angular frameworks requiring multi-framework expertise and full-stac… |
+| `frontend-developer` | Build frontend applications and integrate interface components |
 | `fullstack-builder` | Fullstack feature builder that implements planned changes across frontend, backend, and database |
 | `game-developer` | Game developer for Godot, Unity, and small 3D prototypes: gameplay systems, performance, and asset handoff |
 | `iot-engineer` | IoT and embedded engineer for ESP32/ESP8266/STM32/RP2040, ESPHome, Home Assistant, MQTT, sensors, and safe firmware |
 | `lean-coder` | Writes and summarizes code with small, clear, and tested changes without over-abstraction |
-| `mcp-developer` | Use this agent when you need to build, debug, or optimize Model Context Protocol (MCP) servers and clients that connect AI systems to extern… |
+| `mcp-developer` | Build and troubleshoot MCP servers and tools |
 | `ml-engineer` | Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks |
 | `mobile-developer` | Develop React Native, Flutter, or native mobile apps with modern architecture patterns |
 | `planner` | Planning specialist that turns vague requests into reviewable implementation plans |
-| `powershell-5.1-expert` | Use when automating Windows infrastructure tasks requiring PowerShell 5.1 scripts with RSAT modules for Active Directory, DNS, DHCP, GPO man… |
+| `powershell-5.1-expert` | Automate Windows administration with PowerShell 5.1 |
 | `small-model-build` | Handles coding with small-context or small models using narrow tasks, targeted reads, short readable code, and explicit tests |
 | `tester` | Test engineer writing unit, integration, and Playwright e2e tests |
 | `unity-developer` | Build Unity games with optimized C# scripts, efficient rendering, and proper asset management |
@@ -303,7 +300,7 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 
 | Item | Short description |
 |---|---|
-| `fintech-engineer` | Use when building payment systems, financial integrations, or compliance-heavy financial applications that require secure transaction proces… |
+| `fintech-engineer` | Develop payment systems and financial integrations |
 | `quant-analyst` | Quant researcher for XAUUSD strategies |
 | `risk-manager` | Monitor portfolio risk, R-multiples, and position limits |
 | `trading-analyst` | Analyzes markets, builds and reviews trading strategies, and works with TradingView, Yahoo Finance, and CCXT data |
@@ -313,12 +310,12 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | Item | Short description |
 |---|---|
 | `3d-artist` | 3D artist for Blender and Three.js: modeling, materials, lighting, rigging, animation, render, and engine export |
-| `frontend-craft-lead` | Router for frontend craft tasks: design anatomy from an image, scroll-driven and parallax interfaces, animation building and audit, anti-AI-… |
-| `frontend-designer` | Designs and builds distinctive 2D web interfaces — landing pages, dashboards, forms, and components — with strong hierarchy, typography, col… |
-| `media-producer` | Produces and edits images, PDFs, audio, and video — image generation, OCR, PDF extraction, text-to-speech, audio cleanup, video analysis, tr… |
+| `frontend-craft-lead` | Select the right design and implementation workflow for a frontend task |
+| `frontend-designer` | Design and build distinctive two-dimensional web interfaces |
+| `media-producer` | Create and edit images, PDFs, audio, and video |
 | `motion-video-director` | Motion & video director/router for local films, Remotion web video, OpenMotion workflows, kinetic typography, and verified video delivery |
 | `performance-engineer` | Expert performance engineer specializing in modern observability, application optimization, and scalable system performance |
-| `threejs-3d` | Builds and debugs 3D web experiences with Three.js and React Three Fiber — scenes, models, materials, lighting, animation, instancing, and p… |
+| `threejs-3d` | Implement and debug Three.js and React-based 3D experiences |
 | `ui-designer` | Expert UI designer specializing in component creation, layout systems, and visual design implementation |
 
 #### 📝 Documents, Law & SEO
@@ -328,8 +325,8 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | `docs-architect` | Creates comprehensive technical documentation from existing codebases |
 | `document-specialist` | Document specialist for Word, PDF, PowerPoint, Excel, and polished reports with tables, charts, and citations |
 | `humanizer` | Humanizer agent polishing prose and code to sound naturally human |
-| `legal-advisor` | Use this agent when you need to draft contracts, review compliance requirements, develop IP protection strategies, or assess legal risks for… |
-| `seo-specialist` | Use this agent when you need comprehensive SEO optimization encompassing technical audits, keyword strategy, content optimization, and searc… |
+| `legal-advisor` | Draft contracts and review legal documents |
+| `seo-specialist` | Audit search visibility and recommend SEO improvements |
 | `technical-writer` | Writes and edits documentation, READMEs, guides, release notes, and UI copy that sound human and are easy to scan |
 | `mermaid-expert` | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures |
 
@@ -348,7 +345,7 @@ Slash commands typed into OpenCode, e.g. `/cari-skill <goal>`.
 
 | Item | Short description |
 |---|---|
-| `cari-skill` | /cari-skill — Find skills that match user goals, check locally first before auto-installing results |
+| `cari-skill` | /cari-skill — Check local skills first, then suggest matches for the requested task |
 | `check-sources` | /check-sources — Verify claims and citation matches without repeating all research |
 | `deep-search` | /deep-search — Bounded deep research with source comparison and conflict checking |
 | `web-search` | /web-search — Concise web search with primary sources and fallback without paid API key |
@@ -400,7 +397,7 @@ Slash commands typed into OpenCode, e.g. `/cari-skill <goal>`.
 
 ### 🔌 MCP servers (18)
 
-Sanitization template at `mcp/opencode.mcp.example.json`; backends and credentials are not installed. Install per server as needed.
+Sanitized template: `mcp/opencode.mcp.example.json`; backends and credentials are not installed. Install per server as needed.
 
 #### 🔍 Research & Web
 
@@ -409,7 +406,7 @@ Sanitization template at `mcp/opencode.mcp.example.json`; backends and credentia
 | `arxiv` | arXiv paper search |
 | `exa` | Semantic web search and internet research |
 | `fetch` | Retrieves page/URL content as text |
-| `huggingface` | Models/datasets Spaces on Hugging Face Hub |
+| `huggingface` | Find models, datasets, and Spaces on Hugging Face Hub |
 | `scholar` | Scholarly literature search |
 
 #### 📚 Documentation & Code
@@ -453,7 +450,7 @@ Sanitization template at `mcp/opencode.mcp.example.json`; backends and credentia
 |---|---|
 | `demand-loader` | Local plugin: optional MCP cold-start + on-demand skill/agent catalog |
 | `lean-code-local` | Local plugin: conditional concise coding hints, without changing messages/models |
-| `motion-tools-local` | Local plugin: motion_preflight read tool and video_qa QA without dependencies |
+| `motion-tools-local` | Check local video tools with `motion_preflight` and inspect video files with `video_qa` |
 
 #### Third-party plugins (example configuration only)
 
@@ -463,7 +460,7 @@ Sanitization template at `mcp/opencode.mcp.example.json`; backends and credentia
 | `opencode-dir-tree-tui` | Directory tree view in TUI |
 | `opencode-gemini-auth` | Gemini provider authentication for OpenCode |
 | `opencode-models-discovery` | Discovers models available from provider |
-| `opencode-skills-tui` | Browser/installer skill via TUI |
+| `opencode-skills-tui` | Browse and install skills from the terminal interface |
 | `opencode-snip` | Trims context/output so sessions save tokens |
 | `superpowers` | Workflow framework: brainstorming, plan, TDD, review, subagent |
 

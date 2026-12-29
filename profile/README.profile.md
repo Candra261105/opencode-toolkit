@@ -16,20 +16,19 @@
 
 </div>
 
-Saya membangun **alur kerja AI agent lokal** di Linux — skills, sub-agents,
-commands, dan MCP untuk OpenCode — sekaligus aplikasi Rust, Dart/Flutter,
-dan web. Profil ini sekaligus **portofolio kerja**, **ruang kontribusi
-komunitas**, dan **arsip terbuka** pekerjaan saya.
+I build **local AI agent workflows** on Linux. My OpenCode projects combine
+skills, agents, commands, and MCP servers. I also build desktop tools in Rust,
+mobile apps in Dart and Flutter, and web applications.
 
 ```yaml
 focus:
   - opencode-ai-agents   # skills · agents · commands · mcp
   - rust-desktop-auto    # linux x11 · stockfish uci worker
-  - dart-flutter-and-web # aplikasi mobile & web
+  - dart-flutter-and-web # mobile & web applications
 building_in_public:
-  - opencode-toolkit     # toolkit + installer berizin untuk agent
+  - opencode-toolkit     # toolkit + permissioned installer for agents
   - KopiVision_ID
-contact: buka issue / pull request di repo terkait
+contact: open issue / pull request in related repo
 ```
 
 ## Tech stack
@@ -38,33 +37,31 @@ contact: buka issue / pull request di repo terkait
   <img src="https://skillicons.dev/icons?i=rust,dart,flutter,laravel,php,python,mysql,linux,git,github&theme=dark" alt="Rust, Dart, Flutter, Laravel, PHP, Python, MySQL, Linux, Git, GitHub" />
 </div>
 
-## Proyek unggulan
+## Featured projects
 
-| Repo | Ringkasan |
+| Repo | Summary |
 |---|---|
-| [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | Skills, agents, commands, MCP & plugins OpenCode + installer berizin untuk agent |
-| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Klasifikasi kematangan buah kopi dari foto: segmentasi YOLO26n-seg + analisis warna RGB/HSV/CIELAB |
+| [**opencode-toolkit**](https://github.com/Candra261105/opencode-toolkit) | OpenCode skills, agents, commands, MCP servers, and plugins with installation instructions that require user approval. |
+| [**KopiVision_ID**](https://github.com/Candra261105/KopiVision_ID) | Classifies coffee cherry ripeness from photos using YOLO26n-seg and RGB, HSV, and CIELAB color analysis. |
 
-## Toolkit OpenCode
+## OpenCode Toolkit
 
 [![Stars](https://img.shields.io/github/stars/Candra261105/opencode-toolkit?style=flat-square)](https://github.com/Candra261105/opencode-toolkit/stargazers)
 [![License: MIT](https://img.shields.io/github/license/Candra261105/opencode-toolkit?style=flat-square)](https://github.com/Candra261105/opencode-toolkit/blob/main/LICENSE)
 
-Skills terkurasi (karya sendiri + pihak ketiga **berlisensi dengan atribusi
-penuh**), agents, commands, MCP servers, dan dokumentasi plugins —
-dirancang agar agent AI memasangnya hanya dengan izin Anda, didahului
-backup, tanpa menimpa konfigurasi Anda sembarangan.
-Detail dan cara pakai: [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit).
+The toolkit combines my own skills with licensed third-party contributions and credits their authors. The installation guide asks agents to show you the proposed changes, get your approval, and back up your configuration before installing anything.
+
+Browse the catalog and installation guide: [`opencode-toolkit`](https://github.com/Candra261105/opencode-toolkit).
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Candra261105/Candra261105/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Animasi ular kontribusi GitHub" src="https://raw.githubusercontent.com/Candra261105/Candra261105/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Candra261105/Candra261105/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
 ---
 
 <div align="center">
-  <sub>Diperbarui berkelanjutan seiring proyek baru terbit · Cara menghubungi saya: GitHub issues / pull request di repo terkait</sub>
+  <sub>To get in touch, open an issue or pull request in the relevant repository.</sub>
 </div>
