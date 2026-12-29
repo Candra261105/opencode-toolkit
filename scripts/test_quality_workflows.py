@@ -191,10 +191,10 @@ class QualityWorkflowTests(unittest.TestCase):
         )
 
         readme = (ROOT / "README.md").read_text()
-        self.assertIn("`skills/custom/` | 12 local skills", readme)
-        self.assertIn("**Custom skills (12):**", readme)
+        self.assertIn("`skills/custom/` | 12 skills lokal", readme)
+        self.assertIn("**Skills custom (12):**", readme)
         self.assertIn(
-            "**Agents (54), commands (29), MCP historical template (18), plugin docs (7),",
+            "**Agents (54), commands (29), MCP template historis (18), plugin docs (7),",
             readme,
         )
         self.assertIn("[`docs/quality-workflows.md`](docs/quality-workflows.md)", readme)
