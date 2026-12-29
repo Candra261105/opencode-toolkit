@@ -116,9 +116,9 @@ class BacklogPackageTests(unittest.TestCase):
         self.assertEqual(sum(i.get("kind") == "agent" for i in published), 54)
         self.assertEqual(sum(i.get("kind") == "command" for i in published), 29)
         readme = (ROOT / "README.md").read_text()
-        self.assertIn("`skills/custom/` | 12 skills lokal", readme)
-        self.assertIn("84 skills pihak ketiga", readme)
-        self.assertIn("**Agents (54), commands (29), MCP template historis (18), plugin docs (7),", readme)
+        self.assertIn("`skills/custom/` | 12 local skills", readme)
+        self.assertIn("84 complete third-party skills", readme)
+        self.assertIn("**Agents (54), commands (29), MCP historical template (18), plugin docs (7),", readme)
 
     def test_readonly_agents_carry_deny_by_default_permissions(self):
         from test_quality_workflows import configured_effect
