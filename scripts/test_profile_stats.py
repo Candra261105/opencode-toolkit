@@ -18,8 +18,8 @@ class ProfileStatsTests(unittest.TestCase):
     def test_profile_source_keeps_other_sections(self):
         profile = (ROOT / "profile/README.profile.md").read_text()
         self.assertIn("github-contribution-grid-snake", profile)
-        self.assertIn("## Toolkit OpenCode", profile)
-        self.assertIn("## Proyek unggulan", profile)
+        self.assertIn("## OpenCode Toolkit", profile)
+        self.assertIn("## Featured projects", profile)
 
 
 if __name__ == "__main__":

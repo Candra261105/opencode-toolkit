@@ -168,6 +168,22 @@ Original local additions in this batch, under the repo MIT license (root
 - `demand-loader` profile `motion` (no default MCPs) and tests updated for the
   new profile. See [`docs/motion-video.md`](motion-video.md).
 
+## Workflow additions · 31 December 2026
+
+Each third-party folder below includes `SOURCE.md` and an MIT license.
+
+| Source | Material included | Copyright |
+|---|---|---|
+| [100x Engineer Skill 0.2.1](https://github.com/DeadInternetStudios/100x-engineer-skill) | 14 short OpenCode adaptations. The CLI and full upstream guides are separate. | 2026 Dead Internet Studios |
+| [Replica v1.0](https://github.com/Jakeschincariol/replica-skill/tree/77c9436fb3d18c3d58169efb8caf4fe906b0dc51) | 11 stages with OpenCode path adaptations, scripts, and templates | 2026 Jake Schincariol |
+| [Virality Skills 0.11.0](https://github.com/Intelfy-Co/virality-skills/tree/f09fc8dac6b3ca985ecca975799b6f24b4bca9d3) | `roblox-animations`, `roblox-thumbnails`, `roblox-gameplay`, and `intelfy-vfx`, with local entry guides | 2026 Intelfy |
+
+The MIT license for the Virality tools does not grant rights to third-party assets.
+The local `replica-orchestrator`, `virality-studio`, and `smc-price-action`
+packages and command adapters use the repository license. For SMC terminology:
+Source: LuxAlgo Library — https://www.luxalgo.com/library/indicator/smart-money-concepts-smc/
+The price action implementation contains no LuxAlgo Pine Script.
+
 ## Original to this repo (MIT, root LICENSE)
 
 Tambahan 2026-12-21: `plugins/demand-loader/`, termasuk pemilih profil,
@@ -187,8 +203,8 @@ LICENSE asli disertakan. Hanya skill, bukan engine atau compiler.
 adalah tambahan lokal orisinal di bawah MIT root. Tes plugin hanya disesuaikan
 path import-nya untuk layout repo; tidak ada cache pihak ketiga disalin.
 
-- `skills/custom/` (12), `skills/third-party/` (84 copied skills plus 6
-  link-only entries), `agents/` (54), `commands/` (29), scripts, plugins, and docs.
+- `skills/custom/` (15), `skills/third-party/` (113 copied skills plus 6
+  link-only entries), `agents/` (54), `commands/` (62), scripts, plugins, and docs.
 - The published `create-migration` guide was repaired to focus only on
   migrations, follow the target project's existing conventions and checks,
   and avoid references to missing scripts or unrelated example skills.

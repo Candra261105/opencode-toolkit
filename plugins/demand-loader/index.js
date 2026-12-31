@@ -1,12 +1,14 @@
 import { profiles, chooseProfiles, capabilities } from "./profiles.js";
 import { createState } from "./state.js";
+import { buildIndex, rankSkills } from "./skill-router.js";
 
 const coreAgents = ["build", "plan", "general", "explore", "compaction", "title", "summary"];
 const optionalTools = new Set(["subagent", "websearch", "generate_image", "generate_video"]);
 const hint = "[demand-loader] Mulai ringan. Gunakan demand action:catalog query untuk mencari skill/agent/MCP " +
   "mengaktifkan profil sesuai tugas, status, atau melepasnya. Izin existing tetap " +
   "berlaku. Pending/failed bukan berhasil. Gunakan hold:true untuk stream/job " +
-  "server di luar giliran, lalu release setelah selesai. Plugin opsional yang " +
+  "server di luar giliran, lalu release setelah selesai. Skill terkait prompt dipilih " +
+  "otomatis dari metadata; gunakan demand action:route query untuk kandidat tambahan. Plugin opsional yang " +
   "dimatikan dipulihkan lewat konfigurasi, bukan demand. Skill bukan bukti engine siap.";
 
 export default {
@@ -23,6 +25,12 @@ export default {
     managed.delete("tradingview");
     managed.delete("video-analyzer");
     const originalSkills = new Map();
+    const autoSkillsMax = ctx.options?.autoSkillsMax ?? 6;
+    if (!Number.isInteger(autoSkillsMax) || autoSkillsMax < 0 || autoSkillsMax > 12) {
+      throw new Error("autoSkillsMax must be between 0 and 12");
+    }
+    let skillIndex = buildIndex([]);
+    let indexSignature = "";
     const originalAgents = new Map();
     const catalog = new Map();
     const state = createState({ idleMs, resolve });
@@ -65,7 +73,7 @@ export default {
     function remember(kind, item) {
       const prefix = kind === "skills" ? "skill" : "agent";
       catalog.set(`${prefix}/${item.id}`, {
-        kind, id: item.id, description: (item.description ?? "").slice(0, 240),
+        kind, id: item.id, description: (item.description ?? "").slice(0, 4096),
       });
     }
 
@@ -108,6 +116,7 @@ export default {
           state: server.status?.type ?? server.status?.status ?? "unknown",
         })),
         idleMs,
+        routing: { indexedSkills: skillIndex.docs.length, maxAutoSkills: autoSkillsMax, matcher: "local metadata ID/EN" },
         limits: ["Optional plugins need config restore", "Visibility is not permission enforcement"],
       };
     }
@@ -132,7 +141,7 @@ export default {
           input: {
             type: "object",
             properties: {
-              action: { type: "string", enum: ["status", "catalog", "activate", "release", "all"] },
+              action: { type: "string", enum: ["status", "catalog", "route", "activate", "release", "all"] },
               profiles: { type: "array", items: { type: "string", minLength: 1, maxLength: 200 }, maxItems: 32 },
               query: { type: "string", maxLength: 200 },
               hold: { type: "boolean" },
@@ -142,12 +151,23 @@ export default {
           },
           async execute(input, context) {
             await serial(ensureCatalogs);
+            if (input.action === "route") {
+              const matches = rankSkills(skillIndex, input.query ?? "", {
+                limit: 12, minScore: 1, relative: 0,
+              });
+              return { content: JSON.stringify({
+                indexed: skillIndex.docs.length, matches,
+                note: "Kandidat metadata saja; belum dimuat/dijalankan. Pilih skill/<id> via activate bila relevan.",
+              }) };
+            }
             if (input.action === "catalog") {
               const query = String(input.query ?? "").slice(0, 200).toLowerCase();
               const matches = [...catalog].filter(([id, item]) =>
                 `${id} ${item.description ?? ""}`.toLowerCase().includes(query),
               ).slice(0, 20).map(([id, item]) => ({ id, description: item.description }));
-              return { content: JSON.stringify({ profiles, matches, total: catalog.size }) };
+              return { content: JSON.stringify({ profiles, matches: matches.map(item => ({
+                ...item, description: item.description.slice(0, 240),
+              })), total: catalog.size }) };
             }
             if (input.action === "status") return { content: JSON.stringify(await status(context.sessionID)) };
             if (!["activate", "release", "all"].includes(input.action)) throw new Error("Unknown action");
@@ -216,12 +236,20 @@ export default {
       }));
       filterSkills = editor => {
         const wanted = new Set(desired().skills);
-        for (const skill of editor.list()) {
+        const current = editor.list();
+        for (const skill of current) {
           remember("skills", skill);
           if (!originalSkills.has(skill.id)) originalSkills.set(skill.id, skill.autoinvoke !== false);
           editor.update(skill.id, draft => {
             draft.autoinvoke = originalSkills.get(skill.id) && wanted.has(skill.id);
           });
+        }
+        const metadata = current.filter(item => originalSkills.get(item.id) !== false)
+          .map(item => ({ kind: "skills", id: item.id, description: item.description ?? "" }));
+        const nextSignature = JSON.stringify(metadata);
+        if (indexSignature !== nextSignature) {
+          skillIndex = buildIndex(metadata);
+          indexSignature = nextSignature;
         }
       };
       filterAgents = editor => {
@@ -233,7 +261,12 @@ export default {
         }
       };
       registrations.push(await ctx.session.hook("prompt", async event => {
-        const names = chooseProfiles(event.prompt.text);
+        await serial(ensureCatalogs);
+        const selected = autoSkillsMax ? rankSkills(skillIndex, event.prompt.text, { limit: autoSkillsMax }) : [];
+        const names = [...new Set([
+          ...chooseProfiles(event.prompt.text),
+          ...selected.map(item => `skill/${item.id}`),
+        ])];
         if (names.length) {
           await ctx.permission.assert({
             sessionID: event.sessionID, action: "demand.activate", resources: names,
@@ -261,6 +294,13 @@ export default {
         }
         if (!event.system.some(part => part.type === "text" && part.text === hint)) {
           event.system.push({ type: "text", text: hint });
+        }
+        const picked = state.view(event.sessionID).profiles.filter(name => name.startsWith("skill/"));
+        if (picked.length) {
+          event.system.push({ type: "text", text:
+            "[auto-skill-router] Skill kandidat aktif: " + picked.slice(0, 12).join(", ") +
+            ". Muat petunjuk hanya yang relevan dan diizinkan instruksi aktif. Jangan jalankan semua " +
+            "hanya karena terpilih. Pertahankan workflow proyek; izin dan larangan sistem tetap berlaku." });
         }
       })));
 

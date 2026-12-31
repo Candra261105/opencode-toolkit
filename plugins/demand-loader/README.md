@@ -12,6 +12,22 @@ This OpenCode V2 plugin starts optional MCP servers only when a task needs them.
 - Child sessions started without a normal prompt inherit active selections conservatively. Conversation history stays intact.
 - Core permissions and local recovery tools remain available. Optional tools are filtered for the current request.
 
+## Automatic skill selection
+
+The plugin ranks registered skill IDs and descriptions in memory. It recognizes
+common English and Indonesian terms. The matcher does not send prompts to a
+remote service or read skill bodies. Skills with `autoinvoke: false` stay out
+of the automatic index.
+
+By default, the plugin suggests up to six additional skills per prompt.
+Set `autoSkillsMax` to an integer from 0 to 12. Zero disables these suggestions
+while leaving profile matching and manual selections available.
+
+Use `action: "route"` with a short `query` to inspect up to 12 ranked candidates
+without activating them. `action: "status"` reports the index size and limit.
+An activation still requires `demand.activate` permission. Selecting a skill
+does not install any of its external tools.
+
 ## Manual controls
 
 ```text

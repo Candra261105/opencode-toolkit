@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""NAAG asset helpers: read-only API/local downloads; no upload or publication."""
+import argparse
+import ast
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+HOME = Path.home()
+ROOT = HOME / ".config/opencode/skills"
+REPO = HOME / ".local/share/virality-skills"
+SCRIPTS = {
+    "animations": ROOT / "roblox-animations/scripts/animations.py",
+    "vfx": ROOT / "intelfy-vfx/scripts/vfx.py",
+}
+PRIVACY = {
+    "NAAG_ANIMATION_SEARCH_CONTEXT": "0",
+    "INTELFY_VFX_SEARCH_CONTEXT": "0",
+    "INTELFY_UI_SEARCH_CONTEXT": "0",
+}
+
+
+def doctor():
+    checks = {}
+    for name in ["roblox-animations", "intelfy-vfx", "roblox-thumbnails",
+                 "roblox-gameplay", "virality-studio"]:
+        p = ROOT / name / "SKILL.md"
+        text = p.read_text() if p.is_file() else ""
+        checks["skill:" + name] = text.startswith("---\nname: " + name + "\n")
+    count = 0
+    for name in ["roblox-animations", "intelfy-vfx", "roblox-thumbnails", "roblox-gameplay"]:
+        for original in (REPO / "skills" / name / "scripts").glob("*"):
+            if not original.is_file():
+                continue
+            installed = ROOT / name / "scripts" / original.name
+            match = installed.is_file() and (
+                hashlib.sha256(original.read_bytes()).digest()
+                == hashlib.sha256(installed.read_bytes()).digest()
+            )
+            checks["script:" + name + "/" + original.name] = match
+            if match:
+                count += 1
+            if original.suffix == ".py" and installed.is_file():
+                try:
+                    ast.parse(installed.read_text())
+                except (SyntaxError, UnicodeError):
+                    checks["syntax:" + str(installed)] = False
+        checks["source_scripts:" + name] = (REPO / "skills" / name / "scripts").is_dir()
+    for name in ["virality", "naag-animations", "naag-vfx"]:
+        p = HOME / ".config/opencode/commands" / (name + ".md")
+        text = p.read_text() if p.is_file() else ""
+        checks["command:" + name] = text.startswith("---\ndescription: ") and "$ARGUMENTS" in text
+    return {
+        "ok": all(checks.values()), "checks": checks,
+        "upstream_scripts_verified": count,
+        "ui_packs": "not installed: unavailable upstream",
+        "privacy": PRIVACY,
+        "studio_playtest": "not verified",
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("tool", choices=["doctor", "animations", "vfx"])
+    parser.add_argument("args", nargs=argparse.REMAINDER)
+    args = parser.parse_args()
+    if args.tool == "doctor":
+        if args.args:
+            parser.error("doctor tidak menerima argumen tambahan")
+        result = doctor()
+        print(json.dumps(result, indent=2))
+        return 0 if result["ok"] else 1
+    command = args.args or ["--help"]
+    if command[0] not in ["--help", "-h", "search", "info", "facets", "fetch"]:
+        parser.error("Hanya search, info, facets dan fetch; upload/install tidak disediakan.")
+    if command[0] == "search":
+        # Small bounded discovery, still accepts all upstream rig/style filters.
+        if "--limit" not in command and not any(x.startswith("--limit=") for x in command):
+            command += ["--limit", "3"]
+        for i, item in enumerate(command):
+            if item == "--limit" or item.startswith("--limit="):
+                try:
+                    value = int(command[i + 1] if item == "--limit" else item.split("=", 1)[1])
+                except (ValueError, IndexError):
+                    parser.error("--limit perlu angka 1 sampai 5")
+                if not 1 <= value <= 5:
+                    parser.error("--limit dibatasi 1 sampai 5")
+    try:
+        return subprocess.run(
+            [sys.executable, str(SCRIPTS[args.tool]), *command],
+            env={**os.environ, **PRIVACY}, timeout=180,
+        ).returncode
+    except subprocess.TimeoutExpired:
+        print("Timeout; cek cache sebelum mengulang. Jangan retry agresif.", file=sys.stderr)
+        return 124
+    except OSError as error:
+        print(str(error), file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

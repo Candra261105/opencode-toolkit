@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { setImmediate as nextTurn } from "node:timers/promises";
 import plugin from "../index.js";
 
-async function harness({ failReload = false, deny = false } = {}) {
+async function harness({ failReload = false, deny = false, skillRows = [], autoSkillsMax } = {}) {
   const hooks = {};
   const definitions = new Map();
   const commands = new Map();
@@ -22,6 +22,7 @@ async function harness({ failReload = false, deny = false } = {}) {
     ["private", { id: "private", autoinvoke: false }],
     ["gsap-core", { id: "gsap-core", description: "Animate with GSAP", content: "PRIVATE BODY" }],
   ]);
+  for (const row of skillRows) skills.set(row.id, row);
   const agents = new Map([
     ["build", { id: "build", hidden: false }],
     ["lean-coder", { id: "lean-coder", hidden: false }],
@@ -47,7 +48,7 @@ async function harness({ failReload = false, deny = false } = {}) {
     return result;
   };
   const ctx = {
-    options: { managedMcp: ["context7", "serena", "pdf"], idleMs: 120000 },
+    options: { managedMcp: ["context7", "serena", "pdf"], idleMs: 120000, autoSkillsMax },
     location: { directory: "/project" },
     mcp: {
       async transform(fn) {
@@ -139,6 +140,11 @@ async function harness({ failReload = false, deny = false } = {}) {
     async catalog(query) {
       return JSON.parse((await definitions.get("demand").execute(
         { action: "catalog", query }, { sessionID: "a" },
+      )).content);
+    },
+    async route(query) {
+      return JSON.parse((await definitions.get("demand").execute(
+        { action: "route", query }, { sessionID: "a" },
       )).content);
     },
     async context(sessionID = "a", agent = "build") {
@@ -375,5 +381,55 @@ test("manual release does not treat an admitted busy prompt as idle", async () =
     assert.equal(h.servers.get("context7").disabled, false);
     await h.idle("a");
     assert.equal(h.servers.get("context7").disabled, true);
+  } finally { await h.cleanup(); }
+});
+
+test("new catalog skill auto-activates for ordinary text and keeps bodies private", async () => {
+  const h = await harness({ skillRows: [{
+    id: "roblox-animations", description: "Animasi Roblox R15 sprint",
+    content: "PRIVATE SCRIPT BODY",
+  }] });
+  try {
+    await h.prompt("a", "animasi sprint R15");
+    assert.equal(h.skills.get("roblox-animations").autoinvoke, true);
+    const event = await h.context();
+    assert.ok(event.system.some(part => part.text.includes("skill/roblox-animations")));
+    assert.ok(!JSON.stringify(event).includes("PRIVATE SCRIPT BODY"));
+    const report = JSON.parse((await h.status()).content);
+    assert.ok(report.routing.indexedSkills >= 4);
+  } finally { await h.cleanup(); }
+});
+
+test("metadata routing does not bypass denied activation", async () => {
+  const h = await harness({ deny: true, skillRows: [{
+    id: "roblox-animations", description: "Animasi Roblox R15 sprint",
+  }] });
+  try {
+    assert.equal((await h.route("animasi sprint R15")).matches[0].id, "roblox-animations");
+    await assert.rejects(h.prompt("a", "animasi sprint R15"), /permission denied/);
+    assert.equal(h.skills.get("roblox-animations").autoinvoke, false);
+  } finally { await h.cleanup(); }
+});
+
+test("route search is read-only and the auto feature can be disabled", async () => {
+  const h = await harness({ autoSkillsMax: 0, skillRows: [{
+    id: "custom-zebra", description: "zebraengine renderer",
+  }] });
+  try {
+    const rows = await h.route("zebraengine");
+    assert.equal(rows.matches[0].id, "custom-zebra");
+    assert.equal(h.skills.get("custom-zebra").autoinvoke, false);
+    await h.prompt("a", "zebraengine");
+    assert.equal(h.skills.get("custom-zebra").autoinvoke, false);
+  } finally { await h.cleanup(); }
+});
+
+test("skills added after setup join routing on catalog reload", async () => {
+  const h = await harness();
+  try {
+    await h.prompt("a", "halo");
+    h.skills.set("custom-zebra", { id: "custom-zebra", description: "zebraengine" });
+    await h.activate(["pdf"]);
+    assert.equal((await h.route("zebraengine")).matches[0].id, "custom-zebra");
   } finally { await h.cleanup(); }
 });

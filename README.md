@@ -6,14 +6,29 @@ A collection of skills, agents, commands, MCP server templates, and plugins for
 Browse the catalog by task or search with **Ctrl+F**. Before installing anything,
 agents must show a plan, ask for permission, back up affected files, and verify the result.
 
+[Installation](INSTALL.md) · [Agent instructions](AGENTS.md) · [Workflow prerequisites](docs/workflows.md) · [Licenses](docs/attribution.md)
+
+## Choose a workflow
+
+| Goal | Start here | What to expect |
+|---|---|---|
+| Resume development | `/100x-status` or `/100x-continue` | Review existing evidence and pick up unfinished work |
+| Plan an independent app implementation | `/replica` | Map user flows and track implementation and tests |
+| Inspect historical market data | `/smc-analisis` | Calculate signals using only data available at each bar |
+| Work with Roblox assets | `/virality` | Choose animation, effects, thumbnails, or gameplay analysis |
+| Model a part or edit a video | `/bob` or `/edit-video` | Check the local tools before rendering or exporting |
+| Find a CLI for a task | `/cli-anything-list` | Check which commands and backends are available |
+
+The [demand loader](plugins/demand-loader/README.md) can match English and Indonesian prompts to local skill descriptions. Some workflows need separate tools. Check the [prerequisites](docs/workflows.md) before running them.
+
 ## Repository contents
 
 | Folder | Contents |
 |---|---|
-| `skills/custom/` | 12 local skills, including quality workflows, AMV editor, migration guide fixes, and motion/video router |
-| `skills/third-party/` | 84 complete third-party skills (MIT/BSD/Apache-2.0 per folder) with LICENSE + original attribution |
+| `skills/custom/` | 15 local skills, including quality workflows, AMV editor, migration guide fixes, and motion/video router |
+| `skills/third-party/` | 113 third-party skill packages (MIT/BSD/Apache-2.0 per folder) with LICENSE + original attribution |
 | `agents/` | 54 custom OpenCode agents |
-| `commands/` | 29 custom slash commands |
+| `commands/` | 62 custom slash commands |
 | `mcp/` | Sanitized MCP config template (no secrets) |
 | `plugins/` | npm plugin docs + three local plugins with tests |
 | `manifest.yaml` | Catalog of all items: origin, license, install destination |
@@ -24,20 +39,19 @@ repo only provides **links + metadata** (link-only). See [`docs/attribution.md`]
 
 ### What’s included
 
-- **Custom skills (12):** clean-code, craft-studio, create-migration,
+- **Custom skills (15):** clean-code, craft-studio, create-migration,
   media-toolkit, motion-video-studio, nothing-design, threejs-3d, web-search,
-  toolbox-first, bug-hunter, secure-build, amv-gmv-editor.
-- **Third-party skills (84):** bob, impeccable, playwright-cli, playwright-trace,
-  17 osmontero/opencode-skills, humanize-writing, 51 licensed backlog skills
-  from local copies (including find-skills), plus 11 motion skills: Cinetic v3
-  (MIT) and OpenMotion (Apache-2.0). Licenses follow per-folder files (MIT, BSD,
-  or Apache-2.0); see `UPSTREAM.md`/`SOURCE.md` in the snapshot packages and
-  [`docs/attribution.md`](docs/attribution.md).
+  toolbox-first, bug-hunter, secure-build, amv-gmv-editor, replica-orchestrator,
+  smc-price-action, virality-studio.
+- **Third-party skills (113):** 14 OpenCode adaptations for 100x, 11 Replica
+  stages, four Virality packages, and 84 existing packages covering Rust,
+  interface design, motion, testing, documents, and other tasks. See
+  [`docs/attribution.md`](docs/attribution.md) for sources and licenses.
 - **Link-only (6):** Vercel skills linked only, not copied.
 - **Held (79):** `frontend-design`, `motion-director`, `slack-gif-creator`
   (dependency advisory), and 76 local skills without folder licenses excluded
   until source/license is confirmed.
-- **Agents (54), commands (29), MCP server examples (18), plugin docs (7),
+- **Agents (54), commands (62), MCP server examples (18), plugin docs (7),
   and three local plugins.**
 - **On-demand mode:** [`plugins/demand-loader/README.md`](plugins/demand-loader/README.md)
   configures MCP and skill/agent catalogs per task. Other optional plugins are
@@ -48,7 +62,7 @@ repo only provides **links + metadata** (link-only). See [`docs/attribution.md`]
   `motion-tools-local` plugin, no-MCP `motion` profile, and optional Cloud MCP
   OpenMotion that remains inactive until permission/OAuth.
 - **19 December update:** [`docs/refresh-2026-12-19.md`](docs/refresh-2026-12-19.md)
-  covers Bob (skill only, engine not yet available), concise coding, and
+  covers Bob (engine distributed separately), concise coding, and
   TradingView/Video Analyzer startup blockers. Skip those two MCP entries.
 - **Quality workflows:** [`docs/quality-workflows.md`](docs/quality-workflows.md)
   covers the Toolbox, Bug Hunter, and Secure Build bundles. Toolbox/Bug
@@ -77,11 +91,62 @@ tests is not evidence of tested browser isolation.
 
 ## Complete catalog: skills, agents, MCP, plugins & tools
 
-All published repo contents, grouped by function. Use **Ctrl+F** to find names
-or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
-(link-only) and held items are listed at the end of the catalog.
+The 278 entries below are grouped by function. Use **Ctrl+F** to find names
+or keywords (e.g. "rust", "pdf", "trading"). Six link-only skills appear separately below the 128 bundled skills.
 
-### 🧠 Skills (96)
+### 🧠 Skills (128)
+
+#### Development and verification · 100x
+
+| Item | Short description |
+|---|---|
+| `100x` | Track implementation and collect evidence from tests |
+| `100x-adhd` | Plan a task one question at a time |
+| `100x-bakeoff` | Compare results with and without the 100x workflow |
+| `100x-continue` | Resume work from the latest verified state |
+| `100x-cook` | Build a complete product within an agreed scope |
+| `100x-grind` | Repeat review and fixes within a budget |
+| `100x-judge` | Evaluate an existing result without adding features |
+| `100x-mockup` | Prototype the central user journey |
+| `100x-overnight` | Plan a longer run with explicit time and usage limits |
+| `100x-report` | Read the saved project report |
+| `100x-setup` | Review and select project settings |
+| `100x-solo` | Implement and review work in one session |
+| `100x-status` | Summarize current progress and remaining work |
+| `100x-wrapup` | Finish the main workflow before a deadline |
+
+#### App implementation · Replica
+
+| Item | Short description |
+|---|---|
+| `replica-orchestrator` | Choose the next stage and inspect project readiness |
+| `replica-recon` | Map screens and user flows from authorized references |
+| `replica-architect` | Plan the stack, database schema, and API contracts |
+| `replica-design` | Define original design tokens and check contrast |
+| `replica-build` | Implement screens and track feature coverage |
+| `replica-backend` | Connect authentication, storage, and test integrations |
+| `replica-test` | Check user journeys and document reproducible failures |
+| `replica-diff` | Compare feature coverage and screenshot layouts |
+| `replica-entrepreneur` | Analyze public reviews and prioritize unmet needs |
+| `replica-brand` | Develop a distinct identity and check for leftover branding |
+| `replica-launch` | Prepare landing page copy and store listings |
+| `replica-deploy` | Check deployment readiness and require approval before going live |
+
+#### Roblox · Virality and NAAG
+
+| Item | Short description |
+|---|---|
+| `virality-studio` | Choose a workflow for Roblox assets or gameplay |
+| `intelfy-vfx` | Inspect previews and validate effect downloads |
+| `roblox-animations` | Match clips to avatar and creature rigs |
+| `roblox-gameplay` | Analyze progression from supplied recordings or CSV files |
+| `roblox-thumbnails` | Plan original icons and thumbnails for a Roblox experience |
+
+#### Market data
+
+| Item | Short description |
+|---|---|
+| `smc-price-action` | Calculate point-in-time market structure features from OHLC bars |
 
 #### 🎨 Design, UI & Animation
 
@@ -301,9 +366,9 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | Item | Short description |
 |---|---|
 | `fintech-engineer` | Develop payment systems and financial integrations |
-| `quant-analyst` | Quant researcher for XAUUSD strategies |
+| `quant-analyst` | Check forex and XAUUSD backtests for lookahead and overfitting |
 | `risk-manager` | Monitor portfolio risk, R-multiples, and position limits |
-| `trading-analyst` | Analyzes markets, builds and reviews trading strategies, and works with TradingView, Yahoo Finance, and CCXT data |
+| `trading-analyst` | Review market structure, strategy assumptions, and risk using available data or CSV exports |
 
 #### 🎨 Design, Frontend & Media
 
@@ -337,9 +402,67 @@ or keywords (e.g. "rust", "pdf", "trading"). Skills not copied as files
 | `tool-operator` | Operates existing local tools for mechanical conversion, data, OCR, media and simple assets with compact validated file results |
 
 
-### ⌨️ Commands / Tools (29)
+### ⌨️ Commands / Tools (62)
 
 Slash commands typed into OpenCode, e.g. `/cari-skill <goal>`.
+
+#### Project progress and task planning
+
+| Item | Short description |
+|---|---|
+| `100x-status` | /100x-status — Inspect project state and outstanding work |
+| `100x-report` | /100x-report — Read recorded results and identify missing evidence |
+| `100x-continue` | /100x-continue — Resume the last unfinished task |
+| `bagi-tugas` | /bagi-tugas — Split independent work and verify results with delegation subject to approval |
+
+#### Replica workflow
+
+| Item | Short description |
+|---|---|
+| `replica` | /replica — Start or resume a project and check readiness |
+| `replica-recon` | /replica-recon — Map screens and user flows from authorized references |
+| `replica-architect` | /replica-architect — Plan the stack, database schema, and API contracts |
+| `replica-design` | /replica-design — Define original design tokens and check contrast |
+| `replica-build` | /replica-build — Implement screens and track feature coverage |
+| `replica-backend` | /replica-backend — Connect authentication, storage, and test integrations |
+| `replica-test` | /replica-test — Check user journeys and document reproducible failures |
+| `replica-diff` | /replica-diff — Compare feature coverage and screenshot layouts |
+| `replica-entrepreneur` | /replica-entrepreneur — Analyze public reviews and prioritize unmet needs |
+| `replica-brand` | /replica-brand — Develop a distinct identity and check for leftover branding |
+| `replica-launch` | /replica-launch — Prepare landing page copy and store listings |
+| `replica-deploy` | /replica-deploy — Check deployment readiness and require approval before going live |
+
+#### CLI-Anything
+
+| Item | Short description |
+|---|---|
+| `cli-anything` | /cli-anything — Build a command-line interface from application source |
+| `cli-anything-list` | /cli-anything-list — Check the local inventory and search for relevant tools |
+| `cli-anything-refine` | /cli-anything-refine — Extend a CLI based on measured coverage gaps |
+| `cli-anything-test` | /cli-anything-test — Distinguish unit test results from backend readiness |
+| `cli-anything-validate` | /cli-anything-validate — Audit structure, JSON output, and result verification |
+| `cli-hub` | /cli-hub — Check registry sources, prerequisites, and backend availability |
+
+#### Modeling, motion, and Roblox
+
+| Item | Short description |
+|---|---|
+| `bob` | /bob — Model or render a 3D object with Bob |
+| `bob-cek` | /bob-cek — Inspect the Bob installation or exported geometry |
+| `bob-ekspor` | /bob-ekspor — Export to a new file and check dimensions and geometry |
+| `edit-video` | /edit-video — Edit local clips and verify the result |
+| `motion-design` | /motion-design — Choose a motion workflow for video, web, or games |
+| `web-motion` | /web-motion — Build responsive motion with reduced motion support |
+| `game-motion` | /game-motion — Improve gameplay feedback, animation, and controls |
+| `virality` | /virality — Select the appropriate Roblox workflow |
+| `naag-animations` | /naag-animations — Find animation candidates for a specific rig |
+| `naag-vfx` | /naag-vfx — Preview and verify NAAG effects for Roblox |
+
+#### Market analysis
+
+| Item | Short description |
+|---|---|
+| `smc-analisis` | /smc-analisis — Analyze price action and plan a backtest without future data |
 
 #### 🔍 Research & Search
 
@@ -391,7 +514,7 @@ Slash commands typed into OpenCode, e.g. `/cari-skill <goal>`.
 
 | Item | Short description |
 |---|---|
-| `backtest` | /backtest — Run honest backtest with costs and walk-forward, then verdict |
+| `backtest` | /backtest — Check costs, holdout performance, and walk-forward results |
 | `handoff` | /handoff — Create focused handoff for continuing work in a new session (replaces V1 opencode-handoff plugin) |
 | `task-brief` | /task-brief — Summarize work context into handoff notes for small models |
 
@@ -448,7 +571,7 @@ Sanitized template: `mcp/opencode.mcp.example.json`; backends and credentials ar
 
 | Item | Short description |
 |---|---|
-| `demand-loader` | Local plugin: optional MCP cold-start + on-demand skill/agent catalog |
+| `demand-loader` | Match prompts to skill metadata locally and activate optional MCP servers on demand |
 | `lean-code-local` | Local plugin: conditional concise coding hints, without changing messages/models |
 | `motion-tools-local` | Check local video tools with `motion_preflight` and inspect video files with `video_qa` |
 

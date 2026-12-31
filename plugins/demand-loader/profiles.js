@@ -101,6 +101,7 @@ export const profiles = {
     agents: [],
     tools: [],
   },
+  bobEdit: {mcp: ["bob"], skills: ["bob"], agents: [], tools: []},
   image: {
     mcp: [],
     skills: ["media-toolkit"],
@@ -145,7 +146,8 @@ const rules = {
   trading: /\b(forex|smc|smart money|order ?block|fvg|fair value gap|backtest|walk-forward|prop firm|price action|market structure|bos|choch|xauusd|quant)\b/i,
   database: /\b(sqlite|database|basis data)\b/i,
   threeD: /\b(sculta|three\.?js|model 3d|objek 3d)\b/i,
-  bob: /\bbob\b/i,
+  bob: /\b(bob|cetak 3d|3d print(?:ing)?|dudukan (?:hp|ponsel)|render produk|model glb|file stl|aset glb|ekspor fbx)\b|\.pipe\b/i,
+  bobEdit: /^(?=[\s\S]*(?:\bbob\b|\.pipe\b|\bcetak 3d\b|\bmodel glb\b))(?=[\s\S]*\b(?:mcp|iteratif|berulang|berkali-kali|revisi bertahap|edit berulang|interactive)\b)/i,
   image: /\b(gambar|poster|image|ilustrasi)\b/i,
   video: /\b(buat video|generate video|create video)\b/i,
   motion: /\b(cinetic|openmotion|open motion|remotion|motion graphics|motion design|motion|film|storyboard|story board|kinetic typography|video promosi|video iklan|video profile|company profile|launch film|reels|shorts|animasi web|web video|hyperframes|motion\.md)\b/i,
@@ -155,8 +157,15 @@ export function chooseProfiles(text) {
   if (typeof text !== "string") return [];
   const input = text.slice(0, 8192);
   if (/\b(jangan|tidak perlu|do not|don't)\b/i.test(input)) return [];
-  if (!/\b(buat|ubah|perbaiki|baca|ambil|cari|uji|analisis|konversi|pasang|kerjakan|create|build|fix|read|search|test|analyze)\b/i.test(input)) return [];
-  return Object.keys(profiles).filter(name => rules[name].test(input));
+  const action = /\b(buat|ubah|perbaiki|baca|ambil|cari|uji|analisis|konversi|pasang|kerjakan|create|build|fix|read|search|test|analyze)\b/i.test(input);
+  const bobAction = action || /\b(buatkan|edit|revisi|render|ekspor|export|cek|gunakan)\b/i.test(input);
+  return Object.keys(profiles).filter(name => {
+    if (name === "bob" || name === "bobEdit") {
+      return bobAction && rules[name].test(input) && (name !== "bobEdit" || !/\b(tanpa mcp|cli saja|without mcp)\b/i.test(input));
+    }
+    if (name === "threeD" && rules.bob.test(input) && !/\b(sculta|three\.?js)\b/i.test(input)) return false;
+    return action && rules[name].test(input);
+  });
 }
 
 export function capabilities(names) {

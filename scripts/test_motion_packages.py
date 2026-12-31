@@ -174,9 +174,9 @@ class MotionPackageTests(unittest.TestCase):
             "cinetic-studio",
             "openmotion",
             "motion-tools-local",
-            "### 🧠 Skills (96)",
+            "### 🧠 Skills (128)",
             "### 🤖 Agents (54)",
-            "### ⌨️ Commands / Tools (29)",
+            "### ⌨️ Commands / Tools (62)",
             "### 🧩 Plugins (10)",
         ):
             self.assertIn(needle, readme)
